@@ -1,7 +1,67 @@
 {
-  "startPending": { "wood": 24, "metal": 14 },
-  "firstParts": ["hull_wood", "engine_wood", "lift_wood"],
+  "startPending": {
+    "wood": 24,
+    "metal": 14
+  },
+  "firstParts": [
+    "hull_wood",
+    "engine_wood",
+    "lift_wood"
+  ],
   "firstBlueprint": "scout",
   "awayMinSec": 60,
-  "logKeep": 200
+  "logKeep": 200,
+  "mentor": {
+    "name": "볼트 영감",
+    "faces": [
+      "normal",
+      "smile",
+      "surprise",
+      "proud"
+    ],
+    "typeMs": 25,
+    "reactionMs": 1200
+  },
+  "lines": {
+    "sortie": {
+      "key": "tutSortie",
+      "face": "normal"
+    },
+    "sortieBack": {
+      "key": "tutSortieBack",
+      "face": "smile"
+    },
+    "openCraft": {
+      "key": "tutOpenCraft",
+      "face": "normal"
+    },
+    "hull": {
+      "key": "tutHull",
+      "face": "normal"
+    },
+    "engine": {
+      "key": "tutEngine",
+      "face": "normal"
+    },
+    "lift": {
+      "key": "tutLift",
+      "face": "proud"
+    },
+    "assemble": {
+      "key": "tutAssemble",
+      "face": "normal"
+    },
+    "assembled": {
+      "key": "tutAssembled",
+      "face": "surprise"
+    },
+    "deliver": {
+      "key": "tutDeliver",
+      "face": "normal"
+    },
+    "levelup": {
+      "key": "tutLevelup",
+      "face": "proud"
+    }
+  }
 }

@@ -1,0 +1,28 @@
+{
+  "_doc": "공방 레벨별 해금표 한 곳(LD1·LD1B, 2026-12-02 PM 결정, 전부 임시). unlock = 재료·부품·설계도 등장 레벨(다른 파일의 unlockLevel 을 덮어씀), features = 화면 기능 등장 레벨, grades = 등급이 나오기 시작하는 레벨. 주문 등장 레벨은 orders.json 의 unlockLevel.",
+  "table": [
+    { "lv": 1, "text": "체험형 튜토리얼(고물호 출항=재료 → 부품 3개 → 조립 → 납품 → 레벨업)" },
+    { "lv": 2, "text": "[정찰정 만들기] 한 버튼 제작 + 정찰정 주문" },
+    { "lv": 3, "text": "부품 개별 제작 + 조립 + 부품 주문 + 광고 보상 + 시설 강화" },
+    { "lv": 4, "text": "황동 재질 · 등급(일반/고급)" },
+    { "lv": 5, "text": "수송선 + 조립 조건(능력치 숫자 첫 등장)" },
+    { "lv": 6, "text": "마력석 · 강철 · 희귀 등급 · 특수 주문" }
+  ],
+  "unlock": {
+    "materials": { "wood": 1, "metal": 1, "mana": 6 },
+    "parts": { "hull_wood": 1, "engine_wood": 1, "lift_wood": 1, "hull_brass": 4, "engine_brass": 4, "lift_brass": 4, "hull_steel": 6, "engine_steel": 6, "lift_steel": 6 },
+    "blueprints": { "scout": 1, "freighter": 5 }
+  },
+  "features": { "quickBuild": 1, "parts": 3, "ads": 3, "facilities": 3, "grades": 4, "stats": 5 },
+  "grades": { "common": 1, "fine": 4, "rare": 6 },
+  "quickBuild": { "blueprint": "scout", "parts": ["hull_wood", "engine_wood", "lift_wood"], "buildSec": 12 },
+  "sortie": { "outMs": 1800, "backMs": 1800 },
+  "guides": [
+    { "id": "quick", "level": 1, "target": "craft", "text": "이거 하나면 배 한 척일세!", "face": "proud" },
+    { "id": "parts", "level": 3, "target": "craft", "text": "부품 제작, 이젠 직접 하게!", "face": "normal" },
+    { "id": "grades", "level": 4, "target": "craft", "text": "황동일세! 가끔 ★고급도!", "face": "surprise" },
+    { "id": "freighter", "level": 5, "target": "craft", "text": "수송선! 무게를 이겨야 뜨네.", "face": "proud" },
+    { "id": "shortage", "level": 5, "target": "makefix", "text": "모자라면 이걸로 만들게.", "face": "normal" },
+    { "id": "mana", "level": 6, "target": "collect", "text": "마력석일세! 강철을 만들게.", "face": "smile" }
+  ]
+}

@@ -1,52 +1,53 @@
 {
   "offlineCapHours": 8,
+  "supplyTripSec": 60,
   "workshop": {
     "name": "제작소",
     "levels": [
       { "lv": 1, "fameToNext": 10 },
-      { "lv": 2, "fameToNext": 30 },
-      { "lv": 3, "fameToNext": 60 },
-      { "lv": 4, "fameToNext": 100 },
-      { "lv": 5, "fameToNext": 160 },
-      { "lv": 6, "fameToNext": 240 },
-      { "lv": 7, "fameToNext": 340 },
-      { "lv": 8, "fameToNext": 460 },
-      { "lv": 9, "fameToNext": 600 },
+      { "lv": 2, "fameToNext": 6 },
+      { "lv": 3, "fameToNext": 10 },
+      { "lv": 4, "fameToNext": 30 },
+      { "lv": 5, "fameToNext": 70 },
+      { "lv": 6, "fameToNext": 120 },
+      { "lv": 7, "fameToNext": 200 },
+      { "lv": 8, "fameToNext": 300 },
+      { "lv": 9, "fameToNext": 450 },
       { "lv": 10, "fameToNext": 0 }
     ]
   },
   "processor": {
-    "name": "자원 가공소",
+    "name": "고물호 수송",
     "levels": [
       { "lv": 1, "perMin": { "wood": 8, "metal": 6, "mana": 2 }, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "perMin": { "wood": 11, "metal": 8, "mana": 3 }, "cost": 120, "requiresWorkshop": 2 },
-      { "lv": 3, "perMin": { "wood": 14, "metal": 11, "mana": 4 }, "cost": 350, "requiresWorkshop": 3 },
-      { "lv": 4, "perMin": { "wood": 18, "metal": 14, "mana": 5 }, "cost": 800, "requiresWorkshop": 4 },
-      { "lv": 5, "perMin": { "wood": 22, "metal": 18, "mana": 7 }, "cost": 1600, "requiresWorkshop": 5 }
+      { "lv": 2, "perMin": { "wood": 11, "metal": 8, "mana": 3 }, "cost": 120, "requiresWorkshop": 3 },
+      { "lv": 3, "perMin": { "wood": 14, "metal": 11, "mana": 4 }, "cost": 350, "requiresWorkshop": 4 },
+      { "lv": 4, "perMin": { "wood": 18, "metal": 14, "mana": 5 }, "cost": 800, "requiresWorkshop": 5 },
+      { "lv": 5, "perMin": { "wood": 22, "metal": 18, "mana": 7 }, "cost": 1600, "requiresWorkshop": 6 }
     ]
   },
   "partsShop": {
     "name": "부품 공방",
     "levels": [
       { "lv": 1, "slots": 1, "repeatMax": 3, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "slots": 2, "repeatMax": 5, "cost": 200, "requiresWorkshop": 2 },
-      { "lv": 3, "slots": 3, "repeatMax": 8, "cost": 700, "requiresWorkshop": 4 }
+      { "lv": 2, "slots": 2, "repeatMax": 5, "cost": 200, "requiresWorkshop": 3 },
+      { "lv": 3, "slots": 3, "repeatMax": 8, "cost": 700, "requiresWorkshop": 5 }
     ]
   },
   "dock": {
     "name": "조립 도크",
     "levels": [
       { "lv": 1, "speed": 1, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "speed": 1.25, "cost": 300, "requiresWorkshop": 3 },
-      { "lv": 3, "speed": 1.5, "cost": 900, "requiresWorkshop": 5 }
+      { "lv": 2, "speed": 1.25, "cost": 300, "requiresWorkshop": 5 },
+      { "lv": 3, "speed": 1.5, "cost": 900, "requiresWorkshop": 6 }
     ]
   },
   "trade": {
     "name": "교역소",
     "levels": [
       { "lv": 1, "orderSlots": 2, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "orderSlots": 3, "cost": 250, "requiresWorkshop": 2 },
-      { "lv": 3, "orderSlots": 4, "cost": 750, "requiresWorkshop": 4 }
+      { "lv": 2, "orderSlots": 3, "cost": 250, "requiresWorkshop": 3 },
+      { "lv": 3, "orderSlots": 4, "cost": 750, "requiresWorkshop": 5 }
     ]
   },
   "locked": [

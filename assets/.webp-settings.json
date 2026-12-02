@@ -1,4 +1,8 @@
 {
+"chars/bolt/normal.png": "lossless|src50a4ab0a9163",
+"chars/bolt/proud.png": "lossless|src604b3e922c13",
+"chars/bolt/smile.png": "lossless|srcb76b433a6a5d",
+"chars/bolt/surprise.png": "lossless|srce5dd24145b50",
 "prologue/01.png": "lossless|src7a1548a204c8",
 "prologue/02.png": "lossless|src584df0c9cd8d",
 "prologue/03.png": "lossless|src36b4880a402b",
@@ -6,6 +10,7 @@
 "ships/freighter/engine-wood.png": "lossless|src981693d1ec96",
 "ships/freighter/hull-wood.png": "lossless|src614a67be5121",
 "ships/freighter/lift-wood.png": "lossless|src68af7cc0fad5",
+"ships/junker/junker.png": "lossless|src63f338fcd3cf",
 "ships/scout/engine-brass.png": "lossless|srce05ce1c88358",
 "ships/scout/engine-steel.png": "lossless|src70b728417b55",
 "ships/scout/engine-wood.png": "lossless|srcd48f075566f3",
@@ -16,6 +21,7 @@
 "ships/scout/lift-steel.png": "lossless|src6a232baeae1b",
 "ships/scout/lift-wood.png": "lossless|src43dcb06aab63",
 "ships/scout/preview.png": "lossless|srca947afba3362",
+"ui/bg-parchment-tile.png": "lossless|src09721310ac56",
 "ui/icons/claim.png": "lossless|srca3f9d46a383a",
 "ui/icons/craft.png": "lossless|srcafeb916e1af4",
 "ui/icons/crystal.png": "lossless|srcaf14c12553d5",
@@ -24,5 +30,7 @@
 "ui/icons/level.png": "lossless|src593dffcd550e",
 "ui/icons/order.png": "lossless|src0f0736ea9bf4",
 "ui/icons/workshop.png": "lossless|src7a3147c001a0",
+"ui/panel-parchment.png": "lossless|src24a5d5940bcf",
+"ui/scene-frame.png": "lossless|srce779b1a11034",
 "workshop/bg-lv1.png": "lossless|src9f8035be9141"
 }
