@@ -1,0 +1,7 @@
+{
+  "startPending": { "wood": 24, "metal": 14 },
+  "firstParts": ["hull_wood", "engine_wood", "lift_wood"],
+  "firstBlueprint": "scout",
+  "awayMinSec": 60,
+  "logKeep": 200
+}

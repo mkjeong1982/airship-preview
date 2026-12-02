@@ -1,0 +1,20 @@
+{
+  "tutorialOrder": "o_first_scout",
+  "orders": [
+    { "id": "o_first_scout", "kind": "normal", "client": "동네 우편배달부", "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 80, "fame": 10 }, "unlockLevel": 1, "tutorialOnly": true },
+    { "id": "o_scout", "kind": "normal", "client": "구름 관광 안내소", "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 90, "fame": 4 }, "unlockLevel": 1 },
+    { "id": "o_hull_wood", "kind": "normal", "client": "수리공 할아버지", "want": { "type": "part", "part": "hull_wood", "count": 2 }, "reward": { "gold": 45, "fame": 2 }, "unlockLevel": 1 },
+    { "id": "o_engine_wood", "kind": "normal", "client": "풍차 마을", "want": { "type": "part", "part": "engine_wood", "count": 2 }, "reward": { "gold": 45, "fame": 2 }, "unlockLevel": 1 },
+    { "id": "o_lift_wood", "kind": "normal", "client": "풍선 장수", "want": { "type": "part", "part": "lift_wood", "count": 3 }, "reward": { "gold": 60, "fame": 3 }, "unlockLevel": 1 },
+    { "id": "o_scout2", "kind": "normal", "client": "하늘 우체국", "want": { "type": "ship", "blueprint": "scout", "count": 2 }, "reward": { "gold": 200, "fame": 9 }, "unlockLevel": 2 },
+    { "id": "o_freighter", "kind": "normal", "client": "잡화 상단", "want": { "type": "ship", "blueprint": "freighter", "count": 1 }, "reward": { "gold": 300, "fame": 12 }, "unlockLevel": 2 },
+    { "id": "o_engine_brass", "kind": "normal", "client": "증기 기관사 조합", "want": { "type": "part", "part": "engine_brass", "count": 2 }, "reward": { "gold": 150, "fame": 6 }, "unlockLevel": 2 },
+    { "id": "o_scout_lift", "kind": "special", "client": "높이뛰기 선수단", "want": { "type": "ship", "blueprint": "scout", "count": 1, "minStat": { "lift": 40 } }, "reward": { "gold": 180, "fame": 8 }, "unlockLevel": 2 },
+    { "id": "o_hull_fine", "kind": "special", "client": "깐깐한 감정사", "want": { "type": "part", "slot": "hull", "count": 1, "minGrade": "fine" }, "reward": { "gold": 120, "fame": 6 }, "unlockLevel": 2 },
+    { "id": "o_freighter2", "kind": "normal", "client": "항구 도시 시장", "want": { "type": "ship", "blueprint": "freighter", "count": 2 }, "reward": { "gold": 650, "fame": 25 }, "unlockLevel": 3 },
+    { "id": "o_freighter_power", "kind": "special", "client": "급행 화물 조합", "want": { "type": "ship", "blueprint": "freighter", "count": 1, "minStat": { "power": 30 } }, "reward": { "gold": 500, "fame": 20 }, "unlockLevel": 3 },
+    { "id": "o_rare_any", "kind": "special", "client": "수집가 백작", "want": { "type": "part", "count": 1, "minGrade": "rare" }, "reward": { "gold": 500, "fame": 20 }, "unlockLevel": 3 },
+    { "id": "o_lift_steel", "kind": "normal", "client": "높은 탑 마법사", "want": { "type": "part", "part": "lift_steel", "count": 2 }, "reward": { "gold": 420, "fame": 15 }, "unlockLevel": 4 },
+    { "id": "o_freighter_cargo", "kind": "special", "client": "왕실 창고지기", "want": { "type": "ship", "blueprint": "freighter", "count": 1, "minStat": { "cargo": 50 } }, "reward": { "gold": 720, "fame": 26 }, "unlockLevel": 4 }
+  ]
+}

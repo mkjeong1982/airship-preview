@@ -1,0 +1,7 @@
+{
+  "materials": [
+    { "id": "wood", "name": "목재", "unlockLevel": 1 },
+    { "id": "metal", "name": "금속", "unlockLevel": 1 },
+    { "id": "mana", "name": "마력석", "unlockLevel": 3 }
+  ]
+}

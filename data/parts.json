@@ -1,0 +1,29 @@
+{
+  "grades": [
+    { "id": "common", "name": "일반", "chance": 0.8, "mul": 1 },
+    { "id": "fine", "name": "고급", "chance": 0.17, "mul": 1.2 },
+    { "id": "rare", "name": "희귀", "chance": 0.03, "mul": 1.5 }
+  ],
+  "slots": [
+    { "id": "hull", "name": "선체", "stats": ["durability", "cargo"] },
+    { "id": "engine", "name": "엔진", "stats": ["power", "range"] },
+    { "id": "lift", "name": "부양 장치", "stats": ["lift"] }
+  ],
+  "statNames": { "durability": "내구도", "cargo": "적재량", "power": "출력", "range": "항해 거리", "lift": "부양력", "weight": "무게" },
+  "tiers": [
+    { "tier": 1, "name": "나무", "priceMul": 1 },
+    { "tier": 2, "name": "황동", "priceMul": 1.6 },
+    { "tier": 3, "name": "강철", "priceMul": 2.5 }
+  ],
+  "parts": [
+    { "id": "hull_wood", "slot": "hull", "tier": 1, "name": "나무 선체", "stats": { "durability": 20, "cargo": 10 }, "weight": 10, "cost": { "wood": 6, "metal": 2 }, "craftSec": 10, "unlockLevel": 1, "art": "ships/scout/hull-wood.png" },
+    { "id": "engine_wood", "slot": "engine", "tier": 1, "name": "나무 엔진", "stats": { "power": 10, "range": 20 }, "weight": 8, "cost": { "wood": 4, "metal": 4 }, "craftSec": 12, "unlockLevel": 1, "art": "ships/scout/engine-wood.png" },
+    { "id": "lift_wood", "slot": "lift", "tier": 1, "name": "나무 부양 장치", "stats": { "lift": 32 }, "weight": 3, "cost": { "wood": 5, "metal": 2 }, "craftSec": 10, "unlockLevel": 1, "art": "ships/scout/lift-wood.png" },
+    { "id": "hull_brass", "slot": "hull", "tier": 2, "name": "황동 선체", "stats": { "durability": 45, "cargo": 25 }, "weight": 16, "cost": { "wood": 6, "metal": 10 }, "craftSec": 30, "unlockLevel": 2 },
+    { "id": "engine_brass", "slot": "engine", "tier": 2, "name": "황동 엔진", "stats": { "power": 22, "range": 45 }, "weight": 12, "cost": { "wood": 4, "metal": 12 }, "craftSec": 30, "unlockLevel": 2 },
+    { "id": "lift_brass", "slot": "lift", "tier": 2, "name": "황동 부양 장치", "stats": { "lift": 55 }, "weight": 5, "cost": { "wood": 4, "metal": 8 }, "craftSec": 25, "unlockLevel": 2 },
+    { "id": "hull_steel", "slot": "hull", "tier": 3, "name": "강철 선체", "stats": { "durability": 90, "cargo": 50 }, "weight": 24, "cost": { "metal": 20, "mana": 4 }, "craftSec": 60, "unlockLevel": 4 },
+    { "id": "engine_steel", "slot": "engine", "tier": 3, "name": "강철 엔진", "stats": { "power": 40, "range": 80 }, "weight": 18, "cost": { "metal": 18, "mana": 6 }, "craftSec": 60, "unlockLevel": 4 },
+    { "id": "lift_steel", "slot": "lift", "tier": 3, "name": "강철 부양 장치", "stats": { "lift": 85 }, "weight": 8, "cost": { "metal": 12, "mana": 6 }, "craftSec": 50, "unlockLevel": 4 }
+  ]
+}

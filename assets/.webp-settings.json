@@ -1,6 +1,15 @@
 {
+"ships/freighter/engine-wood.png": "lossless|src981693d1ec96",
+"ships/freighter/hull-wood.png": "lossless|src614a67be5121",
+"ships/freighter/lift-wood.png": "lossless|src68af7cc0fad5",
+"ships/scout/engine-brass.png": "lossless|srce05ce1c88358",
+"ships/scout/engine-steel.png": "lossless|src70b728417b55",
 "ships/scout/engine-wood.png": "lossless|srcd48f075566f3",
+"ships/scout/hull-brass.png": "lossless|src5f0945eef3ef",
+"ships/scout/hull-steel.png": "lossless|src340ac489a5a6",
 "ships/scout/hull-wood.png": "lossless|srccb14d659bfa1",
+"ships/scout/lift-brass.png": "lossless|srcdec21c464c49",
+"ships/scout/lift-steel.png": "lossless|src6a232baeae1b",
 "ships/scout/lift-wood.png": "lossless|src43dcb06aab63",
 "ships/scout/preview.png": "lossless|srca947afba3362",
 "workshop/bg-lv1.png": "lossless|src9f8035be9141"

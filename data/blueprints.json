@@ -1,0 +1,6 @@
+{
+  "blueprints": [
+    { "id": "scout", "name": "정찰정", "slots": ["hull", "engine", "lift"], "frameWeight": 8, "requirePower": 8, "basePrice": 60, "sellFame": 2, "assembleSec": 5, "unlockLevel": 1, "art": "ships/scout" },
+    { "id": "freighter", "name": "수송선", "slots": ["hull", "engine", "lift"], "frameWeight": 16, "requirePower": 20, "basePrice": 220, "sellFame": 6, "assembleSec": 15, "unlockLevel": 2 }
+  ]
+}

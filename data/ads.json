@@ -1,0 +1,5 @@
+{
+  "dailyLimit": 20,
+  "speedup": { "label": "광고 보고 바로 완성", "finishNow": true },
+  "resources": { "label": "광고 보고 자원 받기", "minutesOfProduction": 15 }
+}
