@@ -1,4 +1,8 @@
 {
+"prologue/01.png": "lossless|src7a1548a204c8",
+"prologue/02.png": "lossless|src584df0c9cd8d",
+"prologue/03.png": "lossless|src36b4880a402b",
+"prologue/04.png": "lossless|srccc4ce56a2b92",
 "ships/freighter/engine-wood.png": "lossless|src981693d1ec96",
 "ships/freighter/hull-wood.png": "lossless|src614a67be5121",
 "ships/freighter/lift-wood.png": "lossless|src68af7cc0fad5",
@@ -12,5 +16,13 @@
 "ships/scout/lift-steel.png": "lossless|src6a232baeae1b",
 "ships/scout/lift-wood.png": "lossless|src43dcb06aab63",
 "ships/scout/preview.png": "lossless|srca947afba3362",
+"ui/icons/claim.png": "lossless|srca3f9d46a383a",
+"ui/icons/craft.png": "lossless|srcafeb916e1af4",
+"ui/icons/crystal.png": "lossless|srcaf14c12553d5",
+"ui/icons/explore.png": "lossless|srcd427532274ed",
+"ui/icons/gold.png": "lossless|src17e19e5f48be",
+"ui/icons/level.png": "lossless|src593dffcd550e",
+"ui/icons/order.png": "lossless|src0f0736ea9bf4",
+"ui/icons/workshop.png": "lossless|src7a3147c001a0",
 "workshop/bg-lv1.png": "lossless|src9f8035be9141"
 }
