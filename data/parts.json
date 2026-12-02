@@ -17,7 +17,7 @@
   ],
   "parts": [
     { "id": "hull_wood", "slot": "hull", "tier": 1, "name": "나무 선체", "stats": { "durability": 20, "cargo": 10 }, "weight": 10, "cost": { "wood": 6, "metal": 2 }, "craftSec": 10, "unlockLevel": 1, "art": "ships/scout/hull-wood.png" },
-    { "id": "engine_wood", "slot": "engine", "tier": 1, "name": "나무 엔진", "stats": { "power": 10, "range": 20 }, "weight": 8, "cost": { "wood": 4, "metal": 4 }, "craftSec": 12, "unlockLevel": 1, "art": "ships/scout/engine-wood.png" },
+    { "id": "engine_wood", "slot": "engine", "tier": 1, "name": "나무 엔진", "stats": { "power": 10, "range": 20 }, "weight": 8, "cost": { "wood": 4, "metal": 4 }, "craftSec": 10, "unlockLevel": 1, "art": "ships/scout/engine-wood.png" },
     { "id": "lift_wood", "slot": "lift", "tier": 1, "name": "나무 부양 장치", "stats": { "lift": 32 }, "weight": 3, "cost": { "wood": 5, "metal": 2 }, "craftSec": 10, "unlockLevel": 1, "art": "ships/scout/lift-wood.png" },
     { "id": "hull_brass", "slot": "hull", "tier": 2, "name": "황동 선체", "stats": { "durability": 45, "cargo": 25 }, "weight": 16, "cost": { "wood": 6, "metal": 10 }, "craftSec": 30, "unlockLevel": 2 },
     { "id": "engine_brass", "slot": "engine", "tier": 2, "name": "황동 엔진", "stats": { "power": 22, "range": 45 }, "weight": 12, "cost": { "wood": 4, "metal": 12 }, "craftSec": 30, "unlockLevel": 2 },

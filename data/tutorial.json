@@ -1,7 +1,7 @@
 {
   "startPending": {
-    "wood": 40,
-    "metal": 22
+    "wood": 48,
+    "metal": 26
   },
   "firstParts": [
     "hull_wood",
@@ -12,56 +12,102 @@
   "awayMinSec": 60,
   "logKeep": 200,
   "mentor": {
-    "name": "볼트 영감",
+    "name": "비서 벨",
     "faces": [
       "normal",
       "smile",
       "surprise",
-      "proud"
+      "worry"
     ],
     "typeMs": 25,
     "reactionMs": 1200
   },
   "lines": {
-    "sortie": {
-      "key": "tutSortie",
-      "face": "normal"
-    },
-    "sortieBack": {
-      "key": "tutSortieBack",
-      "face": "smile"
-    },
-    "openCraft": {
-      "key": "tutOpenCraft",
-      "face": "normal"
-    },
-    "hull": {
-      "key": "tutHull",
-      "face": "normal"
-    },
-    "engine": {
-      "key": "tutEngine",
-      "face": "normal"
-    },
-    "lift": {
-      "key": "tutLift",
-      "face": "proud"
-    },
-    "assemble": {
-      "key": "tutAssemble",
-      "face": "normal"
-    },
-    "assembled": {
-      "key": "tutAssembled",
-      "face": "surprise"
-    },
-    "deliver": {
-      "key": "tutDeliver",
-      "face": "normal"
-    },
-    "levelup": {
-      "key": "tutLevelup",
-      "face": "proud"
-    }
+    "intro": [
+      {
+        "key": "tutIntro1",
+        "face": "smile"
+      },
+      {
+        "key": "tutIntro2",
+        "face": "normal"
+      }
+    ],
+    "sortie": [
+      {
+        "key": "tutSortie1",
+        "face": "normal"
+      },
+      {
+        "key": "tutSortie2",
+        "face": "normal"
+      }
+    ],
+    "sortieBack": [
+      {
+        "key": "tutSortieBack",
+        "face": "smile"
+      }
+    ],
+    "openCraft": [
+      {
+        "key": "tutOpenCraft",
+        "face": "normal"
+      }
+    ],
+    "hull": [
+      {
+        "key": "tutHull1",
+        "face": "normal"
+      },
+      {
+        "key": "tutHull2",
+        "face": "normal"
+      }
+    ],
+    "engine": [
+      {
+        "key": "tutEngine",
+        "face": "normal"
+      }
+    ],
+    "lift": [
+      {
+        "key": "tutLift",
+        "face": "normal"
+      }
+    ],
+    "assemble": [
+      {
+        "key": "tutAssemble",
+        "face": "surprise"
+      }
+    ],
+    "assembled": [
+      {
+        "key": "tutAssembled",
+        "face": "smile"
+      }
+    ],
+    "deliver": [
+      {
+        "key": "tutDeliver1",
+        "face": "normal"
+      },
+      {
+        "key": "tutDeliver2",
+        "face": "smile"
+      }
+    ],
+    "levelup": [
+      {
+        "key": "tutLevelup1",
+        "face": "surprise"
+      },
+      {
+        "key": "tutLevelup2",
+        "face": "smile"
+      }
+    ]
   }
 }

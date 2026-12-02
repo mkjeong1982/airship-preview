@@ -15,14 +15,14 @@
   },
   "features": { "quickBuild": 1, "parts": 3, "ads": 3, "facilities": 3, "grades": 4, "stats": 5 },
   "grades": { "common": 1, "fine": 4, "rare": 6 },
-  "quickBuild": { "blueprint": "scout", "parts": ["hull_wood", "engine_wood", "lift_wood"], "buildSec": 12 },
-  "sortie": { "outMs": 1800, "backMs": 1800 },
+  "quickBuild": { "blueprint": "scout", "parts": ["hull_wood", "engine_wood", "lift_wood"], "buildSec": 10 },
+  "sortie": { "outMs": 700, "backMs": 700 },
   "guides": [
-    { "id": "quick", "level": 1, "target": "craft", "text": "이거 하나면 배 한 척일세!", "face": "proud" },
-    { "id": "parts", "level": 3, "target": "craft", "text": "부품 제작, 이젠 직접 하게!", "face": "normal" },
-    { "id": "grades", "level": 4, "target": "craft", "text": "황동일세! 가끔 ★고급도!", "face": "surprise" },
-    { "id": "freighter", "level": 5, "target": "craft", "text": "수송선! 무게를 이겨야 뜨네.", "face": "proud" },
-    { "id": "shortage", "level": 5, "target": "makefix", "text": "모자라면 이걸로 만들게.", "face": "normal" },
-    { "id": "mana", "level": 6, "target": "collect", "text": "마력석일세! 강철을 만들게.", "face": "smile" }
+    { "id": "quick", "level": 1, "target": "craft", "text": "이 버튼 하나면 배 한 척이에요!", "face": "smile" },
+    { "id": "parts", "level": 3, "target": "craft", "text": "이제 부품을 직접 골라 만들어요!", "face": "smile" },
+    { "id": "grades", "level": 4, "target": "craft", "text": "황동 등장! 가끔 ★고급도 나와요!", "face": "surprise" },
+    { "id": "freighter", "level": 5, "target": "craft", "text": "수송선이에요! 무거우니 힘이 필요해요", "face": "normal" },
+    { "id": "shortage", "level": 5, "target": "makefix", "text": "모자란 부품, 여기서 만들어요~", "face": "worry" },
+    { "id": "mana", "level": 6, "target": "collect", "text": "꺄, 마력석! 강철도 만들어요!", "face": "smile" }
   ]
 }

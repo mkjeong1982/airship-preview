@@ -1,13 +1,14 @@
 {
   "offlineCapHours": 8,
   "supplyTripSec": 60,
+  "supplyFast": { "sec": 20, "untilLevel": 3 },
   "workshop": {
     "name": "제작소",
     "levels": [
       { "lv": 1, "fameToNext": 10 },
       { "lv": 2, "fameToNext": 6 },
       { "lv": 3, "fameToNext": 30 },
-      { "lv": 4, "fameToNext": 80 },
+      { "lv": 4, "fameToNext": 100 },
       { "lv": 5, "fameToNext": 160 },
       { "lv": 6, "fameToNext": 120 },
       { "lv": 7, "fameToNext": 200 },
