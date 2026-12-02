@@ -7,7 +7,6 @@
 |---|---|---|---|
 | `body-400.woff2`, `body-700.woff2` | Pretendard 1.3.9 (Regular·Bold) — https://github.com/orioncactus/pretendard | Copyright (c) 2021, Kil Hyung-jin, with Reserved Font Name **Pretendard** | 서브셋(수정본)이므로 OFL 의 예약 이름 규정에 따라 글꼴 내부 이름을 **"Airship Body"** 로 바꿈 |
 | `galmuri11-400.woff2`, `galmuri11-700.woff2` | Galmuri11 2.40.3 (Regular·Bold) — https://github.com/quiple/galmuri | Copyright (c) 2019–2025 Lee Minseo | 예약 이름 없음, 서브셋 |
-| `noto-naskh-arabic-400.woff2`, `noto-naskh-arabic-700.woff2` | Noto Naskh Arabic — https://github.com/notofonts/arabic | Copyright 2022 The Noto Project Authors | 대장장이 키우기의 서브셋 파일 재사용 |
 
 ## SIL Open Font License, Version 1.1 (요지)
 
