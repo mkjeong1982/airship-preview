@@ -1,0 +1,17 @@
+{
+  "_comment": "WP4B 상품 ID 자리(GDD §13) — 전부 draft. 스토어(App Store·Play·RevenueCat)에 만들지 말 것: 상품 ID 는 한 번 만들면 못 바꿈(사용자 사전 고지 대상). 가격은 GDD 제안가(임시).",
+  "prefix": "com.mkgamestudio.airship",
+  "products": [
+    { "id": "no_ads_speed", "storeId": "com.mkgamestudio.airship.no_ads_speed", "kind": "nonconsumable", "priceKrw": 5500, "title": "광고 제거 + 영구 시간 단축", "draft": true },
+    { "id": "pack_starter", "storeId": "com.mkgamestudio.airship.pack_starter", "kind": "nonconsumable", "priceKrw": 2900, "title": "초보 제작자 패키지", "draft": true },
+    { "id": "pack_growth", "storeId": "com.mkgamestudio.airship.pack_growth", "kind": "nonconsumable", "priceKrw": 5500, "title": "공방 성장 패키지", "draft": true },
+    { "id": "pack_master", "storeId": "com.mkgamestudio.airship.pack_master", "kind": "nonconsumable", "priceKrw": 9900, "title": "명장 제작자 패키지", "draft": true },
+    { "id": "crystal_1", "storeId": "com.mkgamestudio.airship.crystal_1", "kind": "consumable", "priceKrw": 1100, "title": "수정 한 줌", "draft": true },
+    { "id": "crystal_2", "storeId": "com.mkgamestudio.airship.crystal_2", "kind": "consumable", "priceKrw": 5500, "title": "수정 주머니", "draft": true },
+    { "id": "crystal_3", "storeId": "com.mkgamestudio.airship.crystal_3", "kind": "consumable", "priceKrw": 11000, "title": "수정 상자", "draft": true },
+    { "id": "crystal_4", "storeId": "com.mkgamestudio.airship.crystal_4", "kind": "consumable", "priceKrw": 33000, "title": "수정 궤짝", "draft": true },
+    { "id": "crystal_5", "storeId": "com.mkgamestudio.airship.crystal_5", "kind": "consumable", "priceKrw": 55000, "title": "수정 금고", "draft": true },
+    { "id": "skin_ship_1", "storeId": "com.mkgamestudio.airship.skin_ship_1", "kind": "nonconsumable", "priceKrw": 3900, "title": "비공정 스킨(자리)", "draft": true },
+    { "id": "skin_workshop_1", "storeId": "com.mkgamestudio.airship.skin_workshop_1", "kind": "nonconsumable", "priceKrw": 9900, "title": "공방 스킨(자리)", "draft": true }
+  ]
+}
