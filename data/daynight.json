@@ -1,0 +1,13 @@
+{
+  "_comment": "UI4 낮밤(임시): 게임 안 하루 = dayMinutes 분(실제 시각 기준, 씬을 다시 들어와도 이어짐). keys = 하루 중 위치(0~1)별 하늘·색조. 사이는 부드럽게 보간.",
+  "dayMinutes": 12,
+  "keys": [
+    { "t": 0.0,  "name": "day",   "skyTop": "#4C9BE0", "skyBottom": "#BFE3F7", "tint": "#000000", "tintAlpha": 0.0,  "stars": 0, "lights": 0,   "sun": 1 },
+    { "t": 0.42, "name": "day",   "skyTop": "#4C9BE0", "skyBottom": "#BFE3F7", "tint": "#000000", "tintAlpha": 0.0,  "stars": 0, "lights": 0,   "sun": 1 },
+    { "t": 0.52, "name": "dusk",  "skyTop": "#5A6FB0", "skyBottom": "#F5A96B", "tint": "#E07A3A", "tintAlpha": 0.16, "stars": 0, "lights": 0.4, "sun": 0.5 },
+    { "t": 0.6,  "name": "night", "skyTop": "#0E1A3A", "skyBottom": "#2E4A7A", "tint": "#0B1840", "tintAlpha": 0.42, "stars": 1, "lights": 1,   "sun": 0 },
+    { "t": 0.84, "name": "night", "skyTop": "#0E1A3A", "skyBottom": "#2E4A7A", "tint": "#0B1840", "tintAlpha": 0.42, "stars": 1, "lights": 1,   "sun": 0 },
+    { "t": 0.93, "name": "dawn",  "skyTop": "#5C7FC4", "skyBottom": "#F7C9A0", "tint": "#C88A6A", "tintAlpha": 0.12, "stars": 0.2, "lights": 0.3, "sun": 0.5 },
+    { "t": 1.0,  "name": "day",   "skyTop": "#4C9BE0", "skyBottom": "#BFE3F7", "tint": "#000000", "tintAlpha": 0.0,  "stars": 0, "lights": 0,   "sun": 1 }
+  ]
+}
