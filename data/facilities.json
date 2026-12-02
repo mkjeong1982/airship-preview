@@ -6,9 +6,9 @@
     "levels": [
       { "lv": 1, "fameToNext": 10 },
       { "lv": 2, "fameToNext": 6 },
-      { "lv": 3, "fameToNext": 10 },
-      { "lv": 4, "fameToNext": 30 },
-      { "lv": 5, "fameToNext": 70 },
+      { "lv": 3, "fameToNext": 30 },
+      { "lv": 4, "fameToNext": 80 },
+      { "lv": 5, "fameToNext": 160 },
       { "lv": 6, "fameToNext": 120 },
       { "lv": 7, "fameToNext": 200 },
       { "lv": 8, "fameToNext": 300 },

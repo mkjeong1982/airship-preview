@@ -1,7 +1,7 @@
 {
   "startPending": {
-    "wood": 24,
-    "metal": 14
+    "wood": 40,
+    "metal": 22
   },
   "firstParts": [
     "hull_wood",
