@@ -7,7 +7,8 @@
     "moon": { "rise": 0.54, "set": 0.96 },
     "arc": { "x0": -0.08, "x1": 1.08, "yLow": 0.56, "yHigh": 0.2 },
     "starsPerMin": 0.1,
-    "sea": { "far": 6, "front": 14, "top": 170, "frontTop": 100 }
+    "glow": { "sun": { "r": 0.4, "a": 0.3, "color": "#FFF1C2", "low": "#FFA05A" }, "moon": { "r": 0.24, "a": 0.18, "color": "#C4D8FF", "low": "#C4D8FF" }, "curve": 2.2 },
+    "sea": { "far": 6, "front": 14, "top": 170, "frontUp": 34 }
   },
   "keys": [
     { "t": 0.0,  "name": "day",   "skyTop": "#4C9BE0", "skyBottom": "#BFE3F7", "tint": "#000000", "tintAlpha": 0.0,  "stars": 0, "lights": 0,   "sun": 1 },
