@@ -1,5 +1,5 @@
 {
-  "_doc": "(HANGAR1) 격납고 — 전부 임시. capacity = 공방 레벨별 최대 보관 대수(표보다 낮은 레벨은 첫 값, 높은 레벨은 마지막 값). berths = 팝업 칸 수. dispatch = 재료 수집 파견: 시간(분)·보상 = 고물호 지금 레벨 baseMinutes 분치 × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). crew = 선원 자리(잠김, 다음 단계).",
+  "_doc": "(HANGAR1) 격납고 — 전부 임시. capacity = 공방 레벨별 최대 보관 대수(표보다 낮은 레벨은 첫 값, 높은 레벨은 마지막 값). berths = 팝업 칸 수. dispatch = 재료 수집 파견: 시간(분)·보상 = 고물호 지금 레벨 baseMinutes 분치 × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). crew = 선원 자리(잠김, 다음 단계). dispatchMax = (HANGAR1B) 레벨별 동시 파견 최대(귀환 뒤 안 받은 배도 셈).",
   "unlockLevel": 2,
   "berths": 8,
   "capacity": [
@@ -10,6 +10,11 @@
     { "lv": 6, "n": 6 },
     { "lv": 7, "n": 7 },
     { "lv": 8, "n": 8 }
+  ],
+  "dispatchMax": [
+    { "lv": 2, "n": 1 },
+    { "lv": 5, "n": 2 },
+    { "lv": 8, "n": 3 }
   ],
   "dispatch": {
     "dest": "초록빛 공중섬",
