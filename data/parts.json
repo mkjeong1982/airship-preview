@@ -84,7 +84,7 @@
         "wood": 6,
         "metal": 2
       },
-      "craftSec": 10,
+      "craftSec": 35,
       "unlockLevel": 1,
       "art": "ships/scout/hull-wood.png"
     },
@@ -102,7 +102,7 @@
         "wood": 4,
         "metal": 4
       },
-      "craftSec": 10,
+      "craftSec": 35,
       "unlockLevel": 1,
       "art": "ships/scout/engine-wood.png"
     },
@@ -119,7 +119,7 @@
         "wood": 5,
         "metal": 2
       },
-      "craftSec": 10,
+      "craftSec": 35,
       "unlockLevel": 1,
       "art": "ships/scout/lift-wood.png"
     },
@@ -137,7 +137,7 @@
         "wood": 6,
         "metal": 10
       },
-      "craftSec": 30,
+      "craftSec": 85,
       "unlockLevel": 2
     },
     {
@@ -154,7 +154,7 @@
         "wood": 4,
         "metal": 12
       },
-      "craftSec": 30,
+      "craftSec": 85,
       "unlockLevel": 2
     },
     {
@@ -170,7 +170,7 @@
         "wood": 4,
         "metal": 8
       },
-      "craftSec": 25,
+      "craftSec": 75,
       "unlockLevel": 2
     },
     {
@@ -187,7 +187,7 @@
         "metal": 20,
         "mana": 4
       },
-      "craftSec": 60,
+      "craftSec": 170,
       "unlockLevel": 4
     },
     {
@@ -204,7 +204,7 @@
         "metal": 18,
         "mana": 6
       },
-      "craftSec": 60,
+      "craftSec": 170,
       "unlockLevel": 4
     },
     {
@@ -220,7 +220,7 @@
         "metal": 12,
         "mana": 6
       },
-      "craftSec": 50,
+      "craftSec": 150,
       "unlockLevel": 4
     }
   ],

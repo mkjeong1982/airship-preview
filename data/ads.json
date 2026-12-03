@@ -1,6 +1,6 @@
 {
   "dailyLimit": 20,
-  "speedup": { "label": "광고 보고 바로 완성", "finishNow": true },
+  "speedup": { "label": "광고 보고 남은 시간 절반", "remainMul": 0.5, "minRemainingSec": 60, "_note": "BUILD2 대장장이 규칙(임시): 작업당 1회, 남은 시간 1분 넘을 때만" },
   "resources": { "label": "광고 보고 자원 받기", "minutesOfProduction": 15 },
   "crystal": { "label": "광고 보고 마석 받기", "amount": 5, "dailyLimit": 5, "_note": "UI9 임시값(PM 12/3) — 자원·바로 완성 광고 한도(dailyLimit)와 따로 셈" }
 }
