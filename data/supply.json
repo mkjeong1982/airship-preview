@@ -20,7 +20,9 @@
     "upsetRefuse": 0.3,
     "upsetCrewMul": 0.5,
     "upsetTimeMul": 1.2,
-    "riotCrewMul": 0
+    "riotCrewMul": 0,
+    "upsetSupplyMul": 0.9,
+    "riotSupplyMul": 0.7
   },
   "complaints": ["배고파요…", "오늘 저녁 뭐예요?", "빵 한 조각만…", "식량 언제 와요?"],
   "complainSec": 30
