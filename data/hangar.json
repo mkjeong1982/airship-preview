@@ -32,24 +32,29 @@
       "n": 8
     }
   ],
-  "_levels": "(HANGAR3, 전부 임시 — ART22 README 표 오면 갱신) 레벨별 격납고: 섬 단계·칸 수(capacity 와 같음)·안쪽 장식·바깥 장식(이름 — 그림은 ART22). 팝업엔 있는 칸만, 다음 레벨 예고는 아래 한 줄.",
+  "_levels": "(HANGAR3·ART22, 임시) 레벨별 격납고: 섬 단계(모듈 그림 hangar/mod/*-sN)·칸 수(capacity 와 같음)·이 레벨에 새로 생기는 안쪽 장식(decoIn 열쇠)·바깥 장식(decoOut 열쇠). 보이는 장식 = 그 레벨까지 누적, 간판(sign)은 가장 최근 것 하나만. 좌표 = hangar/mod/README.md.",
   "levels": [
     {
       "lv": 2,
       "stage": 1,
       "n": 2,
-      "inside": [],
-      "outside": []
+      "inside": [
+        "potted-fern"
+      ],
+      "outside": [
+        "sign-wood"
+      ]
     },
     {
       "lv": 3,
       "stage": 2,
       "n": 3,
       "inside": [
-        "등불"
+        "tool-rack",
+        "lantern"
       ],
       "outside": [
-        "간판 등불"
+        "wall-lantern"
       ]
     },
     {
@@ -57,10 +62,10 @@
       "stage": 2,
       "n": 4,
       "inside": [
-        "공구 선반"
+        "workbench"
       ],
       "outside": [
-        "깃발"
+        "sign-brass"
       ]
     },
     {
@@ -68,10 +73,11 @@
       "stage": 3,
       "n": 5,
       "inside": [
-        "황동 크레인"
+        "pennant",
+        "steam-pipe"
       ],
       "outside": [
-        "황동 간판"
+        "pennant"
       ]
     },
     {
@@ -79,10 +85,11 @@
       "stage": 3,
       "n": 6,
       "inside": [
-        "화분"
+        "blueprint-board",
+        "hanging-planter"
       ],
       "outside": [
-        "등불 줄"
+        "flowers"
       ]
     },
     {
@@ -90,10 +97,11 @@
       "stage": 3,
       "n": 7,
       "inside": [
-        "지도 벽걸이"
+        "gear-shelf",
+        "pressure-gauge"
       ],
       "outside": [
-        "깃발 둘"
+        "gear-crest"
       ]
     },
     {
@@ -101,10 +109,12 @@
       "stage": 4,
       "n": 8,
       "inside": [
-        "유리 천장"
+        "crane-hook",
+        "brass-plate"
       ],
       "outside": [
-        "황동 장식"
+        "sign-gold",
+        "rail-extension"
       ]
     }
   ],
@@ -174,6 +184,187 @@
       "wood": 0.3,
       "metal": 0.4,
       "mana": 1
+    }
+  },
+  "_decoIn": "안쪽 장식: 놓는 모듈(top · row0~ · floor)과 그 모듈 왼쪽 위 기준 (x, y) 기기 px. 그 줄이 없으면(칸 적음) 안 그림.",
+  "decoIn": {
+    "potted-fern": {
+      "name": "화분",
+      "at": "floor",
+      "x": 65,
+      "y": -15
+    },
+    "tool-rack": {
+      "name": "공구 걸이",
+      "at": "row0",
+      "x": 35,
+      "y": 55
+    },
+    "lantern": {
+      "name": "등불",
+      "at": "top",
+      "x": 175,
+      "y": 85
+    },
+    "pennant": {
+      "name": "깃발",
+      "at": "top",
+      "x": 805,
+      "y": 65
+    },
+    "steam-pipe": {
+      "name": "증기관",
+      "at": "row0",
+      "x": 875,
+      "y": 80
+    },
+    "workbench": {
+      "name": "작업대",
+      "at": "floor",
+      "x": 770,
+      "y": -15
+    },
+    "crane-hook": {
+      "name": "크레인 고리",
+      "at": "top",
+      "x": 475,
+      "y": 145
+    },
+    "brass-plate": {
+      "name": "황동 명판",
+      "at": "top",
+      "x": 450,
+      "y": 230
+    },
+    "blueprint-board": {
+      "name": "설계도판",
+      "at": "row1",
+      "x": 35,
+      "y": 65
+    },
+    "gear-shelf": {
+      "name": "톱니 선반",
+      "at": "row2",
+      "x": 850,
+      "y": 110
+    },
+    "hanging-planter": {
+      "name": "걸이 화분",
+      "at": "row1",
+      "x": 875,
+      "y": 45
+    },
+    "pressure-gauge": {
+      "name": "압력계",
+      "at": "row2",
+      "x": 35,
+      "y": 70
+    }
+  },
+  "_decoOut": "바깥 장식: 섬 단계별 왼쪽 위 좌표(섬 1170×1600 기기 px). 그 단계 좌표가 없으면 안 그림. sign = 간판(가장 최근 하나만, 옛 hangar/sign.png 대신).",
+  "decoOut": {
+    "sign-wood": {
+      "name": "나무 간판",
+      "sign": true,
+      "at": {
+        "1": [
+          690,
+          765
+        ],
+        "2": [
+          130,
+          570
+        ]
+      }
+    },
+    "sign-brass": {
+      "name": "황동 간판",
+      "sign": true,
+      "at": {
+        "2": [
+          130,
+          570
+        ],
+        "3": [
+          420,
+          320
+        ]
+      }
+    },
+    "sign-gold": {
+      "name": "금빛 간판",
+      "sign": true,
+      "at": {
+        "4": [
+          500,
+          415
+        ]
+      }
+    },
+    "wall-lantern": {
+      "name": "벽 등불",
+      "at": {
+        "2": [
+          80,
+          705
+        ],
+        "3": [
+          310,
+          420
+        ],
+        "4": [
+          400,
+          520
+        ]
+      }
+    },
+    "pennant": {
+      "name": "깃발",
+      "at": {
+        "3": [
+          670,
+          340
+        ],
+        "4": [
+          735,
+          435
+        ]
+      }
+    },
+    "flowers": {
+      "name": "꽃밭",
+      "at": {
+        "3": [
+          645,
+          590
+        ],
+        "4": [
+          380,
+          635
+        ]
+      }
+    },
+    "rail-extension": {
+      "name": "난간",
+      "at": {
+        "4": [
+          685,
+          680
+        ]
+      }
+    },
+    "gear-crest": {
+      "name": "톱니 문장",
+      "at": {
+        "3": [
+          590,
+          325
+        ],
+        "4": [
+          570,
+          430
+        ]
+      }
     }
   }
 }
