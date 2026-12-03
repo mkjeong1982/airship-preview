@@ -83,6 +83,12 @@
         "face": "surprise"
       }
     ],
+    "building": [
+      {
+        "key": "tutBuilding",
+        "face": "smile"
+      }
+    ],
     "assembled": [
       {
         "key": "tutAssembled",
