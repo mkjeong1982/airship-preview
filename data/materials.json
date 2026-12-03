@@ -1,7 +1,73 @@
 {
   "materials": [
-    { "id": "wood", "name": "목재", "unlockLevel": 1 },
-    { "id": "metal", "name": "금속", "unlockLevel": 1 },
-    { "id": "mana", "name": "마력석", "unlockLevel": 3 }
-  ]
+    {
+      "id": "wood",
+      "name": "목재",
+      "unlockLevel": 1
+    },
+    {
+      "id": "metal",
+      "name": "금속",
+      "unlockLevel": 1
+    },
+    {
+      "id": "mana",
+      "name": "마력석",
+      "unlockLevel": 3
+    }
+  ],
+  "specials": [
+    {
+      "id": "windwood",
+      "name": "바람나무",
+      "island": "green",
+      "desc": "수송형 부품 재료"
+    },
+    {
+      "id": "cloudsilk",
+      "name": "구름비단",
+      "island": "canyon",
+      "desc": "부양 장치 변형 · 고급 촉매"
+    },
+    {
+      "id": "emberCore",
+      "name": "화염핵",
+      "island": "volcano",
+      "desc": "전투형 부품 재료"
+    }
+  ],
+  "_specialRules": "(MAT2) 섬 특산 재료 — 전부 임시. 파견으로만 얻음(보급선 0). variant = 변형별 특산(부양 장치 칸은 변형 종류와 상관없이 liftSlot). perTier = 부품 재질 단계(1 나무·2 황동·3 강철)별 개수. fallback = 그 특산을 아직 얻을 수 없는 레벨(belowLv 미만)엔 mat × mul 로 대신(막힘 방지). catalyst = 제작 때 선택 투입(부품 1개당 n) → 고급·희귀 확률 × chanceMul.",
+  "specialRules": {
+    "variant": {
+      "combat": "emberCore",
+      "cargo": "windwood"
+    },
+    "liftSlot": "cloudsilk",
+    "perTier": [
+      1,
+      2,
+      3
+    ],
+    "fallback": {
+      "emberCore": {
+        "belowLv": 6,
+        "mat": "mana",
+        "mul": 2
+      },
+      "cloudsilk": {
+        "belowLv": 5,
+        "mat": "windwood",
+        "mul": 1
+      }
+    },
+    "catalyst": {
+      "id": "cloudsilk",
+      "n": 1,
+      "chanceMul": {
+        "fine": 2,
+        "rare": 2
+      },
+      "unlockLevel": 5
+    }
+  }
 }

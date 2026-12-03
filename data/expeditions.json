@@ -16,7 +16,11 @@
         "metal": 1,
         "mana": 1
       },
-      "card": "expeditions/green-isle.png"
+      "card": "expeditions/green-isle.png",
+      "special": {
+        "id": "windwood",
+        "perBase": 0.02
+      }
     },
     {
       "id": "canyon",
@@ -36,6 +40,10 @@
       "card": "expeditions/cloud-canyon.png",
       "req": {
         "crewAvgLv": 2
+      },
+      "special": {
+        "id": "cloudsilk",
+        "perBase": 0.02
       }
     },
     {
@@ -55,14 +63,19 @@
         "mats": {
           "wood": 0,
           "metal": 0,
-          "mana": 20
-        }
+          "mana": 0
+        },
+        "special": 4
       },
       "card": "expeditions/red-volcano.png",
       "req": {
         "crewAvgLv": 3,
         "combatGrade": "B",
         "belowMul": 0.85
+      },
+      "special": {
+        "id": "emberCore",
+        "n": 3
       }
     }
   ],
@@ -72,5 +85,7 @@
     "pMin": 0.1,
     "failKeep": 0.3
   },
-  "_req": "(SHIP2) req = 섬별 요구(임시): crewAvgLv = 탄 선원 평균 레벨 이상(미달 출발 불가), combatGrade = 권장 전투 등급(미달이면 성공 확률 × belowMul, 출발은 가능). (SHIP2) 토벌 전투력이 부품 능력치 합 → 배 전투력(공격×0.6+방어×0.4)으로 바뀌어 화산섬 권장 240 → 39(황동 표준 수송선 기준 같은 성공 확률, 임시)."
+  "_req": "(SHIP2) req = 섬별 요구(임시): crewAvgLv = 탄 선원 평균 레벨 이상(미달 출발 불가), combatGrade = 권장 전투 등급(미달이면 성공 확률 × belowMul, 출발은 가능). (SHIP2) 토벌 전투력이 부품 능력치 합 → 배 전투력(공격×0.6+방어×0.4)으로 바뀌어 화산섬 권장 240 → 39(황동 표준 수송선 기준 같은 성공 확률, 임시).",
+  "_special": "(MAT2) 특산 — gather: 특산 개수 = 기본 재료 공식 결과 합 × perBase(내림, 최소 1), 기본 재료는 × baseKeep. hunt: 성공하면 special.n, 희귀(rare.chance)면 + rare.special. 전부 임시.",
+  "baseKeep": 0.3
 }
