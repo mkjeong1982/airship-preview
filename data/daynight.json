@@ -1,6 +1,14 @@
 {
   "_comment": "UI4 낮밤(임시): 게임 안 하루 = dayMinutes 분(실제 시각 기준, 씬을 다시 들어와도 이어짐). keys = 하루 중 위치(0~1)별 하늘·색조. 사이는 부드럽게 보간.",
   "dayMinutes": 12,
+  "_sky": "UI10 하늘 흐름(임시): sun·moon = 뜨는/지는 하루 위치(rise→set, 0~1 감아 돎), 호 = 화면(노치 포함) 비율 x0→x1, 높이 yLow(지평선·섬 뒤)↔yHigh(꼭대기). starsPerMin = 게임 1분에 별이 흐르는 화면 폭 비율. sea = 섬 아래 구름바다 흐름(논리 px/초)·윗면 높이(하단 판 위에서 몇 px).",
+  "sky": {
+    "sun": { "rise": 0.9, "set": 0.58 },
+    "moon": { "rise": 0.54, "set": 0.96 },
+    "arc": { "x0": -0.08, "x1": 1.08, "yLow": 0.56, "yHigh": 0.2 },
+    "starsPerMin": 0.1,
+    "sea": { "far": 6, "front": 14, "top": 170, "frontTop": 100 }
+  },
   "keys": [
     { "t": 0.0,  "name": "day",   "skyTop": "#4C9BE0", "skyBottom": "#BFE3F7", "tint": "#000000", "tintAlpha": 0.0,  "stars": 0, "lights": 0,   "sun": 1 },
     { "t": 0.42, "name": "day",   "skyTop": "#4C9BE0", "skyBottom": "#BFE3F7", "tint": "#000000", "tintAlpha": 0.0,  "stars": 0, "lights": 0,   "sun": 1 },
