@@ -231,7 +231,6 @@
       {
         "id": "std",
         "name": "표준",
-        "short": "",
         "costMul": {},
         "statMul": {},
         "desc": "표준: 재료·능력치 그대로"
@@ -239,7 +238,6 @@
       {
         "id": "combat",
         "name": "전투형",
-        "short": "전",
         "favor": "metal",
         "costMul": {
           "metal": 1.6,
@@ -256,7 +254,6 @@
       {
         "id": "cargo",
         "name": "수송형",
-        "short": "수",
         "favor": "wood",
         "costMul": {
           "wood": 1.5,
