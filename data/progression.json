@@ -2,7 +2,7 @@
   "_doc": "goal = (UI9) 다음 목표 팝업의 '열리는 것' 목록 [아이콘, 사용자 말 한 줄](임시). 공방 레벨별 해금표 한 곳(LD1·LD1B, 2026-12-02 PM 결정, 전부 임시). unlock = 재료·부품·설계도 등장 레벨(다른 파일의 unlockLevel 을 덮어씀), features = 화면 기능 등장 레벨, grades = 등급이 나오기 시작하는 레벨. 주문 등장 레벨은 orders.json 의 unlockLevel.",
   "table": [
     { "lv": 1, "text": "체험형 튜토리얼(고물호 출항=재료 → 부품 3개 → 조립 → 납품 → 레벨업)" },
-    { "lv": 2, "text": "[정찰정 만들기] 한 버튼 제작 + 정찰정 주문", "teaser": "버튼 하나로 정찰정 뚝딱" , "goal": [["ship", "[정찰정 만들기] 버튼 하나로 정찰정을 뚝딱 만들어요"], ["order", "정찰정 주문이 들어와요"]] },
+    { "lv": 2, "text": "[정찰정 만들기] 한 버튼 제작 + 정찰정 주문", "teaser": "정찰정을 한 번에 완성" , "goal": [["ship", "[정찰정 만들기]를 누르면 정찰정이 한 번에 완성돼요"], ["order", "정찰정 주문이 들어와요"]] },
     { "lv": 3, "text": "부품 개별 제작 + 조립 + 부품 주문 + 광고 보상 + 시설 강화", "teaser": "부품을 하나씩 직접 만들어요" , "goal": [["hull", "선체·엔진·부양 장치를 하나씩 직접 만들어요"], ["craft", "만든 부품을 골라 배를 조립해요"], ["order", "부품 주문이 들어와요"], ["ad", "광고 보고 자원을 받거나 바로 완성해요"], ["workshop", "공방 시설을 강화할 수 있어요"]] },
     { "lv": 4, "text": "황동 재질 · 등급(일반/고급)", "teaser": "황동으로 더 튼튼한 부품을" , "goal": [["hull", "황동으로 더 튼튼한 부품을 만들어요"], ["level", "가끔 ★고급 부품이 나와요"]] },
     { "lv": 5, "text": "수송선 + 조립 조건(능력치 숫자 첫 등장)", "teaser": "짐 가득 싣는 수송선 제작" , "goal": [["ship", "짐 가득 싣는 수송선을 만들어요"], ["engine", "부품 능력치 숫자가 보여요 — 조립 조건을 맞춰 봐요"]] },
@@ -18,15 +18,15 @@
   "quickBuild": { "blueprint": "scout", "parts": ["hull_wood", "engine_wood", "lift_wood"], "buildSec": 10 },
   "sortie": { "outMs": 700, "backMs": 700 },
   "guides": [
-    { "id": "quick", "level": 1, "target": "craft", "text": "이 버튼 하나면 배 한 척이에요!", "face": "smile" },
+    { "id": "quick", "level": 1, "target": "craft", "text": "여길 누르면 정찰정이 바로 완성돼요!", "face": "smile" },
     { "id": "parts", "level": 3, "target": "craft", "text": "이제 부품을 직접 골라 만들어요!", "face": "smile" },
-    { "id": "grades", "level": 4, "target": "craft", "text": "황동 등장! 가끔 ★고급도 나와요!", "face": "surprise" },
-    { "id": "freighter", "level": 5, "target": "craft", "text": "수송선이에요! 무거우니 힘이 필요해요", "face": "normal" },
-    { "id": "shortage", "level": 5, "target": "makefix", "text": "모자란 부품, 여기서 만들어요~", "face": "worry" },
-    { "id": "mana", "level": 6, "target": "collect", "text": "꺄, 마력석! 강철도 만들어요!", "face": "smile" },
+    { "id": "grades", "level": 4, "target": "craft", "text": "황동 입고! 가끔 ★고급도 나와요", "face": "surprise" },
+    { "id": "freighter", "level": 5, "target": "craft", "text": "수송선은 무거워서 센 엔진이 필요해요", "face": "normal" },
+    { "id": "shortage", "level": 5, "target": "makefix", "text": "모자란 부품은 여기서 만들면 돼요~", "face": "worry" },
+    { "id": "mana", "level": 6, "target": "collect", "text": "꺄, 마력석! 이제 강철도 다뤄요!", "face": "smile" },
     { "id": "hangar", "level": 2, "target": "hangar", "text": "만든 배는 격납고에 들어가요!", "face": "smile" },
-    { "id": "hangar2", "level": 2, "target": "hangar", "text": "눌러서 팔거나 재료 모으러 보내요~", "face": "normal" },
+    { "id": "hangar2", "level": 2, "target": "hangar", "text": "배를 누르면 팔거나 파견 보내요~", "face": "normal" },
     { "id": "crew", "level": 4, "target": "hangar", "text": "선원 모집이 열렸어요!", "face": "smile" },
-    { "id": "hunt", "level": 6, "target": "hangar", "text": "화산섬 토벌! 포수를 태워요~", "face": "normal" }
+    { "id": "hunt", "level": 6, "target": "hangar", "text": "화산섬 토벌엔 포수를 꼭 태워요~", "face": "normal" }
   ]
 }
