@@ -1,4 +1,4 @@
-# v2 아이콘 26종
+# v2 아이콘 37종
 
 각 PNG는 144×144 기기 px, 투명 알파 0/255, 동일 비율 축소만 사용한다. 작은 자리에서는 20·24·32 논리px(60·72·96 기기px)로 균등 축소한다. 글자·숫자는 그림에 포함되지 않는다.
 
@@ -30,5 +30,16 @@
 | `stat-defense.png` | 리벳 방패, 방어력 |
 | `stat-cargo.png` | 상자 더미, 적재량 |
 | `stat-speed.png` | 프로펠러와 바람 선, 속도 |
+| `mat-windwood.png` | 연두빛 휜 나무와 바람 결, 바람나무 |
+| `mat-cloudsilk.png` | 구름 무늬가 있는 흰·하늘색 비단 두루마리, 구름비단 |
+| `mat-embercore.png` | 안쪽 불꽃 결이 있는 주황·붉은 돌 핵, 화염핵 |
+| `mat-wood.png` | 끈으로 묶은 판자, 기본 목재 |
+| `mat-metal.png` | 쌓인 은회색 주괴, 기본 금속 |
+| `mat-mana.png` | 여러 갈래의 푸른 결정, 기본 마력석 |
+| `mat-food.png` | 빵·소시지·사과가 든 상자, 식량 |
+| `morale-happy.png` | 웃는 선원 얼굴, 신남 |
+| `morale-ok.png` | 담담한 선원 얼굴, 보통 |
+| `morale-grumpy.png` | 찡그린 선원 얼굴과 김, 불만 |
+| `morale-angry.png` | 빨간 선원 얼굴과 번개, 폭발 |
 
-`hull`·`engine`·`lift`·`ship`은 실제 정찰정 그림에서 잘라 균등 축소한 것이라 부품과 배의 생김새가 같다. 전체 RGBA8 메모리는 2,156,544바이트(2.16MB, 2.06MiB)다. 기존 아이콘과 텍스트 대체 연결은 코드 작업이다. ART23 7종의 원본 스크립트와 20·24 논리px 확인본은 `asset_prompts/ART23/`에 있다.
+`hull`·`engine`·`lift`·`ship`은 실제 정찰정 그림에서 잘라 균등 축소한 것이라 부품과 배의 생김새가 같다. 전체 RGBA8 메모리는 3,068,928바이트(3.07MB, 2.93MiB)다. 기존 아이콘과 텍스트 대체 연결은 코드 작업이다. ART23·ART26·ART28 재현 스크립트와 20·24 논리px 확인본은 각각 `asset_prompts/ART23/`, `asset_prompts/ART26/`, `asset_prompts/ART28/`에 있다.
