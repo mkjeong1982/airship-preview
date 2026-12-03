@@ -80,7 +80,29 @@
           585,
           1452
         ],
-        "lights": null
+        "lights": null,
+        "hangarLaunch": {
+          "doorLeft": null,
+          "doorRight": null,
+          "tentFlap": [
+            700,
+            925
+          ],
+          "launchLamp": [
+            725,
+            980
+          ],
+          "shipFrom": [
+            780,
+            1010
+          ],
+          "doorOpen": null,
+          "mask": null,
+          "flyTo": [
+            1290,
+            -120
+          ]
+        }
       },
       "lots": [
         {
@@ -190,7 +212,40 @@
           208,
           1528
         ],
-        "valign": "center"
+        "valign": "center",
+        "hangarLaunch": {
+          "doorLeft": [
+            164,
+            710
+          ],
+          "doorRight": [
+            232,
+            710
+          ],
+          "tentFlap": null,
+          "launchLamp": [
+            160,
+            790
+          ],
+          "shipFrom": [
+            240,
+            850
+          ],
+          "doorOpen": [
+            68,
+            87
+          ],
+          "mask": [
+            164,
+            710,
+            319,
+            842
+          ],
+          "flyTo": [
+            1290,
+            -120
+          ]
+        }
       },
       "lots": [
         {
@@ -296,7 +351,35 @@
           74,
           1599
         ],
-        "valign": "bottom"
+        "valign": "bottom",
+        "hangarLaunch": {
+          "doorLeft": [
+            380,
+            395
+          ],
+          "doorRight": [
+            495,
+            395
+          ],
+          "tentFlap": null,
+          "launchLamp": [
+            435,
+            515
+          ],
+          "shipFrom": [
+            495,
+            550
+          ],
+          "doorOpen": [
+            100,
+            100
+          ],
+          "mask": null,
+          "flyTo": [
+            1290,
+            -120
+          ]
+        }
       },
       "lots": []
     },
@@ -398,9 +481,38 @@
           19,
           1581
         ],
-        "valign": "bottom"
+        "valign": "bottom",
+        "hangarLaunch": {
+          "doorLeft": [
+            450,
+            475
+          ],
+          "doorRight": [
+            580,
+            475
+          ],
+          "tentFlap": null,
+          "launchLamp": [
+            520,
+            615
+          ],
+          "shipFrom": [
+            580,
+            650
+          ],
+          "doorOpen": [
+            110,
+            110
+          ],
+          "mask": null,
+          "flyTo": [
+            1290,
+            -120
+          ]
+        }
       },
       "lots": []
     }
-  ]
+  ],
+  "_hangarLaunch": "(ANIM2) 파견 출발·귀환 연출 — 기기 px(섬 1170×1600). doorLeft·doorRight·tentFlap·launchLamp = 그림 왼쪽 위(ART21 README), shipFrom = 베이 바닥 가운데, doorOpen = 좌·우 문 미는 거리, mask = 문 뒤 어두운 베이 [x0,y0,x1,y1](2단계: 섬 그림 문이 닫혀 그려짐), flyTo = 날아가 사라지는 점(오른쪽 위 하늘, 임시)."
 }
