@@ -3,34 +3,177 @@
   "unlockLevel": 2,
   "berths": 8,
   "capacity": [
-    { "lv": 2, "n": 2 },
-    { "lv": 3, "n": 3 },
-    { "lv": 4, "n": 4 },
-    { "lv": 5, "n": 5 },
-    { "lv": 6, "n": 6 },
-    { "lv": 7, "n": 7 },
-    { "lv": 8, "n": 8 }
+    {
+      "lv": 2,
+      "n": 2
+    },
+    {
+      "lv": 3,
+      "n": 3
+    },
+    {
+      "lv": 4,
+      "n": 4
+    },
+    {
+      "lv": 5,
+      "n": 5
+    },
+    {
+      "lv": 6,
+      "n": 6
+    },
+    {
+      "lv": 7,
+      "n": 7
+    },
+    {
+      "lv": 8,
+      "n": 8
+    }
+  ],
+  "_levels": "(HANGAR3, 전부 임시 — ART22 README 표 오면 갱신) 레벨별 격납고: 섬 단계·칸 수(capacity 와 같음)·안쪽 장식·바깥 장식(이름 — 그림은 ART22). 팝업엔 있는 칸만, 다음 레벨 예고는 아래 한 줄.",
+  "levels": [
+    {
+      "lv": 2,
+      "stage": 1,
+      "n": 2,
+      "inside": [],
+      "outside": []
+    },
+    {
+      "lv": 3,
+      "stage": 2,
+      "n": 3,
+      "inside": [
+        "등불"
+      ],
+      "outside": [
+        "간판 등불"
+      ]
+    },
+    {
+      "lv": 4,
+      "stage": 2,
+      "n": 4,
+      "inside": [
+        "공구 선반"
+      ],
+      "outside": [
+        "깃발"
+      ]
+    },
+    {
+      "lv": 5,
+      "stage": 3,
+      "n": 5,
+      "inside": [
+        "황동 크레인"
+      ],
+      "outside": [
+        "황동 간판"
+      ]
+    },
+    {
+      "lv": 6,
+      "stage": 3,
+      "n": 6,
+      "inside": [
+        "화분"
+      ],
+      "outside": [
+        "등불 줄"
+      ]
+    },
+    {
+      "lv": 7,
+      "stage": 3,
+      "n": 7,
+      "inside": [
+        "지도 벽걸이"
+      ],
+      "outside": [
+        "깃발 둘"
+      ]
+    },
+    {
+      "lv": 8,
+      "stage": 4,
+      "n": 8,
+      "inside": [
+        "유리 천장"
+      ],
+      "outside": [
+        "황동 장식"
+      ]
+    }
   ],
   "dispatchMax": [
-    { "lv": 2, "n": 1 },
-    { "lv": 5, "n": 2 },
-    { "lv": 8, "n": 3 }
+    {
+      "lv": 2,
+      "n": 1
+    },
+    {
+      "lv": 5,
+      "n": 2
+    },
+    {
+      "lv": 8,
+      "n": 3
+    }
   ],
   "dispatch": {
     "dest": "초록빛 공중섬",
-    "minutes": { "scout": 10, "freighter": 20 },
+    "minutes": {
+      "scout": 10,
+      "freighter": 20
+    },
     "baseMinutes": 15,
-    "shipMul": { "scout": 1.0, "freighter": 2.2 },
-    "gradeMul": { "common": 1.0, "fine": 1.25, "rare": 1.6 }
+    "shipMul": {
+      "scout": 1.0,
+      "freighter": 2.2
+    },
+    "gradeMul": {
+      "common": 1.0,
+      "fine": 1.25,
+      "rare": 1.6
+    }
   },
-  "crew": { "level": 4, "seats": 3 },
+  "crew": {
+    "level": 4,
+    "seats": 3
+  },
   "_supply": "(HANGAR2) 보급선 — 전부 임시. 보급량 = 보급 항로(processor) 레벨 perMin × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). 운항 주기 × tripMul. junker = 고물호(격납고에 들어왔을 때 판매·분해 값). 분해 = 부품 재료비 × dismantleRate(재질별 내림), 명성 0. matGold = 분해 가치 골드 환산(판매가 > 분해 가치 점검용).",
   "supply": {
-    "junker": { "name": "고물호", "sellGold": 30, "dismantle": { "wood": 40, "metal": 30, "mana": 0 } },
-    "shipMul": { "junker": 1.0, "scout": 1.15, "freighter": 1.5 },
-    "gradeMul": { "common": 1.0, "fine": 1.1, "rare": 1.25 },
-    "tripMul": { "junker": 1.0, "scout": 0.9, "freighter": 1.1 },
+    "junker": {
+      "name": "고물호",
+      "sellGold": 30,
+      "dismantle": {
+        "wood": 40,
+        "metal": 30,
+        "mana": 0
+      }
+    },
+    "shipMul": {
+      "junker": 1.0,
+      "scout": 1.15,
+      "freighter": 1.5
+    },
+    "gradeMul": {
+      "common": 1.0,
+      "fine": 1.1,
+      "rare": 1.25
+    },
+    "tripMul": {
+      "junker": 1.0,
+      "scout": 0.9,
+      "freighter": 1.1
+    },
     "dismantleRate": 0.5,
-    "matGold": { "wood": 0.3, "metal": 0.4, "mana": 1 }
+    "matGold": {
+      "wood": 0.3,
+      "metal": 0.4,
+      "mana": 1
+    }
   }
 }
