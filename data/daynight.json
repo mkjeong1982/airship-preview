@@ -1,11 +1,11 @@
 {
   "_comment": "UI4 낮밤(임시): 게임 안 하루 = dayMinutes 분(실제 시각 기준, 씬을 다시 들어와도 이어짐). keys = 하루 중 위치(0~1)별 하늘·색조. 사이는 부드럽게 보간.",
   "dayMinutes": 12,
-  "_sky": "UI10 하늘 흐름(임시): sun·moon = 뜨는/지는 하루 위치(rise→set, 0~1 감아 돎), 호 = 화면(노치 포함) 비율 x0→x1, 높이 yLow(지평선·섬 뒤)↔yHigh(꼭대기). starsPerMin = 게임 1분에 별이 흐르는 화면 폭 비율. sea = 섬 아래 구름바다 흐름(논리 px/초)·윗면 높이(하단 판 위에서 몇 px).",
+  "_sky": "UI10 하늘 흐름(임시): sun·moon = 뜨는/지는 하루 위치(rise→set, 0~1 감아 돎), 호 = 화면(노치 포함) 비율 x0→x1(UI9D: 굴뚝 연기 오른쪽만 — 연기 상자+20 과 겹침 0), 높이 yLow(지평선·섬 뒤)↔yHigh(꼭대기). starsPerMin = 게임 1분에 별이 흐르는 화면 폭 비율. sea = 섬 아래 구름바다 흐름(논리 px/초)·윗면 높이(하단 판 위에서 몇 px).",
   "sky": {
     "sun": { "rise": 0.9, "set": 0.58 },
     "moon": { "rise": 0.54, "set": 0.96 },
-    "arc": { "x0": -0.08, "x1": 1.08, "yLow": 0.56, "yHigh": 0.2 },
+    "arc": { "x0": 0.58, "x1": 1.1, "yLow": 0.56, "yHigh": 0.2 },
     "starsPerMin": 0.1,
     "glow": { "sun": { "r": 0.4, "a": 0.3, "color": "#FFF1C2", "low": "#FFA05A" }, "moon": { "r": 0.24, "a": 0.18, "color": "#C4D8FF", "low": "#C4D8FF" }, "curve": 2.2 },
     "sea": { "far": 6, "front": 14, "top": 170, "frontUp": 34 }
