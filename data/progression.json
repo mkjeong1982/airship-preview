@@ -25,6 +25,8 @@
     { "id": "shortage", "level": 5, "target": "makefix", "text": "모자란 부품, 여기서 만들어요~", "face": "worry" },
     { "id": "mana", "level": 6, "target": "collect", "text": "꺄, 마력석! 강철도 만들어요!", "face": "smile" },
     { "id": "hangar", "level": 2, "target": "hangar", "text": "만든 배는 격납고에 들어가요!", "face": "smile" },
-    { "id": "hangar2", "level": 2, "target": "hangar", "text": "눌러서 팔거나 재료 모으러 보내요~", "face": "normal" }
+    { "id": "hangar2", "level": 2, "target": "hangar", "text": "눌러서 팔거나 재료 모으러 보내요~", "face": "normal" },
+    { "id": "crew", "level": 4, "target": "hangar", "text": "선원 모집이 열렸어요!", "face": "smile" },
+    { "id": "hunt", "level": 6, "target": "hangar", "text": "화산섬 토벌! 포수를 태워요~", "face": "normal" }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "_doc": "(EXPED1) 파견 섬 — 전부 임시. kind gather = 수급(보상 = 보급 항로 레벨 perMin × baseMinutes × matMul × 배 계수 × 등급 계수 × (1+선원 수급량), 안 열린 재료 0), hunt = 토벌(전투력 = 부품 능력치 합(무게 제외) × (1+선원 전투력), 성공 확률: 권장 이상 pHigh, 권장 절반 pHalf, 그 사이·아래 선형, 하한 pMin. 실패 = 골드·명성 × failKeep(정비사 있으면 선원 failKeep), 희귀 재료 없음, 배 무사). 성공·희귀는 출발 때 정해 저장(재접속으로 다시 굴리기 불가). minutes = 배별 시간(분, 선원 시간 단축 전).",
+  "islands": [
+    {
+      "id": "green",
+      "name": "초록빛 공중섬",
+      "unlockLevel": 2,
+      "kind": "gather",
+      "minutes": {
+        "scout": 10,
+        "freighter": 20
+      },
+      "baseMinutes": 15,
+      "matMul": {
+        "wood": 1,
+        "metal": 1,
+        "mana": 1
+      },
+      "card": "expeditions/green-isle.png"
+    },
+    {
+      "id": "canyon",
+      "name": "구름 협곡",
+      "unlockLevel": 5,
+      "kind": "gather",
+      "minutes": {
+        "scout": 20,
+        "freighter": 40
+      },
+      "baseMinutes": 30,
+      "matMul": {
+        "wood": 0.5,
+        "metal": 1.6,
+        "mana": 1
+      },
+      "card": "expeditions/cloud-canyon.png"
+    },
+    {
+      "id": "volcano",
+      "name": "붉은 화산섬",
+      "unlockLevel": 6,
+      "kind": "hunt",
+      "minutes": {
+        "scout": 30,
+        "freighter": 60
+      },
+      "power": 240,
+      "gold": 360,
+      "fame": 15,
+      "rare": {
+        "chance": 0.3,
+        "mats": {
+          "wood": 0,
+          "metal": 0,
+          "mana": 20
+        }
+      },
+      "card": "expeditions/red-volcano.png"
+    }
+  ],
+  "hunt": {
+    "pHigh": 0.95,
+    "pHalf": 0.4,
+    "pMin": 0.1,
+    "failKeep": 0.3
+  }
+}

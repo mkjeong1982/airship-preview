@@ -23,7 +23,7 @@
     "shipMul": { "scout": 1.0, "freighter": 2.2 },
     "gradeMul": { "common": 1.0, "fine": 1.25, "rare": 1.6 }
   },
-  "crew": { "level": 7, "seats": 3 },
+  "crew": { "level": 4, "seats": 3 },
   "_supply": "(HANGAR2) 보급선 — 전부 임시. 보급량 = 보급 항로(processor) 레벨 perMin × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). 운항 주기 × tripMul. junker = 고물호(격납고에 들어왔을 때 판매·분해 값). 분해 = 부품 재료비 × dismantleRate(재질별 내림), 명성 0. matGold = 분해 가치 골드 환산(판매가 > 분해 가치 점검용).",
   "supply": {
     "junker": { "name": "고물호", "sellGold": 30, "dismantle": { "wood": 40, "metal": 30, "mana": 0 } },

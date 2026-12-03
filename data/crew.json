@@ -1,0 +1,83 @@
+{
+  "_doc": "(CREW1) 선원 — 전부 임시. unlockLevel = 모집 해금 공방 레벨. perBerth = 보유 최대 = 격납고 최대 대수 × perBerth. jobs = 직업(모집 비용 골드). effects = 배에 탄 선원 합(gather = 수급, hunt = 토벌): yield 수급량 +, time 시간 −(합, 하한 timeFloor), power 전투력 +, failKeep = 토벌 실패 때 보상 비율(정비사). captain mul = 선장 1명 이상이면 yield·time·power 보너스 ×mul(여러 명이어도 한 번).",
+  "unlockLevel": 4,
+  "perBerth": 3,
+  "timeFloor": 0.5,
+  "jobs": [
+    {
+      "id": "explorer",
+      "name": "탐험가",
+      "cost": 80,
+      "desc": "수급량 +20%"
+    },
+    {
+      "id": "navigator",
+      "name": "항해사",
+      "cost": 100,
+      "desc": "수급·토벌 시간 −15%"
+    },
+    {
+      "id": "engineer",
+      "name": "기관사",
+      "cost": 100,
+      "desc": "수급 시간 −10% · 토벌 전투력 +5%"
+    },
+    {
+      "id": "gunner",
+      "name": "포수",
+      "cost": 120,
+      "desc": "토벌 전투력 +25%"
+    },
+    {
+      "id": "mechanic",
+      "name": "정비사",
+      "cost": 90,
+      "desc": "수급량 +5% · 토벌 실패 손실 절반"
+    },
+    {
+      "id": "captain",
+      "name": "선장",
+      "cost": 150,
+      "desc": "모든 효과 ×1.2(한 명만)"
+    }
+  ],
+  "effects": {
+    "explorer": {
+      "gather": {
+        "yield": 0.2
+      }
+    },
+    "navigator": {
+      "gather": {
+        "time": 0.15
+      },
+      "hunt": {
+        "time": 0.15
+      }
+    },
+    "engineer": {
+      "gather": {
+        "time": 0.1
+      },
+      "hunt": {
+        "power": 0.05
+      }
+    },
+    "gunner": {
+      "hunt": {
+        "power": 0.25
+      }
+    },
+    "mechanic": {
+      "gather": {
+        "yield": 0.05
+      },
+      "hunt": {
+        "failKeep": 0.5
+      }
+    },
+    "captain": {
+      "mul": 1.2
+    }
+  }
+}
