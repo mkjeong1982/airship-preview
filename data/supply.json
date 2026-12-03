@@ -11,6 +11,7 @@
     "start": 70,
     "upPer10Min": 5,
     "downPer10Min": 10,
+    "shortPer10Min": 20,
     "offlineFloor": 15,
     "excited": 80,
     "normal": 40,
