@@ -1,0 +1,47 @@
+{
+  "_doc": "(SHIP2) 등급 기준표 — 전부 임시. ships[배].combat/transport = B·A·S 하한(전투력·수송력). 기준(설계 3절): 나무 표준 일반 = C 상단(B 하한 = 그 값 ×1.05), 황동 표준 = B, 황동 특화(전부 같은 변형) = A(하한 = 그 값 ×0.97), 강철 특화 + 고급 = S(하한 = 그 값 ×0.97). 수송선은 적재 배율(hold)로 수송 기준이 높음. baseTransport = 나무 표준 일반 수송력(수급 보상 배율 1). supplyMul = 보급선 계수(수송 등급, HANGAR2 등급 계수 대체). gather = 수급 보상 × (수송력/baseTransport)^pow, 상한 cap.",
+  "order": [
+    "C",
+    "B",
+    "A",
+    "S"
+  ],
+  "ships": {
+    "scout": {
+      "combat": [
+        14.7,
+        39.4,
+        113.5
+      ],
+      "transport": [
+        23.3,
+        49.8,
+        94.9
+      ],
+      "baseTransport": 22.2
+    },
+    "freighter": {
+      "combat": [
+        14.7,
+        39.4,
+        113.5
+      ],
+      "transport": [
+        25.4,
+        69.7,
+        147.7
+      ],
+      "baseTransport": 24.2
+    }
+  },
+  "supplyMul": {
+    "C": 0.9,
+    "B": 1,
+    "A": 1.15,
+    "S": 1.3
+  },
+  "gather": {
+    "pow": 0.5,
+    "cap": 2
+  }
+}

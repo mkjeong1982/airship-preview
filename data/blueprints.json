@@ -1,6 +1,44 @@
 {
   "blueprints": [
-    { "id": "scout", "name": "정찰정", "slots": ["hull", "engine", "lift"], "frameWeight": 8, "requirePower": 8, "basePrice": 60, "sellFame": 2, "assembleSec": 5, "unlockLevel": 1, "art": "ships/scout" },
-    { "id": "freighter", "name": "수송선", "slots": ["hull", "engine", "lift"], "frameWeight": 16, "requirePower": 20, "basePrice": 220, "sellFame": 6, "assembleSec": 15, "unlockLevel": 2 }
-  ]
+    {
+      "id": "scout",
+      "name": "정찰정",
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "frameWeight": 8,
+      "requirePower": 8,
+      "basePrice": 60,
+      "sellFame": 2,
+      "assembleSec": 5,
+      "unlockLevel": 1,
+      "art": "ships/scout",
+      "crewSeats": 2,
+      "crewMin": 1,
+      "crewLevel": 1,
+      "hold": 1
+    },
+    {
+      "id": "freighter",
+      "name": "수송선",
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "frameWeight": 16,
+      "requirePower": 20,
+      "basePrice": 220,
+      "sellFame": 6,
+      "assembleSec": 15,
+      "unlockLevel": 2,
+      "crewSeats": 3,
+      "crewMin": 2,
+      "crewLevel": 2,
+      "hold": 2.2
+    }
+  ],
+  "_spec": "(SHIP2) 사양 — 전부 임시. crewSeats = 선원 자리, crewMin = 최소 탑승(선원 해금 뒤부터 — 그 전엔 견습 자동), crewLevel = 권장 선원 레벨(평균, 안내만), hold = 적재 배율(수송력 계산)."
 }

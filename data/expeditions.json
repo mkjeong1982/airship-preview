@@ -33,7 +33,10 @@
         "metal": 1.6,
         "mana": 1
       },
-      "card": "expeditions/cloud-canyon.png"
+      "card": "expeditions/cloud-canyon.png",
+      "req": {
+        "crewAvgLv": 2
+      }
     },
     {
       "id": "volcano",
@@ -44,7 +47,7 @@
         "scout": 30,
         "freighter": 60
       },
-      "power": 240,
+      "power": 39,
       "gold": 360,
       "fame": 15,
       "rare": {
@@ -55,7 +58,12 @@
           "mana": 20
         }
       },
-      "card": "expeditions/red-volcano.png"
+      "card": "expeditions/red-volcano.png",
+      "req": {
+        "crewAvgLv": 3,
+        "combatGrade": "B",
+        "belowMul": 0.85
+      }
     }
   ],
   "hunt": {
@@ -63,5 +71,6 @@
     "pHalf": 0.4,
     "pMin": 0.1,
     "failKeep": 0.3
-  }
+  },
+  "_req": "(SHIP2) req = 섬별 요구(임시): crewAvgLv = 탄 선원 평균 레벨 이상(미달 출발 불가), combatGrade = 권장 전투 등급(미달이면 성공 확률 × belowMul, 출발은 가능). (SHIP2) 토벌 전투력이 부품 능력치 합 → 배 전투력(공격×0.6+방어×0.4)으로 바뀌어 화산섬 권장 240 → 39(황동 표준 수송선 기준 같은 성공 확률, 임시)."
 }
