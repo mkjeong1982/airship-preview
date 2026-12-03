@@ -82,8 +82,14 @@
         ],
         "lights": null,
         "hangarLaunch": {
-          "doorLeft": null,
-          "doorRight": null,
+          "doorLeft": [
+            445,
+            630
+          ],
+          "doorRight": [
+            570,
+            630
+          ],
           "tentFlap": null,
           "launchLamp": [
             450,
@@ -93,8 +99,16 @@
             570,
             830
           ],
-          "doorOpen": null,
-          "mask": null,
+          "doorOpen": [
+            137,
+            137
+          ],
+          "mask": [
+            445,
+            630,
+            695,
+            840
+          ],
           "flyTo": [
             1290,
             -120
@@ -231,8 +245,14 @@
         ],
         "valign": "center",
         "hangarLaunch": {
-          "doorLeft": null,
-          "doorRight": null,
+          "doorLeft": [
+            400,
+            630
+          ],
+          "doorRight": [
+            557,
+            630
+          ],
           "tentFlap": null,
           "launchLamp": [
             437,
@@ -242,8 +262,16 @@
             557,
             830
           ],
-          "doorOpen": null,
-          "mask": null,
+          "doorOpen": [
+            169,
+            169
+          ],
+          "mask": [
+            400,
+            630,
+            715,
+            840
+          ],
           "flyTo": [
             1290,
             -120
