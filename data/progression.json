@@ -24,6 +24,8 @@
     { "id": "freighter", "level": 5, "target": "craft", "text": "수송선은 무거워서 센 엔진이 필요해요", "face": "normal" },
     { "id": "shortage", "level": 5, "target": "makefix", "text": "모자란 부품은 여기서 만들면 돼요~", "face": "worry" },
     { "id": "mana", "level": 6, "target": "collect", "text": "꺄, 마력석! 이제 강철도 다뤄요!", "face": "smile" },
+    { "id": "layoutHangar", "level": 2, "target": "hangar", "text": "가운데 큰 문이 격납고예요!", "face": "smile" },
+    { "id": "layoutDock", "level": 2, "target": "dock", "text": "오른쪽 부두는 조립 도크예요!", "face": "normal" },
     { "id": "hangar", "level": 2, "target": "hangar", "text": "만든 배는 격납고에 들어가요!", "face": "smile" },
     { "id": "hangar2", "level": 2, "target": "hangar", "text": "배를 누르면 팔거나 파견 보내요~", "face": "normal" },
     { "id": "crew", "level": 4, "target": "hangar", "text": "선원 모집이 열렸어요!", "face": "smile" },

@@ -35,18 +35,18 @@
         ],
         "hangar": {
           "zone": [
-            690,
-            860,
-            880,
-            1030
+            445,
+            630,
+            695,
+            840
           ],
           "tag": [
-            775,
-            1060
+            570,
+            862
           ],
           "sign": [
-            775,
-            700
+            570,
+            610
           ],
           "signSize": [
             150,
@@ -84,17 +84,14 @@
         "hangarLaunch": {
           "doorLeft": null,
           "doorRight": null,
-          "tentFlap": [
-            700,
-            925
-          ],
+          "tentFlap": null,
           "launchLamp": [
-            725,
-            980
+            450,
+            785
           ],
           "shipFrom": [
-            780,
-            1010
+            570,
+            830
           ],
           "doorOpen": null,
           "mask": null,
@@ -107,9 +104,21 @@
           [
             130,
             400,
-            830,
+            445,
             850
+          ],
+          [
+            445,
+            400,
+            830,
+            630
           ]
+        ],
+        "partsShop": [
+          690,
+          860,
+          880,
+          1030
         ]
       },
       "lots": [
@@ -164,18 +173,18 @@
         ],
         "hangar": {
           "zone": [
-            85,
-            620,
-            350,
-            880
+            400,
+            630,
+            715,
+            840
           ],
           "tag": [
-            215,
-            650
+            557,
+            862
           ],
           "sign": [
-            215,
-            600
+            557,
+            610
           ],
           "signSize": [
             150,
@@ -222,33 +231,19 @@
         ],
         "valign": "center",
         "hangarLaunch": {
-          "doorLeft": [
-            164,
-            710
-          ],
-          "doorRight": [
-            232,
-            710
-          ],
+          "doorLeft": null,
+          "doorRight": null,
           "tentFlap": null,
           "launchLamp": [
-            160,
-            790
+            437,
+            785
           ],
           "shipFrom": [
-            240,
-            850
+            557,
+            830
           ],
-          "doorOpen": [
-            68,
-            87
-          ],
-          "mask": [
-            164,
-            710,
-            319,
-            842
-          ],
+          "doorOpen": null,
+          "mask": null,
           "flyTo": [
             1290,
             -120
@@ -259,8 +254,20 @@
             360,
             300,
             960,
-            860
+            630
+          ],
+          [
+            715,
+            630,
+            960,
+            840
           ]
+        ],
+        "partsShop": [
+          85,
+          620,
+          350,
+          880
         ]
       },
       "lots": [
@@ -559,5 +566,6 @@
     }
   ],
   "_hangarLaunch": "(ANIM2) 파견 출발·귀환 연출 — 기기 px(섬 1170×1600). doorLeft·doorRight·tentFlap·launchLamp = 그림 왼쪽 위(ART21 README), shipFrom = 베이 바닥 가운데, doorOpen = 좌·우 문 미는 거리, mask = 문 뒤 어두운 베이 [x0,y0,x1,y1](2단계: 섬 그림 문이 닫혀 그려짐), flyTo = 날아가 사라지는 점(오른쪽 위 하늘, 임시).",
-  "_workshopZones": "(FIX-WORKSHOP-LV-SIGN, 임시) 공방 건물 터치 영역(섬 기기 px 사각형들, 격납고 zone·도크와 안 겹치게) — 탭 = 시설 강화. 첫 사각형 위 가운데 = [강화] 배지."
+  "_workshopZones": "(FIX-WORKSHOP-LV-SIGN, 임시) 공방 건물 터치 영역(섬 기기 px 사각형들, 격납고 zone·도크와 안 겹치게) — 탭 = 시설 강화. 첫 사각형 위 가운데 = [강화] 배지.",
+  "_layout1": "(ISLAND-LAYOUT1, 임시) 그림대로: 본관 가운데 큰 문 = 격납고(hangar.zone·tag·출발 연출), 오른쪽 부두(ship) = 조립 도크, 천막·옆 창고(partsShop) = 부품 작업장(탭 = 제작). 단계 1·2는 큰 문에 맞는 문짝 그림이 없어 문짝 없이(안쪽 어둠에서 배가 나옴)."
 }
