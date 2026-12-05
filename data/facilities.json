@@ -1,7 +1,7 @@
 {
   "offlineCapHours": 8,
-  "supplyTripSec": 60,
-  "supplyFast": { "sec": 20, "untilLevel": 3 },
+  "supplyTripSec": 600,
+  "supplyFast": { "sec": 20, "untilLevel": 1 },
   "workshop": {
     "name": "제작소",
     "levels": [
