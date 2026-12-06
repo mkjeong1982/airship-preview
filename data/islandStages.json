@@ -1,5 +1,5 @@
 {
-  "_note": "(ISLAND-STAGE, LD2 — 전부 임시) 좌표 = 섬 캔버스 1170×1600 기기 px. approved=false 단계는 fallback 단계(3)로 그린다. pieces: null = 숨김, [x,y] = 조각 왼쪽 위(연기·깃발·폭포 시트) 또는 가운데(톱니). lots = 해금 전 공터(그림 속), 해금되면 그 자리에 시설. facilitySign = 제작소 팻말 왼쪽 위. 섬 캔버스 세로 위치는 단계의 가장 낮은 칸(제작대·정박대)이 하단 버튼 위에 오게. opaque = 섬 그림 불투명(알파≥128) 세로 범위, valign center = HUD 아래~하단 버튼 위 가운데(칸이 버튼에 닿으면 바닥 맞춤), bottom = 가장 낮은 칸 바닥 맞춤. claimAt = 일괄 수령 버튼 위 가운데(없으면 칸 위). lights = 밤 등불 오버레이(위 1080px, null = 없음, 키 없으면 workshop/lights-night.png). docks = 정박대 전부(첫 칸 = ship, 나머지는 빈 정박대 표시 — 동시 조립은 추후). lot facility crew = 선원 해금(Lv4) 때 세움.",
+  "_note": "(ISLAND-STAGE, LD2 — 전부 임시) 좌표 = 섬 캔버스 1170×1600 기기 px. approved=false 단계는 fallback 단계(3)로 그린다. pieces: null = 숨김, [x,y] = 조각 왼쪽 위(연기·깃발·폭포 시트) 또는 가운데(톱니) · crane-hook = 크레인 팔 끝 줄 기준점(TERMINAL1 — terminal 있는 단계는 ART32 터미널 팔 끝 고리). terminal = ART32 터미널 그림 왼쪽 위·배율, supplyBoardScale = 전광판 배율. lots = 해금 전 공터(그림 속), 해금되면 그 자리에 시설. facilitySign = 제작소 팻말 왼쪽 위. 섬 캔버스 세로 위치는 단계의 가장 낮은 칸(제작대·정박대)이 하단 버튼 위에 오게. opaque = 섬 그림 불투명(알파≥128) 세로 범위, valign center = HUD 아래~하단 버튼 위 가운데(칸이 버튼에 닿으면 바닥 맞춤), bottom = 가장 낮은 칸 바닥 맞춤. claimAt = 일괄 수령 버튼 위 가운데(없으면 칸 위). lights = 밤 등불 오버레이(위 1080px, null = 없음, 키 없으면 workshop/lights-night.png). docks = 정박대 전부(첫 칸 = ship, 나머지는 빈 정박대 표시 — 동시 조립은 추후). lot facility crew = 선원 해금(Lv4) 때 세움.",
   "fallback": 3,
   "transition": {
     "ms": 2000,
@@ -233,8 +233,8 @@
           ],
           "gear-2": null,
           "crane-hook": [
-            1005,
-            415
+            1035,
+            518
           ],
           "lights-night": [
             0,
@@ -302,9 +302,11 @@
           880
         ],
         "supplyBoard": [
-          680,
-          497
-        ]
+          700,
+          510
+        ],
+        "supplyBoardScale": 0.58,
+        "terminal": { "at": [670, 430], "k": 0.76 }
       },
       "lots": [
         {
@@ -390,8 +392,8 @@
             767
           ],
           "crane-hook": [
-            810,
-            230
+            792,
+            261
           ],
           "lights-night": [
             0,
