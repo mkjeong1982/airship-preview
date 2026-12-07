@@ -73,6 +73,7 @@
           24,
           330
         ],
+        "opaqueX": [69, 1101],
         "opaque": [
           334,
           1441
@@ -237,7 +238,7 @@
             545
           ],
           "gear-2": null,
-          "crane-hook": [1613, 451],
+          "crane-hook": [-33, 617],
           "lights-night": [
             0,
             0
@@ -245,6 +246,7 @@
           "lights-dock": null
         },
         "lights": "workshop/stages/lights-s2.png",
+        "opaqueX": [68, 1103],
         "opaque": [
           208,
           1528
@@ -303,17 +305,16 @@
           350,
           880
         ],
-        "supplyBoard": [1278, 443],
+        "supplyBoard": [-368, 609],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [1248, 363], "k": 0.76 },
-        "supplyDock": [1278, 233],
-        "bridge": { "at": [1100, 834], "size": "m" },
-        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [1248, 698] },
+        "terminal": { "at": [-398, 529], "k": 0.76 },
+        "supplyDock": [-368, 399],
+        "bridge": { "at": [55, 823], "size": "s" },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-398, 864] },
         "town": {
           "pubInn": [85, 550], "pubK": 1.4,
-          "escalator": [1102, 604], "escK": 1.4,
-          "toPub": [[1247, 664], [1147, 864, "ride"], [1100, 862], [1060, 856], [930, 852], [700, 856], [420, 856], [260, 846], [205, 836]],
-          "toWork": [[1247, 664], [1147, 864, "ride"], [1100, 862], [1060, 856], [930, 852], [700, 852], [557, 846]],
+          "toPub": [[55, 852], [90, 852], [150, 850], [205, 836]],
+          "toWork": [[55, 852], [90, 852], [300, 852], [557, 846]],
           "tables": [[255, 834], [318, 834]],
           "innWindow": [242, 655]
         }
@@ -421,6 +422,7 @@
           42,
           642
         ],
+        "opaqueX": [43, 1113],
         "opaque": [
           74,
           1599
@@ -572,6 +574,7 @@
           "lights-dock": null
         },
         "lights": "workshop/stages/lights-s4.png",
+        "opaqueX": [22, 1147],
         "opaque": [
           19,
           1581
