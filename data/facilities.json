@@ -44,7 +44,7 @@
     ]
   },
   "trade": {
-    "name": "교역소",
+    "name": "주문 게시판",
     "levels": [
       { "lv": 1, "orderSlots": 2, "cost": 0, "requiresWorkshop": 1 },
       { "lv": 2, "orderSlots": 3, "cost": 250, "requiresWorkshop": 3, "buildSec": 450 },
