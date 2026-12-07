@@ -15,6 +15,7 @@
       "approved": true,
       "bell": "공방이 새로 태어났어요~",
       "layout": {
+        "chimneys": [[380, 336, 1]],
         "benches": [
           [
             215,
@@ -170,11 +171,13 @@
       "id": 2,
       "name": "손본 공방",
       "minLevel": 3,
-      "island": "workshop/stages/island-s2.png",
+      "island": "workshop/weather/island-s2-no-flag.png",
       "interior": null,
       "approved": true,
       "bell": "공방을 손봤어요! 반짝반짝~",
       "layout": {
+        "chimneys": [[400, 258, 1], [480, 298, 0.8]],
+        "roofBoard": [520, 245], "sock": [612, 212],
         "benches": [
           [
             340,
@@ -328,6 +331,8 @@
       "approved": true,
       "bell": "황동 공방 완성! 멋져요~",
       "layout": {
+        "chimneys": [[418, 115, 1], [600, 201, 0.8]],
+        "roofBoard": [460, 125], "sock": [551, 90],
         "benches": [
           [
             365,
@@ -466,11 +471,13 @@
       "id": 4,
       "name": "명장의 공방",
       "minLevel": 8,
-      "island": "workshop/stages/island-s4.png",
+      "island": "workshop/weather/island-s4-no-flag.png",
       "interior": null,
       "approved": true,
       "bell": "명장의 공방이에요! 대단해요~",
       "layout": {
+        "chimneys": [[395, 191, 1], [460, 209, 0.8]],
+        "roofBoard": [460, 155], "sock": [544, 121],
         "benches": [
           [
             335,

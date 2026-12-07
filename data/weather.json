@@ -1,0 +1,147 @@
+{
+  "_comment": "WEATHER1 날씨(임시, 장식 — 게임 수치 영향 0). 시각을 slotMin 분 칸으로 나눠, epochSlots 칸 묶음마다 seed 로 날씨 덩어리(지속 minSlots~maxSlots 칸 = 20~60분)를 정함 → 같은 시각 = 같은 날씨. 바뀔 때 blendMin 분에 걸쳐 섞임. 풍속 m/s(부호 = 풍향: + 오른쪽으로 붊), 기온 °C·습도 % 범위, nightTemp = 밤(등불 1)일 때 기온 보정. weight = 뽑힐 비율.",
+  "seed": 20261207,
+  "slotMin": 10,
+  "epochSlots": 36,
+  "minSlots": 2,
+  "maxSlots": 6,
+  "blendMin": 1.5,
+  "nightTemp": -6,
+  "kinds": {
+    "clear": {
+      "weight": 42,
+      "wind": [
+        0,
+        3
+      ],
+      "temp": [
+        16,
+        24
+      ],
+      "hum": [
+        30,
+        50
+      ],
+      "cloud": 0,
+      "dark": 0
+    },
+    "cloud": {
+      "weight": 30,
+      "wind": [
+        1,
+        5
+      ],
+      "temp": [
+        13,
+        20
+      ],
+      "hum": [
+        50,
+        70
+      ],
+      "cloud": 0.6,
+      "dark": 0.05
+    },
+    "wind": {
+      "weight": 10,
+      "wind": [
+        8,
+        13
+      ],
+      "temp": [
+        11,
+        18
+      ],
+      "hum": [
+        35,
+        55
+      ],
+      "cloud": 0.35,
+      "dark": 0
+    },
+    "rain": {
+      "weight": 10,
+      "wind": [
+        2,
+        7
+      ],
+      "temp": [
+        9,
+        15
+      ],
+      "hum": [
+        80,
+        95
+      ],
+      "cloud": 0.9,
+      "dark": 0.18
+    },
+    "snow": {
+      "weight": 4,
+      "wind": [
+        0,
+        4
+      ],
+      "temp": [
+        -6,
+        1
+      ],
+      "hum": [
+        70,
+        90
+      ],
+      "cloud": 0.8,
+      "dark": 0.1
+    },
+    "storm": {
+      "weight": 4,
+      "wind": [
+        10,
+        16
+      ],
+      "temp": [
+        8,
+        13
+      ],
+      "hum": [
+        88,
+        99
+      ],
+      "cloud": 1,
+      "dark": 0.38
+    }
+  },
+  "windsock": {
+    "breeze": 3,
+    "strong": 8
+  },
+  "_effects": "WEATHER1B 운항 영향(임시): 심각도 0 = 맑음·구름(풍속 < windSevere), 1 = 강풍(풍속 ≥ windSevere)·비·눈, 2 = 폭풍. 내성 = 재질(나무 0·황동 1·강철 2, 부품 중 가장 낮은 단계) + 배 등급(일반 0·고급 1·희귀 2, 부품 중 가장 낮은 등급), 고물호 0. delay[내성] = [심각도1 배율, 심각도2 배율(null = 출항 불가·비행 중 멈춤)] — 진행 속도 = 1/배율. advice: 벨 조언 간격(시간)·승객 불만 세션당 최대.",
+  "windSevere": 8,
+  "delay": [
+    [
+      1.3,
+      null
+    ],
+    [
+      1.2,
+      1.6
+    ],
+    [
+      1.1,
+      1.35
+    ],
+    [
+      1.05,
+      1.15
+    ],
+    [
+      1.0,
+      1.05
+    ]
+  ],
+  "advice": {
+    "bellHours": 6,
+    "paxPerSession": 3,
+    "paxPerDelay": 2
+  }
+}
