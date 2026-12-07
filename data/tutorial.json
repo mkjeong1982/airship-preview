@@ -43,6 +43,16 @@
         "face": "normal"
       }
     ],
+    "claimSupply": [
+      {
+        "key": "tutClaim1",
+        "face": "surprise"
+      },
+      {
+        "key": "tutClaim2",
+        "face": "smile"
+      }
+    ],
     "sortieBack": [
       {
         "key": "tutSortieBack",

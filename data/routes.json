@@ -1,0 +1,65 @@
+{
+  "_doc": "(ROUTE1 · LD4) 정기 노선 운영 — 전부 임시(md_docs/LEVEL-DESIGN-ROUTES.md 표 그대로). 본토(루미나르 본토) = 지금 보급선(보급량·식량 규칙 그대로) + 정산·운항비·보급 계약. 다른 노선 = 치안 ≥ minSec + 섬 해금, 격납고 배 1척 지정. 왕복 = 편도 × 2 × tripMul × 날씨(WEATHER1B). 도착: 재료 = 그 섬 수급 1회분 × matShare, 정산 = 승객(적재 ÷ paxPerCargo, 최소 paxMin) × 운임(편도 분 × farePerMin) × share ÷ 지연 배율(날씨 + 착륙 대기). 선착장 = 공방 레벨표, 하역 unloadMin, 겹치면 공중 대기.",
+  "mainland": "루미나르 본토",
+  "routes": [
+    { "id": "main", "name": "본토 항로", "island": null, "oneWayMin": 10 },
+    { "id": "green", "name": "초록 항로", "island": "green", "oneWayMin": 20 },
+    { "id": "canyon", "name": "협곡 항로", "island": "canyon", "oneWayMin": 30 },
+    { "id": "volcano", "name": "화산 항로", "island": "volcano", "oneWayMin": 40, "cargo": { "baseMinutes": 40, "matMul": { "wood": 0, "metal": 0.5, "mana": 1.2 } } }
+  ],
+  "security": {
+    "ok": 34,
+    "fail": 10,
+    "minSec": 30,
+    "decayPerHour": 0.5,
+    "perTrip": 1,
+    "_hunt": "초록·협곡 치안 토벌(화산은 기존 토벌이 치안도 올림) — 권장 전투력·보상(기존 hunt 공식 재사용, 임시).",
+    "hunt": {
+      "green": { "power": 12, "gold": 60, "fame": 4 },
+      "canyon": { "power": 24, "gold": 140, "fame": 8 }
+    },
+    "escortPerMin": 6
+  },
+  "pirates": {
+    "perPt": 0.004,
+    "escortMul": 0.5,
+    "stormMul": 0.5,
+    "_w": "결과 비중(r = 배 전투력 / 섬 권장): r ≥ 1.5 쫓아냄 ×2 · 좌초·납치 ×0.5, r < 0.7 반대.",
+    "weights": { "chase": 35, "toll": 30, "minor": 20, "damage": 10, "ground": 4, "kidnap": 1 },
+    "chaseSec": 2,
+    "minorHit": 15,
+    "damageHit": 40,
+    "groundHit": 60,
+    "rescueGoldPerMin": 6,
+    "ransomRate": 0.4,
+    "holdHours": 72
+  },
+  "matShare": 0.5,
+  "settle": { "paxPerCargo": 5, "paxMin": 2, "farePerMin": 1, "share": 0.5, "mainPax": 1.5, "mainOp": 0.7 },
+  "opPerMin": 0.8,
+  "opSize": { "junker": 1.0, "scout": 0.8, "freighter": 1.2 },
+  "wear": { "1": 5, "2": 3, "3": 2 },
+  "worn": 30,
+  "accident": { "p": 0.02, "resK": 0.2, "stormMul": 3, "wornMul": 2, "hit": 30 },
+  "repair": { "matRate": 0.3, "secPerPt": 6, "maxSec": 600 },
+  "berths": [{ "lv": 1, "n": 1 }, { "lv": 5, "n": 2 }, { "lv": 7, "n": 3 }, { "lv": 10, "n": 4 }],
+  "unloadMin": 2,
+  "contract": {
+    "_doc": "(LD4 §9.3) 본토 보급 계약 — 재료 양 × mat, 하루 비용 = 보통 계약 하루 재료량 × matGold × costK × cost, 매시간 나눠 차감. 골드 부족이면 알뜰로.",
+    "costK": 0.02,
+    "tiers": { "lean": { "mat": 0.7, "cost": 0.6 }, "normal": { "mat": 1, "cost": 1 }, "rich": { "mat": 1.3, "cost": 1.5 } }
+  },
+  "mood": {
+    "_doc": "(LD4 §9.4) 주민 = 사기 단계 값 · 방문객 = base + 계약 + 펍 − 지연 · 활성도 = 평균 → 명성 ±5%, 방문객 → 승객 ±20%.",
+    "resident": { "excited": 90, "normal": 70, "upset": 40, "riot": 15 },
+    "visitorBase": 55,
+    "contract": { "lean": -15, "normal": 0, "rich": 15 },
+    "pub": 10,
+    "delayK": 60,
+    "paxK": 0.2,
+    "fameHi": 80,
+    "fameLo": 40,
+    "fameK": 0.05
+  },
+  "logMax": 20
+}
