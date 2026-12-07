@@ -190,5 +190,24 @@
     "loseSec": 5,
     "loseHit": 30,
     "rewardPerMin": 3
+  },
+  "islandFlow": {
+    "_doc": "(ROUTE1C · LD4 §11.1B) 섬 치안 = 기본값(patrol.islandSec) + 흐름(하루마다 시드 값 ±amp, 사이는 직선) + 섬 사건(slotDays 마다 p 확률, 2~3일 — pirate −10 / festival +5) + 항로 안정 효과(우리 항로 치안 ≥ stableSec 이면 하루 +perDay, < unstableSec 이면 −perDay, 기본값 ±driftMax). 전부 임시.",
+    "amp": 8,
+    "slotDays": 4,
+    "p": 0.5,
+    "pirateP": 0.6,
+    "events": {
+      "pirate": -10,
+      "festival": 5
+    },
+    "durDays": [
+      2,
+      3
+    ],
+    "stableSec": 70,
+    "unstableSec": 30,
+    "perDay": 1,
+    "driftMax": 15
   }
 }
