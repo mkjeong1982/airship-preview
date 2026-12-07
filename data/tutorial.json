@@ -124,6 +124,58 @@
         "key": "tutLevelup2",
         "face": "smile"
       }
+    ],
+    "crewNeed": [
+      {
+        "key": "tutCrewNeed1",
+        "face": "worry"
+      },
+      {
+        "key": "tutCrewNeed2",
+        "face": "normal"
+      }
+    ],
+    "crewHire": [
+      {
+        "key": "tutCrewHire",
+        "face": "smile"
+      }
+    ],
+    "crewBoard": [
+      {
+        "key": "tutCrewBoard1",
+        "face": "normal"
+      },
+      {
+        "key": "tutCrewBoard2",
+        "face": "normal"
+      }
+    ],
+    "crewSail": [
+      {
+        "key": "tutCrewSail1",
+        "face": "smile"
+      },
+      {
+        "key": "tutCrewSail2",
+        "face": "normal"
+      }
+    ],
+    "crewAway": [
+      {
+        "key": "tutCrewAway1",
+        "face": "surprise"
+      },
+      {
+        "key": "tutCrewAway2",
+        "face": "smile"
+      }
+    ],
+    "crewClaim": [
+      {
+        "key": "tutCrewClaim",
+        "face": "smile"
+      }
     ]
   }
 }
