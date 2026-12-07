@@ -38,9 +38,7 @@
       "lv": 2,
       "stage": 1,
       "n": 2,
-      "inside": [
-        "potted-fern"
-      ],
+      "inside": [],
       "outside": [
         "sign-wood"
       ]
@@ -50,8 +48,7 @@
       "stage": 2,
       "n": 3,
       "inside": [
-        "tool-rack",
-        "lantern"
+        "tool-rack"
       ],
       "outside": [
         "wall-lantern"
