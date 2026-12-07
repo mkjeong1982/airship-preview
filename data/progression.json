@@ -15,6 +15,7 @@
   },
   "features": { "quickBuild": 1, "parts": 3, "ads": 3, "facilities": 3, "grades": 4, "stats": 5 },
   "grades": { "common": 1, "fine": 4, "rare": 6 },
+  "assembleRatio": 0.4,
   "quickBuild": { "blueprint": "scout", "parts": ["hull_wood", "engine_wood", "lift_wood"], "buildSec": 140 },
   "sortie": { "outMs": 700, "backMs": 700 },
   "guides": [

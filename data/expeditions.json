@@ -7,10 +7,10 @@
       "unlockLevel": 2,
       "kind": "gather",
       "minutes": {
-        "scout": 10,
-        "freighter": 20
+        "scout": 20,
+        "freighter": 40
       },
-      "baseMinutes": 15,
+      "baseMinutes": 30,
       "matMul": {
         "wood": 1,
         "metal": 1,
@@ -28,10 +28,10 @@
       "unlockLevel": 5,
       "kind": "gather",
       "minutes": {
-        "scout": 20,
-        "freighter": 40
+        "scout": 40,
+        "freighter": 80
       },
-      "baseMinutes": 30,
+      "baseMinutes": 60,
       "matMul": {
         "wood": 0.5,
         "metal": 1.6,
@@ -52,8 +52,8 @@
       "unlockLevel": 6,
       "kind": "hunt",
       "minutes": {
-        "scout": 30,
-        "freighter": 60
+        "scout": 60,
+        "freighter": 120
       },
       "power": 39,
       "gold": 360,

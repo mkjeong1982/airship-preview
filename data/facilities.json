@@ -9,11 +9,11 @@
       { "lv": 2, "fameToNext": 6, "buildSec": 900, "buildGold": 300 },
       { "lv": 3, "fameToNext": 30, "buildSec": 3600, "buildGold": 600 },
       { "lv": 4, "fameToNext": 100, "buildSec": 7200, "buildGold": 900 },
-      { "lv": 5, "fameToNext": 160, "buildSec": 14400, "buildGold": 2000, "buildMats": { "wood": 1260, "metal": 990 } },
-      { "lv": 6, "fameToNext": 120, "buildSec": 18000, "buildGold": 2800, "buildMats": { "wood": 1260, "metal": 990, "mana": 360 } },
-      { "lv": 7, "fameToNext": 200, "buildSec": 36000, "buildGold": 4500, "buildMats": { "wood": 1620, "metal": 1260, "mana": 450 } },
-      { "lv": 8, "fameToNext": 300, "buildSec": 86400, "buildGold": 6500, "buildMats": { "wood": 1980, "metal": 1620, "mana": 630 } },
-      { "lv": 9, "fameToNext": 450, "buildSec": 129600, "buildGold": 9500, "buildMats": { "wood": 2280, "metal": 1860, "mana": 720 } },
+      { "lv": 5, "fameToNext": 160, "buildSec": 20400, "buildGold": 2000, "buildMats": { "wood": 1260, "metal": 990 } },
+      { "lv": 6, "fameToNext": 120, "buildSec": 37800, "buildGold": 2800, "buildMats": { "wood": 1260, "metal": 990, "mana": 360 } },
+      { "lv": 7, "fameToNext": 200, "buildSec": 75600, "buildGold": 4500, "buildMats": { "wood": 1620, "metal": 1260, "mana": 450 } },
+      { "lv": 8, "fameToNext": 300, "buildSec": 151200, "buildGold": 6500, "buildMats": { "wood": 1980, "metal": 1620, "mana": 630 } },
+      { "lv": 9, "fameToNext": 450, "buildSec": 216000, "buildGold": 9500, "buildMats": { "wood": 2280, "metal": 1860, "mana": 720 } },
       { "lv": 10, "fameToNext": 0, "buildSec": 0, "buildGold": 0 }
     ]
   },
@@ -57,5 +57,5 @@
     { "id": "crew", "name": "선원 숙소", "locked": true },
     { "id": "expedition", "name": "탐험", "locked": true }
   ],
-  "construction": { "_noteMats": "(SUPPLY2B) workshop.levels[].buildMats = 그 레벨 A봇 기본 재료 수입(보급 손실 없을 때)의 1.5시간치(10 단위 반올림) — Lv5→6 공사부터(Lv4 에 넣으면 상시 봇이 30분 넘게 할 일 없음 + A봇 Lv5 +21%), Lv6부터 마력석(임시)", "_note": "UPG1 공사 단축 — 대장장이 ads.json(remain 0.5·minRemainingSec 60·upgradeMaxSaveSec 14400)·shop.json rush(6·8) 그대로(임시)", "adMul": 0.5, "adMinRemainingSec": 60, "adMaxSaveSec": 14400, "rushFirstHourMinPerCrystal": 6, "rushAfterMinPerCrystal": 8 }
+  "construction": { "_noteMats": "(SUPPLY2B) workshop.levels[].buildMats = 그 레벨 A봇 기본 재료 수입(보급 손실 없을 때)의 1.5시간치(10 단위 반올림) — Lv5→6 공사부터(Lv4 에 넣으면 상시 봇이 30분 넘게 할 일 없음 + A봇 Lv5 +21%), Lv6부터 마력석(임시)", "_note": "UPG1 공사 단축 — 대장장이 ads.json(remain 0.5·minRemainingSec 60·upgradeMaxSaveSec 14400)·shop.json rush(6·8) 그대로(임시)", "adMul": 0.5, "adMinRemainingSec": 60, "adMaxSaveSec": 43200, "rushFirstHourMinPerCrystal": 6, "rushAfterMinPerCrystal": 8 }
 }
