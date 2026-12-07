@@ -5,6 +5,13 @@
   "timeFloor": 0.5,
   "jobs": [
     {
+      "id": "apprentice",
+      "name": "견습 선원",
+      "cost": 0,
+      "desc": "아직 서툴러요 · 자리만 채워요",
+      "hire": false
+    },
+    {
       "id": "explorer",
       "name": "탐험가",
       "cost": 80,
@@ -96,5 +103,11 @@
     ],
     "xpPerMin": 0.1,
     "perLevel": 0.05
+  },
+  "start": {
+    "_doc": "(SHIP3) 새 게임 = 견습 선원 n명(레벨 1), 비둘기호에 onJunker 명 탑승. 옛 저장도 한 번 지급. 전부 임시.",
+    "job": "apprentice",
+    "n": 3,
+    "onJunker": 2
   }
 }
