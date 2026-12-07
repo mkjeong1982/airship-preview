@@ -1,0 +1,10 @@
+{
+  "_doc": "(MAP2) 월드맵 섬 상세 장식 수치 — 규칙에 안 쓰임, 전부 임시. pop = 인구(장식), service = 서비스 지수(다른 섬 고정 장식 0~100) + serviceNote, weather = 날씨 경향(장식 글), desc = 한 줄 소개. home = 우리 섬 인구 = 섬 단계 stagePop[단계] × (0.6 + 0.4 × 활성도/100).",
+  "islands": {
+    "mainland": { "desc": "반짝이는 네온의 수도! 뭐든 다 있어요", "pop": 128000, "service": 92, "serviceNote": "항구 시설 최고 · 수수료는 비쌈", "weather": "맑음 많음" },
+    "green": { "desc": "바람나무 숲이 우거진 느긋한 섬", "pop": 3400, "service": 64, "serviceNote": "친절한 숲 마을 · 정비소 작음", "weather": "산들바람 · 가끔 비" },
+    "canyon": { "desc": "구름비단이 걸린 바람 센 협곡", "pop": 1800, "service": 55, "serviceNote": "수비대 항구 · 밧줄 정비 꼼꼼", "weather": "돌풍 잦음" },
+    "volcano": { "desc": "뜨끈한 화염핵이 솟는 거친 섬", "pop": 900, "service": 38, "serviceNote": "대장간은 최고 · 항구는 엉망", "weather": "화산재 · 폭풍 잦음" }
+  },
+  "home": { "desc": "우리 공방이 있는 작은 공중섬", "stagePop": [40, 120, 300, 650, 1200, 2000] }
+}
