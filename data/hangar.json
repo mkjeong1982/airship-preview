@@ -1,5 +1,5 @@
 {
-  "_doc": "(HANGAR1) 격납고 — 전부 임시. capacity = 공방 레벨별 최대 보관 대수(표보다 낮은 레벨은 첫 값, 높은 레벨은 마지막 값). berths = 팝업 칸 수. dispatch = 재료 수집 파견: 시간(분)·보상 = 고물호 지금 레벨 baseMinutes 분치 × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). crew = 선원 자리(잠김, 다음 단계). dispatchMax = (HANGAR1B) 레벨별 동시 파견 최대(귀환 뒤 안 받은 배도 셈).",
+  "_doc": "(HANGAR1) 격납고 — 전부 임시. capacity = 공방 레벨별 최대 보관 대수(표보다 낮은 레벨은 첫 값, 높은 레벨은 마지막 값). berths = 팝업 칸 수. dispatch = 재료 수집 파견: 시간(분)·보상 = 비둘기호 지금 레벨 baseMinutes 분치 × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). crew = 선원 자리(잠김, 다음 단계). dispatchMax = (HANGAR1B) 레벨별 동시 파견 최대(귀환 뒤 안 받은 배도 셈).",
   "unlockLevel": 2,
   "berths": 8,
   "capacity": [
@@ -153,10 +153,10 @@
     "level": 4,
     "seats": 3
   },
-  "_supply": "(HANGAR2) 보급선 — 전부 임시. 보급량 = 보급 항로(processor) 레벨 perMin × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). 운항 주기 × tripMul. junker = 고물호(격납고에 들어왔을 때 판매·분해 값). 분해 = 부품 재료비 × dismantleRate(재질별 내림), 명성 0. matGold = 분해 가치 골드 환산(판매가 > 분해 가치 점검용).",
+  "_supply": "(HANGAR2) 보급선 — 전부 임시. 보급량 = 보급 항로(processor) 레벨 perMin × shipMul × gradeMul(배 등급 = 부품 중 가장 낮은 등급). 운항 주기 × tripMul. junker = 비둘기호(격납고에 들어왔을 때 판매·분해 값). 분해 = 부품 재료비 × dismantleRate(재질별 내림), 명성 0. matGold = 분해 가치 골드 환산(판매가 > 분해 가치 점검용).",
   "supply": {
     "junker": {
-      "name": "고물호",
+      "name": "비둘기호",
       "sellGold": 30,
       "dismantle": {
         "wood": 40,
