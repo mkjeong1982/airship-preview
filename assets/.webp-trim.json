@@ -1,0 +1,152 @@
+{
+"v2/sky/cloud-sea-front.png": [
+0,
+26,
+1170,
+150
+],
+"v2/sky/cloud-sea.png": [
+0,
+56,
+1170,
+300
+],
+"v2/sky/clouds-far.png": [
+0,
+132,
+1170,
+300
+],
+"v2/sky/clouds-near.png": [
+0,
+90,
+1170,
+440
+],
+"v2/sky/islands-far.png": [
+0,
+140,
+1170,
+320
+],
+"v2/workshop/island-lv1-dock.png": [
+40,
+74,
+1170,
+1600
+],
+"v2/workshop/island-lv1.png": [
+140,
+74,
+1170,
+1080
+],
+"v2/workshop/lights-night.png": [
+182,
+164,
+1170,
+1080
+],
+"v2/workshop/stages/island-s1.png": [
+49,
+153,
+1170,
+1600
+],
+"v2/workshop/stages/island-s2.png": [
+67,
+208,
+1170,
+1600
+],
+"v2/workshop/stages/island-s4.png": [
+21,
+19,
+1170,
+1600
+],
+"v2/workshop/stages/lights-s2.png": [
+179,
+423,
+1170,
+1080
+],
+"v2/workshop/stages/lights-s4.png": [
+134,
+150,
+1170,
+1080
+],
+"v2/workshop/stages/scaffold-s1.png": [
+177,
+397,
+1170,
+1600
+],
+"v2/workshop/stages/scaffold-s2.png": [
+224,
+324,
+1170,
+1600
+],
+"v2/workshop/stages/scaffold-s3.png": [
+188,
+158,
+1170,
+1600
+],
+"v2/workshop/stages/scaffold-s4.png": [
+215,
+225,
+1170,
+1600
+],
+"v2/workshop/terminal/t2-lights.png": [
+61,
+146,
+620,
+480
+],
+"v2/workshop/terminal/t2.png": [
+3,
+75,
+620,
+480
+],
+"v2/workshop/terminal/t3-lights.png": [
+11,
+84,
+660,
+450
+],
+"v2/workshop/terminal/t4-lights.png": [
+40,
+74,
+750,
+400
+],
+"v2/workshop/terminal/terminal-lights.png": [
+108,
+110,
+600,
+500
+],
+"v2/workshop/terminal/terminal.png": [
+0,
+42,
+600,
+500
+],
+"v2/workshop/weather/island-s2-no-flag.png": [
+67,
+208,
+1170,
+1600
+],
+"v2/workshop/weather/island-s4-no-flag.png": [
+21,
+19,
+1170,
+1600
+]
+}
