@@ -65,7 +65,7 @@
           "flag": null,
           "gear-1": null,
           "gear-2": null,
-          "crane-hook": [-28, 725],
+          "crane-hook": [260, 137],
           "lights-night": null,
           "lights-dock": null
         },
@@ -137,15 +137,15 @@
           880,
           1030
         ],
-        "supplyBoard": [-363, 717],
+        "supplyBoard": [-75, 129],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [-393, 637], "k": 0.76 },
-        "supplyDock": [-363, 507],
-        "bridge": { "at": [60, 931], "size": "s" },
-        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-393, 972] },
+        "terminal": { "at": [-105, 49], "k": 0.76 },
+        "supplyDock": [-75, -81],
+        "ropeway": { "from": [348, 372], "to": [380, 900] },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-105, 384] },
         "town": {
-          "toPub": [[60, 960], [95, 960], [300, 955], [480, 900], [565, 836]],
-          "toWork": [[60, 960], [95, 960], [300, 955], [480, 900], [565, 836]],
+          "toPub": [[348, 372], [380, 900, "ride"], [565, 880], [565, 830]],
+          "toWork": [[348, 372], [380, 900, "ride"], [565, 880], [565, 830]],
           "tables": []
         }
       },
@@ -245,7 +245,7 @@
             545
           ],
           "gear-2": null,
-          "crane-hook": [-33, 617],
+          "crane-hook": [262, 224],
           "lights-night": [
             0,
             0
@@ -312,16 +312,16 @@
           350,
           880
         ],
-        "supplyBoard": [-368, 609],
+        "supplyBoard": [-73, 216],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [-398, 529], "k": 0.76 },
-        "supplyDock": [-368, 399],
-        "bridge": { "at": [55, 823], "size": "s" },
-        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-398, 864] },
+        "terminal": { "at": [-103, 136], "k": 0.76 },
+        "supplyDock": [-73, 6],
+        "ropeway": { "from": [350, 459], "to": [400, 852] },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-103, 471] },
         "town": {
           "pubInn": [85, 550], "pubK": 1.4,
-          "toPub": [[55, 852], [90, 852], [150, 850], [205, 836]],
-          "toWork": [[55, 852], [90, 852], [300, 852], [557, 846]],
+          "toPub": [[350, 459], [400, 852, "ride"], [300, 852], [191, 822]],
+          "toWork": [[350, 459], [400, 852, "ride"], [557, 846]],
           "tables": [[255, 834], [318, 834]],
           "innWindow": [242, 655]
         }
@@ -412,7 +412,7 @@
             392,
             767
           ],
-          "crane-hook": [55, 1015],
+          "crane-hook": [272, 295],
           "lights-night": [
             0,
             0
@@ -474,15 +474,15 @@
             345
           ]
         ],
-        "supplyBoard": [-280, 1007],
+        "supplyBoard": [-63, 287],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [-310, 927], "k": 0.76 },
-        "supplyDock": [-280, 797],
-        "bridge": { "at": [143, 1221], "size": "s" },
-        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-310, 1262] },
+        "terminal": { "at": [-93, 207], "k": 0.76 },
+        "supplyDock": [-63, 77],
+        "ropeway": { "from": [360, 530], "to": [300, 600] },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-93, 542] },
         "town": {
-          "toPub": [[143, 1250], [178, 1250], [300, 1245], [350, 1180], [380, 1110], [400, 940]],
-          "toWork": [[143, 1250], [178, 1250], [300, 1245], [350, 1180], [380, 1110], [400, 940]],
+          "toPub": [[360, 530], [300, 600, "ride"], [470, 590], [472, 510]],
+          "toWork": [[360, 530], [300, 600, "ride"], [470, 590], [472, 510]],
           "tables": []
         }
       },
@@ -577,7 +577,7 @@
             655,
             1410
           ],
-          "crane-hook": [-38, 970],
+          "crane-hook": [306, 277],
           "lights-night": [
             0,
             0
@@ -633,15 +633,15 @@
             450
           ]
         ],
-        "supplyBoard": [-373, 962],
+        "supplyBoard": [-29, 269],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [-403, 882], "k": 0.76 },
-        "supplyDock": [-373, 752],
-        "bridge": { "at": [50, 1176], "size": "s" },
-        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-403, 1217] },
+        "terminal": { "at": [-59, 189], "k": 0.76 },
+        "supplyDock": [-29, 59],
+        "ropeway": { "from": [394, 512], "to": [400, 660] },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-59, 524] },
         "town": {
-          "toPub": [[50, 1205], [85, 1205], [300, 1210], [420, 1175], [440, 1000]],
-          "toWork": [[50, 1205], [85, 1205], [300, 1210], [420, 1175], [440, 1000]],
+          "toPub": [[394, 512], [400, 660, "ride"], [550, 650], [550, 580]],
+          "toWork": [[394, 512], [400, 660, "ride"], [550, 650], [550, 580]],
           "tables": []
         }
       },
