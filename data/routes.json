@@ -81,7 +81,10 @@
     "farePerMin": 1,
     "share": 0.5,
     "mainPax": 1.5,
-    "mainOp": 0.7
+    "mainOp": 0.7,
+    "mainPaxCap": 12,
+    "mainOverFare": 0.3,
+    "mainShipMul": { "freighter": 0.7 }
   },
   "opPerMin": 0.8,
   "opSize": {
@@ -265,5 +268,14 @@
         "engineer": "렌"
       }
     }
+  },
+  "advice": {
+    "_doc": "(ROUTE3) 벨 조언(경제 지표 노선 카드 탭) — 운항 earlyDays 일 미만 = 초반 · 흑자율(순수입 ÷ 수입) ≥ great = 알짜 · ≥ good = 꾸준 · ≥ 0 = 본전(원인) · 적자 = 휴항 권유. 원인: 수리비가 비용의 repairShare 이상 → 수리 · 사고 accidents 회 이상 → 사고 · 지연 delayMin 분 이상 → 지연 · 그 밖 = 운항비. 임시.",
+    "earlyDays": 3,
+    "great": 0.3,
+    "good": 0.1,
+    "repairShare": 0.4,
+    "accidents": 2,
+    "delayMin": 10
   }
 }
