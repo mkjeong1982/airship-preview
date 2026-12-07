@@ -237,10 +237,7 @@
             545
           ],
           "gear-2": null,
-          "crane-hook": [
-            1035,
-            518
-          ],
+          "crane-hook": [1513, 628],
           "lights-night": [
             0,
             0
@@ -306,12 +303,11 @@
           350,
           880
         ],
-        "supplyBoard": [
-          700,
-          510
-        ],
+        "supplyBoard": [1178, 620],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [670, 430], "k": 0.76 }
+        "terminal": { "at": [1148, 540], "k": 0.76 },
+        "supplyDock": [1178, 410],
+        "bridge": { "at": [1100, 834], "size": "m" }
       },
       "lots": [
         {
