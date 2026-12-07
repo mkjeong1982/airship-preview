@@ -65,7 +65,7 @@
           "flag": null,
           "gear-1": null,
           "gear-2": null,
-          "crane-hook": null,
+          "crane-hook": [-28, 725],
           "lights-night": null,
           "lights-dock": null
         },
@@ -137,10 +137,17 @@
           880,
           1030
         ],
-        "supplyBoard": [
-          660,
-          520
-        ]
+        "supplyBoard": [-363, 717],
+        "supplyBoardScale": 0.58,
+        "terminal": { "at": [-393, 637], "k": 0.76 },
+        "supplyDock": [-363, 507],
+        "bridge": { "at": [60, 931], "size": "s" },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-393, 972] },
+        "town": {
+          "toPub": [[60, 960], [95, 960], [300, 955], [480, 900], [565, 836]],
+          "toWork": [[60, 960], [95, 960], [300, 955], [480, 900], [565, 836]],
+          "tables": []
+        }
       },
       "lots": [
         {
@@ -405,10 +412,7 @@
             392,
             767
           ],
-          "crane-hook": [
-            792,
-            261
-          ],
+          "crane-hook": [55, 1015],
           "lights-night": [
             0,
             0
@@ -470,10 +474,17 @@
             345
           ]
         ],
-        "supplyBoard": [
-          640,
-          434
-        ]
+        "supplyBoard": [-280, 1007],
+        "supplyBoardScale": 0.58,
+        "terminal": { "at": [-310, 927], "k": 0.76 },
+        "supplyDock": [-280, 797],
+        "bridge": { "at": [143, 1221], "size": "s" },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-310, 1262] },
+        "town": {
+          "toPub": [[143, 1250], [178, 1250], [300, 1245], [350, 1180], [380, 1110], [400, 940]],
+          "toWork": [[143, 1250], [178, 1250], [300, 1245], [350, 1180], [380, 1110], [400, 940]],
+          "tables": []
+        }
       },
       "lots": []
     },
@@ -566,7 +577,7 @@
             655,
             1410
           ],
-          "crane-hook": null,
+          "crane-hook": [-38, 970],
           "lights-night": [
             0,
             0
@@ -622,10 +633,17 @@
             450
           ]
         ],
-        "supplyBoard": [
-          600,
-          650
-        ]
+        "supplyBoard": [-373, 962],
+        "supplyBoardScale": 0.58,
+        "terminal": { "at": [-403, 882], "k": 0.76 },
+        "supplyDock": [-373, 752],
+        "bridge": { "at": [50, 1176], "size": "s" },
+        "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-403, 1217] },
+        "town": {
+          "toPub": [[50, 1205], [85, 1205], [300, 1210], [420, 1175], [440, 1000]],
+          "toWork": [[50, 1205], [85, 1205], [300, 1210], [420, 1175], [440, 1000]],
+          "tables": []
+        }
       },
       "lots": []
     }
