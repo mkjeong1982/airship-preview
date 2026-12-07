@@ -3,150 +3,200 @@
 0,
 26,
 1170,
-150
+150,
+1170,
+104
 ],
 "v2/sky/cloud-sea.png": [
 0,
 56,
 1170,
-300
+300,
+1170,
+244
 ],
 "v2/sky/clouds-far.png": [
 0,
 132,
 1170,
-300
+300,
+1170,
+36
 ],
 "v2/sky/clouds-near.png": [
 0,
 90,
 1170,
-440
+440,
+1170,
+274
 ],
 "v2/sky/islands-far.png": [
 0,
 140,
 1170,
-320
+320,
+1170,
+94
 ],
 "v2/workshop/island-lv1-dock.png": [
 40,
 74,
 1170,
-1600
+1600,
+1075,
+1526
 ],
 "v2/workshop/island-lv1.png": [
 140,
 74,
 1170,
-1080
+1080,
+888,
+990
 ],
 "v2/workshop/lights-night.png": [
 182,
 164,
 1170,
-1080
+1080,
+768,
+483
 ],
 "v2/workshop/stages/island-s1.png": [
 49,
 153,
 1170,
-1600
+1600,
+1062,
+1321
 ],
 "v2/workshop/stages/island-s2.png": [
 67,
 208,
 1170,
-1600
+1600,
+1037,
+1321
 ],
 "v2/workshop/stages/island-s4.png": [
 21,
 19,
 1170,
-1600
+1600,
+1127,
+1563
 ],
 "v2/workshop/stages/lights-s2.png": [
 179,
 423,
 1170,
-1080
+1080,
+923,
+384
 ],
 "v2/workshop/stages/lights-s4.png": [
 134,
 150,
 1170,
-1080
+1080,
+938,
+787
 ],
 "v2/workshop/stages/scaffold-s1.png": [
 177,
 397,
 1170,
-1600
+1600,
+665,
+467
 ],
 "v2/workshop/stages/scaffold-s2.png": [
 224,
 324,
 1170,
-1600
+1600,
+620,
+521
 ],
 "v2/workshop/stages/scaffold-s3.png": [
 188,
 158,
 1170,
-1600
+1600,
+550,
+409
 ],
 "v2/workshop/stages/scaffold-s4.png": [
 215,
 225,
 1170,
-1600
+1600,
+569,
+405
 ],
 "v2/workshop/terminal/t2-lights.png": [
 61,
 146,
 620,
-480
+480,
+395,
+149
 ],
 "v2/workshop/terminal/t2.png": [
 3,
 75,
 620,
-480
+480,
+615,
+327
 ],
 "v2/workshop/terminal/t3-lights.png": [
 11,
 84,
 660,
-450
+450,
+639,
+302
 ],
 "v2/workshop/terminal/t4-lights.png": [
 40,
 74,
 750,
-400
+400,
+693,
+229
 ],
 "v2/workshop/terminal/terminal-lights.png": [
 108,
 110,
 600,
-500
+500,
+379,
+240
 ],
 "v2/workshop/terminal/terminal.png": [
 0,
 42,
 600,
-500
+500,
+600,
+458
 ],
 "v2/workshop/weather/island-s2-no-flag.png": [
 67,
 208,
 1170,
-1600
+1600,
+1037,
+1321
 ],
 "v2/workshop/weather/island-s4-no-flag.png": [
 21,
 19,
 1170,
-1600
+1600,
+1127,
+1563
 ]
 }
