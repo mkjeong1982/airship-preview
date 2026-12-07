@@ -26,7 +26,7 @@
     "intro": [
       {
         "key": "tutIntro1",
-        "face": "smile"
+        "face": "bow"
       },
       {
         "key": "tutIntro2",
@@ -40,7 +40,7 @@
       },
       {
         "key": "tutSortie2",
-        "face": "normal"
+        "face": "point"
       }
     ],
     "claimSupply": [
@@ -50,7 +50,7 @@
       },
       {
         "key": "tutClaim2",
-        "face": "smile"
+        "face": "point"
       }
     ],
     "sortieBack": [
@@ -62,7 +62,7 @@
     "openCraft": [
       {
         "key": "tutOpenCraft",
-        "face": "normal"
+        "face": "point"
       }
     ],
     "hull": [
@@ -96,19 +96,19 @@
     "building": [
       {
         "key": "tutBuilding",
-        "face": "smile"
+        "face": "thumbs"
       }
     ],
     "assembled": [
       {
         "key": "tutAssembled",
-        "face": "smile"
+        "face": "teary"
       }
     ],
     "deliver": [
       {
         "key": "tutDeliver1",
-        "face": "normal"
+        "face": "point"
       },
       {
         "key": "tutDeliver2",
@@ -122,23 +122,23 @@
       },
       {
         "key": "tutLevelup2",
-        "face": "smile"
+        "face": "cheer"
       }
     ],
     "crewNeed": [
       {
         "key": "tutCrewNeed1",
-        "face": "worry"
+        "face": "sigh"
       },
       {
         "key": "tutCrewNeed2",
-        "face": "normal"
+        "face": "point"
       }
     ],
     "crewHire": [
       {
         "key": "tutCrewHire",
-        "face": "smile"
+        "face": "whisper"
       }
     ],
     "crewBoard": [
@@ -148,13 +148,13 @@
       },
       {
         "key": "tutCrewBoard2",
-        "face": "normal"
+        "face": "point"
       }
     ],
     "crewSail": [
       {
         "key": "tutCrewSail1",
-        "face": "smile"
+        "face": "thumbs"
       },
       {
         "key": "tutCrewSail2",
@@ -174,7 +174,7 @@
     "crewClaim": [
       {
         "key": "tutCrewClaim",
-        "face": "smile"
+        "face": "thumbs"
       }
     ]
   }

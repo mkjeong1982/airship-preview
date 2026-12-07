@@ -7,7 +7,7 @@
     "junker": ["좀 낡았지만… 정 붙여 볼게요!", "낡아도 추억은 반짝반짝!"]
   },
   "farewell": [
-    { "who": "bell", "face": "smile", "text": "잘 가~ 좋은 주인 만났네!" },
+    { "who": "bell", "face": "thumbs", "text": "잘 가~ 좋은 주인 만났네!" },
     { "who": "bell", "face": "wink", "text": "또 만들면 되죠! 아쉽지만 안녕!" },
     { "who": "bell", "face": "excited", "text": "첫 손님이에요! 꼭 잘 날아야 해!", "first": true },
     { "who": "me", "text": "잘 부탁드려요. 아끼던 녀석이에요" }
