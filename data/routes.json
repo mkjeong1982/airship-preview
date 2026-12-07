@@ -209,5 +209,61 @@
     "unstableSec": 30,
     "perDay": 1,
     "driftMax": 15
+  },
+  "requests": {
+    "_doc": "(REQUEST1 · LD4 §12) 다른 섬의 순찰 위탁 요청 — 전부 임시. slotH 시간마다 p 확률로 새 요청(놀고 있는 배 중 기준 전투력 이상이 있을 때만, 동시 maxOpen, expireH 지나면 사라짐) → 하루 약 1~2건. 기준 전투력 = 두 섬 권장 중 큰 값 × powerK. 기간 durH 중 하나. 위탁 중 배·선원은 우리 쪽 사용 불가. 결과 = 기간 동안 조우 encPerH/시간, 승률 = 순찰 공식(전투력 비), 패배 = 상태 −loseHit · groundP 확률 좌초(실패), 마모 = 시간당 wearPerH. 보상 = 기간 × goldPerH × 배 단계 tierMul · 명성 famePerH · 우호도 +friendWin, 실패 = 보상 failMul · 우호도 −friendFail. 우호도 효과 = 우호도 / 100 × (수급 yield · 노선 정산 settle · 섬 치안 sec). 엔지니어 기술 지원 = 우호도 techAt 마다 한 단계(그 섬 특산이 드는 부품 제작 시간 −techCut).",
+    "unlockLevel": 5,
+    "slotH": 12,
+    "p": 0.75,
+    "maxOpen": 2,
+    "expireH": 48,
+    "durH": [
+      6,
+      12,
+      24
+    ],
+    "powerK": 0.8,
+    "encPerH": 0.15,
+    "loseHit": 25,
+    "groundP": 0.3,
+    "wearPerH": 0.6,
+    "goldPerH": 35,
+    "tierMul": [
+      1,
+      1.6,
+      2.4
+    ],
+    "famePerH": 0.5,
+    "friendWin": 8,
+    "friendFail": 5,
+    "failMul": 0.5,
+    "effect": {
+      "yield": 0.1,
+      "settle": 0.1,
+      "sec": 3
+    },
+    "techAt": [
+      50,
+      80
+    ],
+    "techCut": 0.1,
+    "reps": {
+      "lumina": {
+        "chief": "아델 시장",
+        "engineer": "키라"
+      },
+      "green": {
+        "chief": "오크 촌장",
+        "engineer": "미나"
+      },
+      "canyon": {
+        "chief": "세이라 대장",
+        "engineer": "토토"
+      },
+      "volcano": {
+        "chief": "볼카 두목",
+        "engineer": "렌"
+      }
+    }
   }
 }
