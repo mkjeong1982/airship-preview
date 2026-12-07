@@ -15,7 +15,7 @@
       "approved": true,
       "bell": "공방이 새로 태어났어요~",
       "layout": {
-        "chimneys": [[380, 336, 1]],
+        "chimneys": [[379, 334, 1]],
         "benches": [
           [
             215,
@@ -177,8 +177,8 @@
       "approved": true,
       "bell": "공방을 손봤어요! 반짝반짝~",
       "layout": {
-        "chimneys": [[400, 258, 1], [480, 298, 0.8]],
-        "roofBoard": [520, 261], "sock": [612, 212],
+        "chimneys": [[401, 253, 1], [484, 294, 0.8]],
+        "roofBoard": [520, 275], "sockHook": [608, 233],
         "benches": [
           [
             340,
@@ -329,8 +329,8 @@
       "approved": true,
       "bell": "황동 공방 완성! 멋져요~",
       "layout": {
-        "chimneys": [[418, 115, 1], [600, 201, 0.8]],
-        "roofBoard": [460, 139], "sock": [551, 90],
+        "chimneys": [[416, 112, 1], [600, 200, 0.8]],
+        "roofBoard": [460, 154], "sockHook": [548, 112],
         "benches": [
           [
             365,
@@ -475,8 +475,8 @@
       "approved": true,
       "bell": "명장의 공방이에요! 대단해요~",
       "layout": {
-        "chimneys": [[395, 191, 1], [460, 209, 0.8]],
-        "roofBoard": [460, 170], "sock": [544, 121], "dockName": [1090, 742],
+        "chimneys": [[394, 190, 1], [460, 207, 0.8]],
+        "roofBoard": [460, 191], "sockHook": [542, 149], "dockName": [1090, 742],
         "benches": [
           [
             335,
