@@ -1,4 +1,292 @@
 {
+"v2/chars/v2/bell/angry.png": [
+53,
+58,
+360,
+360,
+267,
+295
+],
+"v2/chars/v2/bell/bow.png": [
+54,
+59,
+360,
+360,
+237,
+294
+],
+"v2/chars/v2/bell/cheer.png": [
+44,
+69,
+360,
+360,
+261,
+270
+],
+"v2/chars/v2/bell/clipboard.png": [
+46,
+69,
+360,
+360,
+257,
+270
+],
+"v2/chars/v2/bell/excited.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/normal.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/panic.png": [
+52,
+71,
+360,
+360,
+256,
+261
+],
+"v2/chars/v2/bell/point.png": [
+46,
+69,
+360,
+360,
+271,
+270
+],
+"v2/chars/v2/bell/pout.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/proud.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/shy.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/sigh.png": [
+51,
+71,
+360,
+360,
+263,
+261
+],
+"v2/chars/v2/bell/sleepy.png": [
+44,
+71,
+360,
+360,
+272,
+261
+],
+"v2/chars/v2/bell/smile.png": [
+54,
+58,
+360,
+360,
+256,
+270
+],
+"v2/chars/v2/bell/surprise.png": [
+54,
+70,
+360,
+360,
+244,
+270
+],
+"v2/chars/v2/bell/teary.png": [
+52,
+58,
+360,
+360,
+245,
+295
+],
+"v2/chars/v2/bell/think.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/thumbs.png": [
+46,
+69,
+360,
+360,
+261,
+270
+],
+"v2/chars/v2/bell/umbrella.png": [
+31,
+53,
+360,
+360,
+289,
+279
+],
+"v2/chars/v2/bell/whisper.png": [
+57,
+60,
+360,
+360,
+246,
+293
+],
+"v2/chars/v2/bell/wink.png": [
+56,
+70,
+360,
+360,
+242,
+270
+],
+"v2/chars/v2/bell/worry.png": [
+54,
+70,
+360,
+360,
+244,
+268
+],
+"v2/chars/v2/master/normal.png": [
+72,
+121,
+360,
+360,
+216,
+210
+],
+"v2/chars/v2/master/proud.png": [
+72,
+120,
+360,
+360,
+217,
+210
+],
+"v2/chars/v2/master/smile.png": [
+72,
+121,
+360,
+360,
+215,
+209
+],
+"v2/chars/v2/master/surprise.png": [
+72,
+121,
+360,
+360,
+215,
+209
+],
+"v2/chars/v2/pub/bartender/blink.png": [
+71,
+70,
+360,
+360,
+213,
+270,
+185,
+235
+],
+"v2/chars/v2/pub/bartender/greet.png": [
+71,
+70,
+360,
+360,
+218,
+270,
+190,
+235
+],
+"v2/chars/v2/pub/bartender/normal.png": [
+71,
+70,
+360,
+360,
+213,
+270,
+185,
+235
+],
+"v2/chars/v2/pub/bartender/smile.png": [
+71,
+70,
+360,
+360,
+213,
+270,
+185,
+235
+],
+"v2/chars/v2/pub/chef/blink.png": [
+80,
+70,
+360,
+360,
+200,
+270,
+174,
+235
+],
+"v2/chars/v2/pub/chef/greet.png": [
+80,
+70,
+360,
+360,
+199,
+270,
+173,
+235
+],
+"v2/chars/v2/pub/chef/normal.png": [
+80,
+70,
+360,
+360,
+200,
+270,
+174,
+235
+],
+"v2/chars/v2/pub/chef/smile.png": [
+80,
+70,
+360,
+360,
+200,
+270,
+174,
+235
+],
 "v2/sky/cloud-sea-front.png": [
 0,
 26,
