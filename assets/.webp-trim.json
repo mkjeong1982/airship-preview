@@ -287,6 +287,136 @@
 174,
 235
 ],
+"v2/hangar/mod/decor/blueprint-board.png": [
+0,
+0,
+130,
+110,
+130,
+110,
+99,
+84
+],
+"v2/hangar/mod/decor/brass-plate.png": [
+0,
+0,
+150,
+70,
+150,
+70,
+114,
+53
+],
+"v2/hangar/mod/decor/crane-hook.png": [
+0,
+0,
+95,
+130,
+95,
+130,
+72,
+99
+],
+"v2/hangar/mod/decor/gear-shelf.png": [
+0,
+0,
+150,
+100,
+150,
+100,
+114,
+76
+],
+"v2/hangar/mod/decor/hanging-planter.png": [
+0,
+0,
+120,
+130,
+120,
+130,
+91,
+99
+],
+"v2/hangar/mod/decor/pennant.png": [
+0,
+0,
+100,
+130,
+100,
+130,
+76,
+99
+],
+"v2/hangar/mod/decor/pressure-gauge.png": [
+0,
+0,
+110,
+130,
+110,
+130,
+84,
+99
+],
+"v2/hangar/mod/decor/steam-pipe.png": [
+0,
+0,
+130,
+115,
+130,
+115,
+99,
+87
+],
+"v2/hangar/mod/decor/tool-rack.png": [
+0,
+0,
+150,
+85,
+150,
+85,
+114,
+65
+],
+"v2/hangar/mod/decor/workbench.png": [
+0,
+0,
+150,
+125,
+150,
+125,
+114,
+95
+],
+"v2/hangar/mod/floor-s4.png": [
+0,
+0,
+1050,
+120,
+1050,
+120,
+798,
+91
+],
+"v2/hangar/mod/row-s4.png": [
+0,
+0,
+1050,
+270,
+1050,
+270,
+798,
+205
+],
+"v2/hangar/mod/top-s4.png": [
+0,
+0,
+1050,
+300,
+1050,
+300,
+798,
+228
+],
 "v2/sky/cloud-sea-front.png": [
 0,
 26,
@@ -301,7 +431,9 @@
 1170,
 300,
 1170,
-244
+244,
+866,
+181
 ],
 "v2/sky/clouds-far.png": [
 0,
@@ -309,7 +441,9 @@
 1170,
 300,
 1170,
-36
+36,
+866,
+27
 ],
 "v2/sky/clouds-near.png": [
 0,
@@ -317,7 +451,9 @@
 1170,
 440,
 1170,
-274
+274,
+866,
+203
 ],
 "v2/sky/islands-far.png": [
 0,
@@ -325,7 +461,19 @@
 1170,
 320,
 1170,
-94
+94,
+866,
+70
+],
+"v2/ui/map/world.png": [
+0,
+0,
+1050,
+1850,
+1050,
+1850,
+830,
+1462
 ],
 "v2/workshop/island-lv1-dock.png": [
 40,
