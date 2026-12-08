@@ -1,0 +1,180 @@
+{
+  "_doc": "(RENOWN1 · LD8 md_docs/LEVEL-DESIGN-RENOWN.md) 섬 인지도 = 종합 점수(매번 계산, 쌓이는 값 아님 — 거래 실적만 누적). 전부 임시. levelNeed[i] = 제작자 Lv(i+1) → Lv(i+2) 에 필요한 인지도(절대값, 봇 맞춤 — Lv10 도달일 기존 ±10%). stageNeed = 섬 단계 그 단계가 되는 레벨업에 추가 조건(둘 중 큰 값).",
+  "score": {
+    "stage": 150,
+    "facLv": 15,
+    "ship": 20,
+    "shipSize": {
+      "S": 1,
+      "M": 1.5,
+      "L": 2,
+      "XL": 3
+    },
+    "enhDiv": 20,
+    "built": 5,
+    "builtMax": 300,
+    "crew": 10,
+    "crewTier": {
+      "C": 1,
+      "B": 1.5,
+      "A": 2.5,
+      "S": 4
+    },
+    "popPer10": 3,
+    "route": 60,
+    "routeSec": 20,
+    "routeSecMin": 70,
+    "profitPer1000": 4,
+    "trade": 0.5
+  },
+  "levelNeed": [
+    260,
+    350,
+    540,
+    800,
+    1130,
+    1250,
+    1420,
+    1720,
+    2040
+  ],
+  "stageNeed": {
+    "2": 300,
+    "3": 800,
+    "4": 1420
+  },
+  "_tiers": "인지도 단계(무명 · 알려짐 · 유명 · 명가 · 전설) 하한. crewA = 정예 확률 +%p, crewS = 전설 +%p(최대 1) · friend = 우호도 상승 +비율 · reqGold = 요청 보상 +비율 — 단계마다(0부터).",
+  "tiers": [
+    {
+      "id": "t0",
+      "min": 0
+    },
+    {
+      "id": "t1",
+      "min": 400
+    },
+    {
+      "id": "t2",
+      "min": 1000
+    },
+    {
+      "id": "t3",
+      "min": 2200
+    },
+    {
+      "id": "t4",
+      "min": 4000
+    }
+  ],
+  "effect": {
+    "crewA": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "crewS": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "friend": 0.1,
+    "reqGold": 0.05
+  },
+  "_pop": "(LD8 §2) 우리 섬 인구: 시작 base · 상한 cap[섬 단계-1] · 하루 증가 = perDay + perRoute × 운항 노선 + 여객 도착(지난 24시간 노선 도착 × paxPerTrip) × paxPct + 사기 들뜸이면 excited. 행인 수 = 단계 범위 최소 + (최대 − 최소) × 인구/상한.",
+  "pop": {
+    "base": 20,
+    "cap": [
+      40,
+      120,
+      300,
+      600
+    ],
+    "perDay": 2,
+    "perRoute": 1,
+    "paxPerTrip": 10,
+    "paxPct": 0.02,
+    "excited": 1
+  },
+  "_goals": "(LD8 §4) 다음 목표 달성 보상: 골드 = 지난 24시간 순수입 × mul(최소 minGold × 목표 레벨) · 마력석은 마일스톤만(crystal). kind level = 제작자 Lv 도달 · route = 첫 노선 개척(배 붙여 운항) · win = 첫 순찰 전투 승리.",
+  "goals": {
+    "minGold": 100,
+    "list": [
+      {
+        "id": "lv2",
+        "kind": "level",
+        "lv": 2,
+        "mul": 0.5
+      },
+      {
+        "id": "lv3",
+        "kind": "level",
+        "lv": 3,
+        "mul": 0.6,
+        "crystal": 10
+      },
+      {
+        "id": "lv4",
+        "kind": "level",
+        "lv": 4,
+        "mul": 0.6
+      },
+      {
+        "id": "lv5",
+        "kind": "level",
+        "lv": 5,
+        "mul": 0.7,
+        "crystal": 25
+      },
+      {
+        "id": "lv6",
+        "kind": "level",
+        "lv": 6,
+        "mul": 0.7
+      },
+      {
+        "id": "lv7",
+        "kind": "level",
+        "lv": 7,
+        "mul": 0.8
+      },
+      {
+        "id": "lv8",
+        "kind": "level",
+        "lv": 8,
+        "mul": 0.8,
+        "crystal": 10
+      },
+      {
+        "id": "lv9",
+        "kind": "level",
+        "lv": 9,
+        "mul": 0.9
+      },
+      {
+        "id": "lv10",
+        "kind": "level",
+        "lv": 10,
+        "mul": 1,
+        "crystal": 15
+      },
+      {
+        "id": "route1",
+        "kind": "route",
+        "lv": 0,
+        "mul": 0.5,
+        "crystal": 5
+      },
+      {
+        "id": "win1",
+        "kind": "win",
+        "lv": 0,
+        "mul": 0.5,
+        "crystal": 5
+      }
+    ]
+  }
+}
