@@ -252,13 +252,99 @@
   },
   "scout": {
     "_doc": "(CREW2 · LD6 §3) 주점 지원자 n명, refreshH 시간마다 새로 고침(광고 1회 즉시). 레벨 = 제작자 레벨 ±lvRange(최소 1, 최대 선원 최대), vetP 확률 숙련(+vetLv · 고용비 ×vetCostMul). 고용비 = 직업 기본 × (1 + costK × (레벨 − 1)). 전부 임시.",
-    "n": 3,
+    "n": 4,
     "refreshH": 6,
-    "lvRange": 1,
-    "vetP": 0.1,
-    "vetLv": 2,
-    "vetCostMul": 1.3,
-    "costK": 0.35
+    "costK": 0.35,
+    "driftMin": 10,
+    "startLv": [
+      1,
+      2
+    ],
+    "tiers": [
+      {
+        "id": "C",
+        "name": "일반",
+        "p": 0.62,
+        "st": [
+          10,
+          18
+        ],
+        "grow": [
+          4,
+          6
+        ],
+        "gold": 1,
+        "crystal": null,
+        "color": "#B8B8B8"
+      },
+      {
+        "id": "B",
+        "name": "숙련",
+        "p": 0.27,
+        "st": [
+          18,
+          28
+        ],
+        "grow": [
+          5,
+          7
+        ],
+        "gold": 2.2,
+        "crystal": null,
+        "color": "#4FD1C5"
+      },
+      {
+        "id": "A",
+        "name": "정예",
+        "p": 0.09,
+        "st": [
+          28,
+          40
+        ],
+        "grow": [
+          6,
+          8
+        ],
+        "gold": 6,
+        "crystal": 40,
+        "color": "#B07CFF"
+      },
+      {
+        "id": "S",
+        "name": "전설",
+        "p": 0.02,
+        "st": [
+          40,
+          55
+        ],
+        "grow": [
+          7,
+          10
+        ],
+        "gold": null,
+        "crystal": 120,
+        "color": "#FFD24A",
+        "perkMul": 1.1
+      }
+    ],
+    "refresh": {
+      "crystal": 10,
+      "step": 5,
+      "max": 30,
+      "ads": 3
+    },
+    "wage": {
+      "base": 20,
+      "tier": {
+        "C": 1,
+        "B": 1.6,
+        "A": 2.5,
+        "S": 4
+      },
+      "perLv": 0.1,
+      "moraleHit": 10
+    },
+    "_crew3": "(CREW3 · LD6 §3 12/8) 전부 임시. 상시 모집(레벨 잠금 없음) · 지원자 n명 · 티어 확률 p · 능력치 시작 st(직업 성향으로 범위 안 배분) · 레벨업 주능력 성장 grow · 고용비 금화 = 직업 기본 × gold × (1 + costK × (레벨 − 1)), 마석 = crystal(null = 그 방식 불가) · 전설 특기 = 그 배 선원 효과 × perkMul · driftMin = 주점을 열 때 마지막 굴림 뒤 이만큼 지났으면 1자리 새로 · refresh = 마석 갱신(crystal + step × 오늘 횟수, 최대 max) · 광고 하루 ads 회 · wage = 하루 급여 base × tier × (1 + perLv × (레벨 − 1)), 0시 정산, 못 주면 사기 − moraleHit."
   },
   "_effects": "(CREW2) effects 는 옛 직업 효과(능력치로 대체 — 남겨 둔 건 문서용, 계산에 안 씀)."
 }
