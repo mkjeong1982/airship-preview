@@ -175,7 +175,10 @@
       "mainland": 95,
       "green": 70,
       "canyon": 55,
-      "volcano": 35
+      "volcano": 35,
+      "fogNE": 60,
+      "fogE": 45,
+      "fogSW": 40
     },
     "islandK": 0.3,
     "perShip": 25,

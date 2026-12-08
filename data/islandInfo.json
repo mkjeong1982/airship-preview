@@ -4,7 +4,13 @@
     "mainland": { "desc": "반짝이는 네온의 수도! 뭐든 다 있어요", "pop": 128000, "service": 92, "serviceNote": "항구 시설 최고 · 수수료는 비쌈", "weather": "맑음 많음" },
     "green": { "desc": "바람나무 숲이 우거진 느긋한 섬", "pop": 3400, "service": 64, "serviceNote": "친절한 숲 마을 · 정비소 작음", "weather": "산들바람 · 가끔 비" },
     "canyon": { "desc": "구름비단이 걸린 바람 센 협곡", "pop": 1800, "service": 55, "serviceNote": "수비대 항구 · 밧줄 정비 꼼꼼", "weather": "돌풍 잦음" },
-    "volcano": { "desc": "뜨끈한 화염핵이 솟는 거친 섬", "pop": 900, "service": 38, "serviceNote": "대장간은 최고 · 항구는 엉망", "weather": "화산재 · 폭풍 잦음" }
+    "volcano": { "desc": "뜨끈한 화염핵이 솟는 거친 섬", "pop": 900, "service": 38, "serviceNote": "대장간은 최고 · 항구는 엉망", "weather": "화산재 · 폭풍 잦음" },
+    "fogNE": { "desc": "구름솜이 몽글몽글 피는 높은 봉우리", "pop": 1200, "service": 48, "serviceNote": "산장 같은 항구 · 바람이 세요", "weather": "구름 많음" },
+    "fogE": { "desc": "안개 속 떠돌이 장터가 열리는 섬", "pop": 2600, "service": 58, "serviceNote": "흥정은 필수 · 수상한 물건 주의", "weather": "안개 잦음" },
+    "fogSW": { "desc": "깃털 등대가 밤하늘을 비추는 섬", "pop": 700, "service": 44, "serviceNote": "등대지기가 길 안내 · 정비는 작음", "weather": "밤 별빛 · 가끔 돌풍" }
   },
+  "_npc": "(MAP4) 다른 섬 함대(장식 — 노선 상세 '그 섬들의 배 수') · 다른 섬끼리 항로(우리 노선 아님, [전체 노선] 보기). 항로 치안 = 두 섬 치안 평균(임시). 전부 임시.",
+  "fleet": { "mainland": 40, "green": 6, "canyon": 5, "volcano": 3, "fogNE": 4, "fogE": 7, "fogSW": 2 },
+  "lanes": [["mainland", "green"], ["mainland", "canyon"], ["mainland", "fogNE"], ["green", "volcano"], ["canyon", "fogNE"], ["canyon", "fogE"], ["volcano", "fogSW"], ["volcano", "fogE"]],
   "home": { "desc": "우리 공방이 있는 작은 공중섬", "stagePop": [40, 120, 300, 650, 1200, 2000] }
 }
