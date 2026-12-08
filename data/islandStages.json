@@ -13,7 +13,7 @@
       "island": "workshop/stages/island-s1.png",
       "interior": null,
       "approved": true,
-      "bell": "공방이 새로 태어났어요~",
+      "bell": "공방 문을 열었어요~",
       "layout": {
         "chimneys": [[379, 334, 1]],
         "benches": [
@@ -179,12 +179,12 @@
     },
     {
       "id": 2,
-      "name": "손본 공방",
+      "name": "깔끔한 공방",
       "minLevel": 3,
       "island": "workshop/weather/island-s2-no-flag.png",
       "interior": null,
       "approved": true,
-      "bell": "공방을 손봤어요! 반짝반짝~",
+      "bell": "공방을 새로 단장했어요! 반짝반짝~",
       "layout": {
         "chimneys": [[401, 253, 1], [484, 294, 0.8]],
         "roofBoard": [520, 275], "roofBoardK": 1.2, "sockHook": [608, 233],
