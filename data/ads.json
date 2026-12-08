@@ -1,6 +1,6 @@
 {
   "dailyLimit": 20,
-  "speedup": { "label": "광고 보고 남은 시간 절반", "remainMul": 0.5, "minRemainingSec": 60, "_note": "BUILD2 대장장이 규칙(임시): 작업당 1회, 남은 시간 1분 넘을 때만" },
+  "speedup": { "label": "광고 보고 남은 시간 절반", "remainMul": 0.5, "minRemainingSec": 60, "longSec": 7200, "longCut": 0.45, "longMaxSaveSec": 43200, "longMaxUses": 3, "_note": "BUILD2 대장장이 규칙(작업당 1회, 남은 1분 넘을 때) + (TIME2 임시) 남은 2시간 넘는 작업 = 1회 −45%(최대 12시간) 작업당 3회 — 브리프 안 −25%·6시간은 봇 이득 8.7%라 올림(7시드 중앙값 17.4%)" },
   "resources": { "label": "광고 보고 자원 받기", "minutesOfProduction": 15 },
   "crystal": { "label": "광고 보고 마석 받기", "amount": 5, "dailyLimit": 5, "_note": "UI9 임시값(PM 12/3) — 자원·바로 완성 광고 한도(dailyLimit)와 따로 셈" }
 }
