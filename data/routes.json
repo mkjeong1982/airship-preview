@@ -84,13 +84,31 @@
     "mainOp": 0.7,
     "mainPaxCap": 12,
     "mainOverFare": 0.3,
-    "mainShipMul": { "freighter": 0.7 }
+    "mainShipMul": {
+      "freighter": 0.7,
+      "orchardBarge": 0.7,
+      "liner": 0.75,
+      "miner": 0.65,
+      "frigate": 0.8,
+      "manaship": 0.65
+    },
+    "shipFare": {
+      "liner": 1.35
+    },
+    "_ship4": "(SHIP4) shipFare = 배 종류 운임 배율(여객선 — 본토는 mainShipMul 과 곱해 정찰정 × 1.4 이하 유지). 전부 임시."
   },
   "opPerMin": 0.8,
   "opSize": {
     "junker": 1.0,
     "scout": 0.8,
-    "freighter": 1.2
+    "freighter": 1.2,
+    "courier": 0.8,
+    "gunboat": 1.0,
+    "orchardBarge": 1.2,
+    "liner": 1.3,
+    "miner": 1.4,
+    "frigate": 1.5,
+    "manaship": 1.6
   },
   "wear": {
     "1": 5,

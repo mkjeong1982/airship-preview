@@ -20,7 +20,13 @@
       "special": {
         "id": "windwood",
         "perBase": 0.02
-      }
+      },
+      "extra": [
+        {
+          "id": "skyApple",
+          "perBase": 0.01
+        }
+      ]
     },
     {
       "id": "canyon",
@@ -44,7 +50,17 @@
       "special": {
         "id": "cloudsilk",
         "perBase": 0.02
-      }
+      },
+      "extra": [
+        {
+          "id": "shinyFeather",
+          "perBase": 0.01
+        },
+        {
+          "id": "cloudOre",
+          "perBase": 0.01
+        }
+      ]
     },
     {
       "id": "volcano",

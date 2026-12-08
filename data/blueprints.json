@@ -14,11 +14,76 @@
       "sellFame": 2,
       "assembleSec": 70,
       "unlockLevel": 1,
-      "art": "ships/scout",
+      "art": "ships/v2/types/scout.png",
       "crewSeats": 2,
       "crewMin": 1,
       "crewLevel": 1,
-      "hold": 1
+      "hold": 1,
+      "size": "S",
+      "sizeK": 1,
+      "role": "균형 잡힌 입문용 비행정"
+    },
+    {
+      "id": "courier",
+      "name": "쾌속정",
+      "size": "S",
+      "sizeK": 1,
+      "role": "왕복이 빠른 대신 짐은 적음",
+      "unlockLevel": 3,
+      "frameWeight": 6,
+      "requirePower": 9,
+      "basePrice": 140,
+      "sellFame": 3,
+      "assembleSec": 110,
+      "crewSeats": 2,
+      "crewMin": 1,
+      "crewLevel": 2,
+      "mul": {
+        "cargo": 0.7,
+        "speed": 1.6,
+        "combat": 0.8,
+        "durability": 0.8
+      },
+      "special": {
+        "shinyFeather": 2
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/courier.png"
+    },
+    {
+      "id": "gunboat",
+      "name": "초계정",
+      "size": "S/M",
+      "sizeK": 1.125,
+      "role": "순찰에 강한 작은 전투정",
+      "unlockLevel": 4,
+      "frameWeight": 11,
+      "requirePower": 12,
+      "basePrice": 180,
+      "sellFame": 4,
+      "assembleSec": 130,
+      "crewSeats": 3,
+      "crewMin": 2,
+      "crewLevel": 3,
+      "mul": {
+        "cargo": 0.8,
+        "speed": 1.0,
+        "combat": 1.5,
+        "durability": 1.3
+      },
+      "special": {
+        "emberCore": 3
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/gunboat.png"
     },
     {
       "id": "freighter",
@@ -37,8 +102,171 @@
       "crewSeats": 3,
       "crewMin": 2,
       "crewLevel": 2,
-      "hold": 2.2
+      "hold": 2.2,
+      "size": "M",
+      "sizeK": 1.25,
+      "role": "짐을 많이 싣는 대신 조금 느림",
+      "art": "ships/v2/types/freighter.png"
+    },
+    {
+      "id": "orchardBarge",
+      "name": "과수 화물선",
+      "size": "M",
+      "sizeK": 1.25,
+      "role": "보급선이 되면 식량을 넉넉히 실어 사기가 올라감",
+      "unlockLevel": 5,
+      "frameWeight": 15,
+      "requirePower": 18,
+      "basePrice": 260,
+      "sellFame": 6,
+      "assembleSec": 180,
+      "crewSeats": 3,
+      "crewMin": 2,
+      "crewLevel": 4,
+      "mul": {
+        "cargo": 1.6,
+        "speed": 0.8,
+        "combat": 0.7,
+        "durability": 1.0
+      },
+      "special": {
+        "skyApple": 4
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/orchardBarge.png"
+    },
+    {
+      "id": "liner",
+      "name": "여객선",
+      "size": "M/L",
+      "sizeK": 1.375,
+      "role": "승객 운임이 높은 2층 객실선",
+      "unlockLevel": 6,
+      "frameWeight": 18,
+      "requirePower": 22,
+      "basePrice": 320,
+      "sellFame": 7,
+      "assembleSec": 200,
+      "crewSeats": 4,
+      "crewMin": 2,
+      "crewLevel": 5,
+      "mul": {
+        "cargo": 1.5,
+        "speed": 0.9,
+        "combat": 0.6,
+        "durability": 1.0
+      },
+      "special": {
+        "cloudsilk": 4
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/liner.png"
+    },
+    {
+      "id": "miner",
+      "name": "채굴선",
+      "size": "L",
+      "sizeK": 1.5,
+      "role": "섬 운항·원정에서 재료를 더 많이 캠",
+      "unlockLevel": 6,
+      "frameWeight": 22,
+      "requirePower": 26,
+      "basePrice": 360,
+      "sellFame": 8,
+      "assembleSec": 220,
+      "crewSeats": 4,
+      "crewMin": 2,
+      "crewLevel": 5,
+      "mul": {
+        "cargo": 1.3,
+        "speed": 0.7,
+        "combat": 0.8,
+        "durability": 1.4
+      },
+      "special": {
+        "cloudOre": 5
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/miner.png"
+    },
+    {
+      "id": "frigate",
+      "name": "호위함",
+      "size": "L",
+      "sizeK": 1.5,
+      "role": "순찰 최강, 해적이 피해 감",
+      "unlockLevel": 8,
+      "frameWeight": 24,
+      "requirePower": 30,
+      "basePrice": 480,
+      "sellFame": 10,
+      "assembleSec": 260,
+      "crewSeats": 5,
+      "crewMin": 3,
+      "crewLevel": 7,
+      "mul": {
+        "cargo": 0.7,
+        "speed": 0.9,
+        "combat": 1.8,
+        "durability": 1.6
+      },
+      "special": {
+        "emberCore": 5,
+        "metal": 40
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/frigate.png"
+    },
+    {
+      "id": "manaship",
+      "name": "마력 비행선",
+      "size": "XL",
+      "sizeK": 1.8,
+      "role": "모든 능력이 고르게 높은 꿈의 배",
+      "unlockLevel": 10,
+      "frameWeight": 26,
+      "requirePower": 32,
+      "basePrice": 700,
+      "sellFame": 14,
+      "assembleSec": 320,
+      "crewSeats": 5,
+      "crewMin": 3,
+      "crewLevel": 8,
+      "mul": {
+        "cargo": 1.3,
+        "speed": 1.3,
+        "combat": 1.3,
+        "durability": 1.3
+      },
+      "special": {
+        "mana": 30,
+        "cloudsilk": 3,
+        "shinyFeather": 3
+      },
+      "slots": [
+        "hull",
+        "engine",
+        "lift"
+      ],
+      "art": "ships/v2/types/manaship.png"
     }
   ],
-  "_spec": "(SHIP2) 사양 — 전부 임시. crewSeats = 선원 자리, crewMin = 최소 탑승(선원 해금 뒤부터 — 그 전엔 견습 자동), crewLevel = 권장 선원 레벨(평균, 안내만), hold = 적재 배율(수송력 계산)."
+  "_spec": "(SHIP2) 사양 — 전부 임시. crewSeats = 선원 자리, crewMin = 최소 탑승(선원 해금 뒤부터 — 그 전엔 견습 자동), crewLevel = 권장 선원 레벨(평균, 안내만), hold = 적재 배율(수송력 계산).",
+  "_ship4": "(SHIP4 · LD7 §1) 전부 임시. size·sizeK = 크기 표시(그림 불투명 폭이 이미 정찰정 대비 배율) · role = 역할 한 줄 · mul = 능력치 배율(수송·속도·전투·내구, 부품 합에 곱함 — 없으면 1, 정찰정·수송선 수치 불변) · special = 조립 때 추가로 드는 재료(섬 특산·기본 재료, 아직 못 얻는 레벨이면 specialRules.fallback)."
 }

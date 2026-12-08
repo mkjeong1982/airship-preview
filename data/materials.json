@@ -34,6 +34,24 @@
       "name": "화염핵",
       "island": "volcano",
       "desc": "전투형 부품 재료"
+    },
+    {
+      "id": "cloudOre",
+      "name": "구름 광석",
+      "island": "canyon",
+      "desc": "채굴선 조립 재료"
+    },
+    {
+      "id": "skyApple",
+      "name": "하늘 사과",
+      "island": "green",
+      "desc": "과수 화물선 조립 재료"
+    },
+    {
+      "id": "shinyFeather",
+      "name": "반짝 깃털",
+      "island": "canyon",
+      "desc": "쾌속정·마력 비행선 조립 재료"
     }
   ],
   "_specialRules": "(MAT2) 섬 특산 재료 — 전부 임시. 파견으로만 얻음(보급선 0). variant = 변형별 특산(부양 장치 칸은 변형 종류와 상관없이 liftSlot). perTier = 부품 재질 단계(1 나무·2 황동·3 강철)별 개수. fallback = 그 특산을 아직 얻을 수 없는 레벨(belowLv 미만)엔 mat × mul 로 대신(막힘 방지). catalyst = 제작 때 선택 투입(부품 1개당 n) → 고급·희귀 확률 × chanceMul.",
@@ -58,6 +76,16 @@
         "belowLv": 5,
         "mat": "windwood",
         "mul": 1
+      },
+      "shinyFeather": {
+        "belowLv": 5,
+        "mat": "windwood",
+        "mul": 1
+      },
+      "cloudOre": {
+        "belowLv": 5,
+        "mat": "metal",
+        "mul": 4
       }
     },
     "catalyst": {
@@ -68,6 +96,7 @@
         "rare": 2
       },
       "unlockLevel": 5
-    }
+    },
+    "_ship4": "(SHIP4) 새 특산 3종 — LD7 섬(광산섬·노을 과수원섬·깃털 등대섬)이 아직 없어 임시로 기존 섬 노선에서 함께 나옴(expeditions islands[].extra). 섬이 생기면 옮김."
   }
 }

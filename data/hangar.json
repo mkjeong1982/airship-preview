@@ -138,7 +138,14 @@
     "baseMinutes": 15,
     "shipMul": {
       "scout": 1.0,
-      "freighter": 2.2
+      "freighter": 2.2,
+      "courier": 0.8,
+      "gunboat": 0.9,
+      "orchardBarge": 1.8,
+      "liner": 1.6,
+      "miner": 2.6,
+      "frigate": 0.9,
+      "manaship": 1.8
     },
     "gradeMul": {
       "common": 1.0,
@@ -164,7 +171,14 @@
     "shipMul": {
       "junker": 1.0,
       "scout": 1.15,
-      "freighter": 1.5
+      "freighter": 1.5,
+      "courier": 1.1,
+      "gunboat": 1.15,
+      "orchardBarge": 1.6,
+      "liner": 1.4,
+      "miner": 1.4,
+      "frigate": 1.2,
+      "manaship": 1.6
     },
     "gradeMul": {
       "common": 1.0,
@@ -174,7 +188,14 @@
     "tripMul": {
       "junker": 1.0,
       "scout": 0.9,
-      "freighter": 1.1
+      "freighter": 1.1,
+      "courier": 0.65,
+      "gunboat": 0.95,
+      "orchardBarge": 1.1,
+      "liner": 1.05,
+      "miner": 1.2,
+      "frigate": 1.0,
+      "manaship": 0.85
     },
     "dismantleRate": 0.5,
     "matGold": {
