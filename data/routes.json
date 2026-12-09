@@ -4,7 +4,7 @@
   "routes": [
     {
       "id": "main",
-      "name": "본토 항로",
+      "name": "본토 보급",
       "island": null,
       "oneWayMin": 10
     },
