@@ -19,5 +19,12 @@
     "board": { "cd": 15, "hpMax": 0.3, "p": 0.6, "crewK": 0.5 }
   },
   "reward": { "captureMul": 1.5, "timeMul": 0.5, "matP": 0.3, "mat": "metal", "matN": 15 },
-  "extraSec": 30
+  "extraSec": 30,
+  "_c2": "(C2 · LD9 §4~§5, 전부 임시) pirSpeed = 해적 속도(우리 가장 빠른 배와 비교 — 빠른 쪽이 첫 포격을 먼저, 작살포 slow 만큼 해적 느려짐, 합 최대 60%). multiK = 로켓 다발 두 번째 배 피해 배율. regenK = 포격마다 최대 체력 × regenK × (1 + 선원 정비) 회복(정비 선원 있을 때). synergy = 같은 유형 2척 이상: 전투정 공격 +10% · 다목적 회복 +10% · 수송정 짐 보호 +20%. fleet = 인지도 단계(무명→전설)별 함대·순찰 최대 척 수. escort = 노선 호위선(노선당 max 척) · 습격 해적 수(치안 문턱 count 와 같은 순서) · 지면 짐 손실 loseCut · 이기면 습격 손실 없음.",
+  "pirSpeed": 60,
+  "multiK": 0.6,
+  "regenK": 0.012,
+  "synergy": { "combatAtk": 0.1, "multiRegen": 0.1, "cargoGuard": 0.2 },
+  "fleet": [2, 3, 4, 5, 5],
+  "escort": { "max": 2, "pirN": [4, 3, 2], "loseCut": 0.5, "guardK": 1 }
 }
