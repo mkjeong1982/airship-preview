@@ -12,16 +12,16 @@
     { "id": "plate", "name": "장갑판", "desc": "공격 대신 단단하게" }
   ],
   "weapons": [
-    { "id": "cannon_wood", "line": "cannon", "tier": 1, "name": "나무 대포", "atk": 14, "def": 0, "cost": { "wood": 6, "metal": 8 }, "craftSec": 240, "unlockLevel": 4 },
+    { "id": "cannon_wood", "line": "cannon", "tier": 1, "name": "나무 대포", "atk": 14, "def": 0, "cost": { "wood": 6, "metal": 8 }, "craftSec": 240, "unlockLevel": 1 },
     { "id": "cannon_brass", "line": "cannon", "tier": 2, "name": "황동 대포", "atk": 30, "def": 0, "cost": { "metal": 18, "emberCore": 2 }, "craftSec": 1200, "unlockLevel": 6 },
     { "id": "cannon_steel", "line": "cannon", "tier": 3, "name": "강철 대포", "atk": 52, "def": 0, "cost": { "metal": 30, "mana": 4, "emberCore": 4 }, "craftSec": 3000, "unlockLevel": 8 },
-    { "id": "rocket_wood", "line": "rocket", "tier": 1, "name": "나무 로켓 다발", "atk": 10, "def": 0, "long": true, "multi": 2, "cost": { "wood": 8, "metal": 6, "mana": 1 }, "craftSec": 300, "unlockLevel": 5 },
+    { "id": "rocket_wood", "line": "rocket", "tier": 1, "name": "나무 로켓 다발", "atk": 10, "def": 0, "long": true, "multi": 2, "cost": { "wood": 8, "metal": 8 }, "craftSec": 300, "unlockLevel": 2 },
     { "id": "rocket_brass", "line": "rocket", "tier": 2, "name": "황동 로켓 다발", "atk": 21, "def": 0, "long": true, "multi": 2, "cost": { "metal": 16, "mana": 3, "emberCore": 2 }, "craftSec": 1500, "unlockLevel": 7 },
     { "id": "rocket_steel", "line": "rocket", "tier": 3, "name": "강철 로켓 다발", "atk": 36, "def": 0, "long": true, "multi": 2, "cost": { "metal": 28, "mana": 6, "emberCore": 4 }, "craftSec": 3300, "unlockLevel": 9 },
-    { "id": "harpoon_wood", "line": "harpoon", "tier": 1, "name": "나무 작살포", "atk": 6, "def": 2, "capture": 0.1, "slow": 0.1, "light": true, "cost": { "wood": 8, "metal": 4 }, "craftSec": 210, "unlockLevel": 4 },
+    { "id": "harpoon_wood", "line": "harpoon", "tier": 1, "name": "나무 작살포", "atk": 6, "def": 2, "capture": 0.1, "slow": 0.1, "light": true, "cost": { "wood": 8, "metal": 4 }, "craftSec": 210, "unlockLevel": 1 },
     { "id": "harpoon_brass", "line": "harpoon", "tier": 2, "name": "황동 작살포", "atk": 13, "def": 4, "capture": 0.15, "slow": 0.15, "light": true, "cost": { "metal": 14, "windwood": 2 }, "craftSec": 1080, "unlockLevel": 6 },
     { "id": "harpoon_steel", "line": "harpoon", "tier": 3, "name": "강철 작살포", "atk": 22, "def": 7, "capture": 0.2, "slow": 0.2, "cost": { "metal": 26, "mana": 3, "windwood": 4 }, "craftSec": 2700, "unlockLevel": 8 },
-    { "id": "plate_wood", "line": "plate", "tier": 1, "name": "나무 장갑판", "atk": 0, "def": 16, "light": true, "cost": { "wood": 10, "metal": 6 }, "craftSec": 210, "unlockLevel": 4 },
+    { "id": "plate_wood", "line": "plate", "tier": 1, "name": "나무 장갑판", "atk": 0, "def": 16, "light": true, "cost": { "wood": 10, "metal": 6 }, "craftSec": 210, "unlockLevel": 1 },
     { "id": "plate_brass", "line": "plate", "tier": 2, "name": "황동 장갑판", "atk": 0, "def": 34, "light": true, "cost": { "metal": 18, "cloudOre": 2 }, "craftSec": 1080, "unlockLevel": 6 },
     { "id": "plate_steel", "line": "plate", "tier": 3, "name": "강철 장갑판", "atk": 0, "def": 58, "cost": { "metal": 30, "mana": 3, "cloudOre": 4 }, "craftSec": 2700, "unlockLevel": 8 }
   ]
