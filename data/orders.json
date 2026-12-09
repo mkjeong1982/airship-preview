@@ -1,20 +1,20 @@
 {
   "tutorialOrder": "o_first_scout",
   "orders": [
-    { "id": "o_first_scout", "kind": "normal", "clients": ["postman"], "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 80, "fame": 10 }, "unlockLevel": 1, "tutorialOnly": true },
-    { "id": "o_scout", "kind": "normal", "clients": ["guide", "postman", "oak"], "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 90, "fame": 4 }, "unlockLevel": 2 },
+    { "id": "o_first_scout", "kind": "normal", "clients": ["adel"], "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 80, "fame": 10 }, "unlockLevel": 1, "tutorialOnly": true },
+    { "id": "o_scout", "kind": "normal", "clients": ["adel", "oak", "fixer"], "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 90, "fame": 4 }, "unlockLevel": 2 },
     { "id": "o_hull_wood", "kind": "normal", "clients": ["fixer", "oak"], "want": { "type": "part", "part": "hull_wood", "count": 2 }, "reward": { "gold": 45, "fame": 2 }, "unlockLevel": 3 },
     { "id": "o_engine_wood", "kind": "normal", "clients": ["mina", "kira"], "want": { "type": "part", "part": "engine_wood", "count": 2 }, "reward": { "gold": 45, "fame": 2 }, "unlockLevel": 3 },
     { "id": "o_lift_wood", "kind": "normal", "clients": ["balloon", "guide"], "want": { "type": "part", "part": "lift_wood", "count": 3 }, "reward": { "gold": 60, "fame": 3 }, "unlockLevel": 3 },
-    { "id": "o_scout2", "kind": "normal", "clients": ["postman", "oak", "toto"], "want": { "type": "ship", "blueprint": "scout", "count": 2 }, "reward": { "gold": 200, "fame": 9 }, "unlockLevel": 3 },
-    { "id": "o_freighter", "kind": "normal", "clients": ["merchant", "adel"], "want": { "type": "ship", "blueprint": "freighter", "count": 1 }, "reward": { "gold": 300, "fame": 12 }, "unlockLevel": 5 },
+    { "id": "o_scout2", "kind": "normal", "clients": ["oak", "adel", "appraiser"], "want": { "type": "ship", "blueprint": "scout", "count": 2 }, "reward": { "gold": 200, "fame": 9 }, "unlockLevel": 3 },
+    { "id": "o_freighter", "kind": "normal", "clients": ["kira", "merchant", "mina"], "want": { "type": "ship", "blueprint": "freighter", "count": 1 }, "reward": { "gold": 300, "fame": 12 }, "unlockLevel": 5 },
     { "id": "o_engine_brass", "kind": "normal", "clients": ["kira", "ren"], "want": { "type": "part", "part": "engine_brass", "count": 2 }, "reward": { "gold": 150, "fame": 6 }, "unlockLevel": 4 },
-    { "id": "o_scout_lift", "kind": "special", "clients": ["toto", "balloon"], "want": { "type": "ship", "blueprint": "scout", "count": 1, "minStat": { "lift": 40 } }, "reward": { "gold": 180, "fame": 8 }, "unlockLevel": 6 },
+    { "id": "o_scout_lift", "kind": "special", "clients": ["fixer", "oak", "adel"], "want": { "type": "ship", "blueprint": "scout", "count": 1, "minStat": { "lift": 40 } }, "reward": { "gold": 180, "fame": 8 }, "unlockLevel": 6 },
     { "id": "o_hull_fine", "kind": "special", "clients": ["appraiser", "count"], "want": { "type": "part", "slot": "hull", "count": 1, "minGrade": "fine" }, "reward": { "gold": 120, "fame": 6 }, "unlockLevel": 6 },
-    { "id": "o_freighter2", "kind": "normal", "clients": ["adel", "merchant"], "want": { "type": "ship", "blueprint": "freighter", "count": 2 }, "reward": { "gold": 650, "fame": 25 }, "unlockLevel": 5 },
-    { "id": "o_freighter_power", "kind": "special", "clients": ["seira", "volka"], "want": { "type": "ship", "blueprint": "freighter", "count": 1, "minStat": { "power": 30 } }, "reward": { "gold": 500, "fame": 20 }, "unlockLevel": 6 },
+    { "id": "o_freighter2", "kind": "normal", "clients": ["kira", "merchant", "ren"], "want": { "type": "ship", "blueprint": "freighter", "count": 2 }, "reward": { "gold": 650, "fame": 25 }, "unlockLevel": 5 },
+    { "id": "o_freighter_power", "kind": "special", "clients": ["kira", "ren", "mina"], "want": { "type": "ship", "blueprint": "freighter", "count": 1, "minStat": { "power": 30 } }, "reward": { "gold": 500, "fame": 20 }, "unlockLevel": 6 },
     { "id": "o_rare_any", "kind": "special", "clients": ["count", "appraiser", "wizard"], "want": { "type": "part", "count": 1, "minGrade": "rare" }, "reward": { "gold": 500, "fame": 20 }, "unlockLevel": 6 },
     { "id": "o_lift_steel", "kind": "normal", "clients": ["wizard", "balloon"], "want": { "type": "part", "part": "lift_steel", "count": 2 }, "reward": { "gold": 420, "fame": 15 }, "unlockLevel": 6 },
-    { "id": "o_freighter_cargo", "kind": "special", "clients": ["volka", "merchant", "adel"], "want": { "type": "ship", "blueprint": "freighter", "count": 1, "minStat": { "cargo": 50 } }, "reward": { "gold": 720, "fame": 26 }, "unlockLevel": 6 }
+    { "id": "o_freighter_cargo", "kind": "special", "clients": ["kira", "merchant", "mina"], "want": { "type": "ship", "blueprint": "freighter", "count": 1, "minStat": { "cargo": 50 } }, "reward": { "gold": 720, "fame": 26 }, "unlockLevel": 6 }
   ]
 }

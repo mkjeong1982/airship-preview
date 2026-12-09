@@ -12,5 +12,7 @@
   "_npc": "(MAP4) 다른 섬 함대(장식 — 노선 상세 '그 섬들의 배 수') · 다른 섬끼리 항로(우리 노선 아님, [전체 노선] 보기). 항로 치안 = 두 섬 치안 평균(임시). 전부 임시.",
   "fleet": { "mainland": 40, "green": 6, "canyon": 5, "volcano": 3, "fogNE": 4, "fogE": 7, "fogSW": 2 },
   "lanes": [["mainland", "green"], ["mainland", "canyon"], ["mainland", "fogNE"], ["green", "volcano"], ["canyon", "fogNE"], ["canyon", "fogE"], ["volcano", "fogSW"], ["volcano", "fogE"]],
+  "_frontier": "(FIX-MAP-LANES 12/10 임시) 노선 없는 섬 ↔ 우리 섬 = 미개척 선. 개척 조건 = 공방 레벨 · 항로 치안(먼 섬일수록 높게). 운항은 탐사(C3) 뒤 — 지금은 조건 표시만.",
+  "frontier": { "fogSW": { "lv": 8, "sec": 40 }, "fogE": { "lv": 9, "sec": 45 }, "fogNE": { "lv": 10, "sec": 50 } },
   "home": { "desc": "우리 공방이 있는 작은 공중섬", "stagePop": [40, 120, 300, 650, 1200, 2000] }
 }

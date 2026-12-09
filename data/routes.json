@@ -1,10 +1,10 @@
 {
   "_doc": "(ROUTE1 · LD4) 정기 노선 운영 — 전부 임시(md_docs/LEVEL-DESIGN-ROUTES.md 표 그대로). 본토(루미나르 본토) = 지금 보급선(보급량·식량 규칙 그대로) + 정산·운항비·보급 계약. 다른 노선 = 치안 ≥ minSec + 섬 해금, 격납고 배 1척 지정. 왕복 = 편도 × 2 × tripMul × 날씨(WEATHER1B). 도착: 재료 = 그 섬 수급 1회분 × matShare, 정산 = 승객(적재 ÷ paxPerCargo, 최소 paxMin) × 운임(편도 분 × farePerMin) × share ÷ 지연 배율(날씨 + 착륙 대기). 선착장 = 공방 레벨표, 하역 unloadMin, 겹치면 공중 대기.",
-  "mainland": "루미나르 본토",
+  "mainland": "루미나르섬",
   "routes": [
     {
       "id": "main",
-      "name": "본토 보급",
+      "name": "루미나르 보급",
       "island": null,
       "oneWayMin": 10
     },
