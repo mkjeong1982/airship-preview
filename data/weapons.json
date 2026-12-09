@@ -4,7 +4,7 @@
   "_raidCut": "(C2 임시) 무장 1개 이상 단 노선 배 = 습격 결과 중 손실(통행료·피해·좌초·납치) 비중 × (1 − raidCut) → 기대 손실 약 −30%(수송량 −5% 와 맞바꿈).",
   "raidCut": 0.44,
   "powerCap": 2.5,
-  "armSlots": { "gunboat": 3, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1 },
+  "armSlots": { "gunboat": 3, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1, "junker": 1 },
   "lines": [
     { "id": "cannon", "name": "대포", "desc": "가까이서 크게 때림" },
     { "id": "rocket", "name": "로켓 다발", "desc": "뒷줄에서도 두 척 동시" },
