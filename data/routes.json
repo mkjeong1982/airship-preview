@@ -147,6 +147,7 @@
     }
   ],
   "unloadMin": 2,
+  "maxShips": 4,
   "contract": {
     "_doc": "(LD4 §9.3) 본토 보급 계약 — 재료 양 × mat, 하루 비용 = 보통 계약 하루 재료량 × matGold × costK × cost, 매시간 나눠 차감. 골드 부족이면 알뜰로.",
     "costK": 0.02,
