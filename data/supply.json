@@ -18,7 +18,14 @@
     "renownLo": -0.2,
     "stopPop": 40,
     "dropPop": 15,
-    "dropPerDay": 3
+    "dropPerDay": 3,
+    "mood": {
+      "_doc": "(SUPPLY3B, 임시) 섬 분위기 단계 = 만족도 기준: 신남 ≥ joy · 보통 ≥ ok · 불만 ≥ sad · 그 아래 화남. 인구 추세 = 지난 trendH 시간 증감. 벨 = 단계 바뀔 때 1회, 같은 말 하루 bellPerDay 회 이하. chatSec = 저절로 말풍선 간격(초, 0 = 없음 — 보통은 지금처럼 탭할 때만). crowd = 걸어 다니는 사람 수 배율 · walk = 걸음 배율.",
+      "joy": 85, "ok": 40, "sad": 15, "trendH": 6, "bellPerDay": 2,
+      "chatSec": { "joy": 50, "ok": 0, "sad": 45, "angry": 32 },
+      "crowd": { "joy": 1.2, "ok": 1, "sad": 0.85, "angry": 0.6 },
+      "walk": { "joy": 1.25, "ok": 1, "sad": 1, "angry": 0.9 }
+    }
   },
   "basePeople": 2,
   "perPersonMin": 0.4,
