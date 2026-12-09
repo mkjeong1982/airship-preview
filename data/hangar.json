@@ -197,6 +197,8 @@
       "frigate": 1.0,
       "manaship": 0.85
     },
+    "_more": "(ROUTE-MULTI · 임시) 추가 보급선: k번째 채움률 fill[k](본토 물량 한정) · 하루 유지비 = 그 배가 꽉 채워 실을 재료 값 × upkeepK → 1척 흑자 · 2척 본전쯤 · 3척 적자(모든 레벨 같은 비율).",
+    "more": { "max": 3, "fill": [0.8, 0.5, 0.3], "upkeepK": 0.35 },
     "dismantleRate": 0.5,
     "matGold": {
       "wood": 0.3,

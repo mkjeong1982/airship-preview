@@ -95,7 +95,7 @@
     "shipFare": {
       "liner": 1.35
     },
-    "_ship4": "(SHIP4) shipFare = 배 종류 운임 배율(여객선 — 본토는 mainShipMul 과 곱해 정찰정 × 1.4 이하 유지). 전부 임시."
+    "_demand": "(ROUTE-MULTI · 임시) 노선 하루 수요(승객) = perDay[섬] × (1 + 인지도 단계 × renownK) × 섬 분위기 손님 배율. 척당 실을 몫 = 수요 ÷ 운항 중인 배들 하루 수송 능력 합(상한 1) — 운항비는 그대로라 배가 수요보다 많으면 적자.", "demand": { "perDay": { "green": 1100, "canyon": 400, "volcano": 180 }, "renownK": 0.25, "berthFee": 1400 }, "_berthFee": "(ROUTE-MULTI · 임시) 한 노선 둘째 배부터 배마다 하루 정박비(골드) — 첫 배는 기존 그대로. 작은 섬 과잉 투입 = 적자(봇 표 BOT-TABLES §13).", "_ship4": "(SHIP4) shipFare = 배 종류 운임 배율(여객선 — 본토는 mainShipMul 과 곱해 정찰정 × 1.4 이하 유지). 전부 임시."
   },
   "opPerMin": 0.8,
   "opSize": {
