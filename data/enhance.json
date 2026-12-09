@@ -1,5 +1,5 @@
 {
-  "_doc": "(ENHANCE1 · LD7 §2) 비행정 강화 +1~+10 — 전부 임시. 대장장이 enhance.json 구조(steps successPct·costPct · protect) 참조, 배 맞춤: 파괴 없음 · 목표 단계 dropFrom 이상 실패 = 1단계 하락(보호 = 하락 0). 골드 = max(배 판매가 × costPct% × goldK, floorGold × 다음 단계 × 다음 단계 / 4)(BAL1 작은 배 바닥). 금속 = metal[단계]. 특산(+4~) = 그 배의 조립 특산(없으면 fallbackSpecial). 마력석(+8~) = crystal[단계]. statPct = 누적 수송·전투·내구 % (+10 = 30) · speedPct = 누적 속도 %(+10 = 12, 운항 시간 ÷) — BAL1 축소.",
+  "_doc": "(ENHANCE1 · LD7 §2) 비행정 강화 +1~+10 — 전부 임시. 대장장이 enhance.json 구조(steps successPct·costPct · protect) 참조, 배 맞춤: 파괴 없음 · 목표 단계 dropFrom 이상 실패 = 1단계 하락(보호 = 하락 0). 골드 = max(배 판매가 × costPct% × goldK, floorGold × 다음 단계 × 다음 단계 / 4)(BAL1 작은 배 바닥). 금속 = metal[단계]. 특산(+4~) = 그 배의 조립 특산(없으면 fallbackSpecial). 별조각(+8~) = crystal[단계]. statPct = 누적 수송·전투·내구 % (+10 = 30) · speedPct = 누적 속도 %(+10 = 12, 운항 시간 ÷) — BAL1 축소.",
   "max": 10,
   "dropFrom": 4,
   "goldK": 2,

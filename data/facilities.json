@@ -57,5 +57,5 @@
     { "id": "crew", "name": "선원 숙소", "locked": true },
     { "id": "expedition", "name": "탐험", "locked": true }
   ],
-  "construction": { "_noteMats": "(SUPPLY2B) workshop.levels[].buildMats = 그 레벨 A봇 기본 재료 수입(보급 손실 없을 때)의 1.5시간치(10 단위 반올림) — Lv5→6 공사부터(Lv4 에 넣으면 상시 봇이 30분 넘게 할 일 없음 + A봇 Lv5 +21%), Lv6부터 마력석(임시)", "_note": "UPG1 공사 단축 — 대장장이 ads.json(remain 0.5·minRemainingSec 60·upgradeMaxSaveSec 14400)·shop.json rush(6·8) 그대로(임시)", "adMul": 0.5, "adMinRemainingSec": 60, "adMaxSaveSec": 43200, "rushFirstHourMinPerCrystal": 4.8, "rushAfterMinPerCrystal": 6.4, "_notePrice": "(12/8 가격 원칙) 게임 안 마력석 소비 = 대장장이(6·8분당 1) 대비 +25% → 4.8·6.4분당 1(임시)" }
+  "construction": { "_noteMats": "(SUPPLY2B) workshop.levels[].buildMats = 그 레벨 A봇 기본 재료 수입(보급 손실 없을 때)의 1.5시간치(10 단위 반올림) — Lv5→6 공사부터(Lv4 에 넣으면 상시 봇이 30분 넘게 할 일 없음 + A봇 Lv5 +21%), Lv6부터 마력석(임시)", "_note": "UPG1 공사 단축 — 대장장이 ads.json(remain 0.5·minRemainingSec 60·upgradeMaxSaveSec 14400)·shop.json rush(6·8) 그대로(임시)", "adMul": 0.5, "adMinRemainingSec": 60, "adMaxSaveSec": 43200, "rushFirstHourMinPerCrystal": 4.8, "rushAfterMinPerCrystal": 6.4, "_notePrice": "(12/8 가격 원칙) 게임 안 별조각 소비 = 대장장이(6·8분당 1) 대비 +25% → 4.8·6.4분당 1(임시)" }
 }
