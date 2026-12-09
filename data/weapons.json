@@ -1,6 +1,8 @@
 {
   "_doc": "(C2 · LD9 §3.1, 전부 임시) 무장 4계열 × 3등급(나무·황동·강철). 부품과 같은 틀: 공방 부품 칸에서 제작(재료·시간 — 대장장이 기준 부품 시간 규칙: 1등급 몇 분 · 3등급 1시간 안팎), 등급(일반~전설)은 무장엔 없음. atk = 공격 · def = 방어 · power = 전투력 기여(atk × 0.6 + def × 0.4 — 부품 전투력과 같은 식). long = 뒷줄에서도 쏨(로켓) · multi = 한 번에 2척 · capture = 나포 성공 + · slow = 적 속도 − · light = 무장 1칸 배(수송·여객)도 달 수 있음. 1칸 배는 무장 1개당 수송량 −cargoCut. armSlots = 종류별 칸 수(blueprints.json 이 우선, 없으면 여기). powerCap = 배(부품) 전투력 × N 이 상한(§7).",
   "cargoCut": 0.05,
+  "_raidCut": "(C2 임시) 무장 1개 이상 단 노선 배 = 습격 결과 중 손실(통행료·피해·좌초·납치) 비중 × (1 − raidCut) → 기대 손실 약 −30%(수송량 −5% 와 맞바꿈).",
+  "raidCut": 0.44,
   "powerCap": 2.5,
   "armSlots": { "gunboat": 3, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1 },
   "lines": [
