@@ -2,49 +2,316 @@
   "_doc": "(STAGE1) 섬 단계별 모습(장식 — 게임 수치 0). md_docs/art/STAGE-PROGRESSION.md 표 · ART45/45B README(STAGE-TOWN-README). 좌표 = 섬 기기 px, 전부 임시. pub.body = S2 몸체가 놓인 캔버스 안 위치(LED 간판·여관 창 기준 옮김). neonK = 밤 불빛 세기 배율, neon = 네온 깜빡 층 유무. people = 터미널·마을 동시 인원 [최소, 최대]. props = props-street.png(96×80 × 3열 2행) 조각 · 왼쪽 위.",
   "stages": {
     "1": {
-      "pub": { "rel": "workshop/town/pub-inn-s1.png", "lights": "workshop/town/pub-inn-s1-lights.png", "neon": "workshop/town/pub-inn-s1-neon-flicker.png", "at": [70, 756], "k": 1.4, "body": [0, 0], "size": [150, 140], "door": [84, 136], "innWin": [106, 58] },
+      "pub": {
+        "rel": "workshop/town/pub-inn-s1.png",
+        "lights": "workshop/town/pub-inn-s1-lights.png",
+        "neon": "workshop/town/pub-inn-s1-neon-flicker.png",
+        "at": [
+          70,
+          756
+        ],
+        "k": 1.4,
+        "body": [
+          0,
+          0
+        ],
+        "size": [
+          150,
+          140
+        ],
+        "door": [
+          84,
+          136
+        ],
+        "innWin": [
+          106,
+          58
+        ]
+      },
       "board": null,
       "anemo": false,
       "led": false,
       "neonK": 0.35,
-      "people": [1, 3],
-      "props": []
+      "people": [
+        1,
+        3
+      ],
+      "props": [],
+      "boardAt": [
+        506,
+        362
+      ],
+      "boardK": 1
     },
     "2": {
-      "pub": { "rel": "workshop/town/pub-inn-s2.png", "lights": "workshop/town/pub-inn-s2-lights.png", "neon": "workshop/town/pub-inn-s2-neon-flicker.png", "at": [85, 550], "k": 1.4, "body": [0, 0], "size": [200, 220], "door": [104, 210], "innWin": [130, 85] },
+      "pub": {
+        "rel": "workshop/town/pub-inn-s2.png",
+        "lights": "workshop/town/pub-inn-s2-lights.png",
+        "neon": "workshop/town/pub-inn-s2-neon-flicker.png",
+        "at": [
+          85,
+          550
+        ],
+        "k": 1.4,
+        "body": [
+          0,
+          0
+        ],
+        "size": [
+          200,
+          220
+        ],
+        "door": [
+          104,
+          210
+        ],
+        "innWin": [
+          130,
+          85
+        ]
+      },
       "board": "workshop/weather/weather-board.png",
       "anemo": false,
       "led": false,
       "neonK": 0.7,
-      "people": [3, 6],
-      "props": [{ "piece": "bench", "at": [365, 825] }, { "piece": "streetlamp", "at": [455, 755] }]
+      "people": [
+        3,
+        6
+      ],
+      "props": [
+        {
+          "piece": "bench",
+          "at": [
+            365,
+            825
+          ]
+        },
+        {
+          "piece": "streetlamp",
+          "at": [
+            455,
+            755
+          ]
+        }
+      ]
     },
     "3": {
-      "pub": { "rel": "workshop/town/pub-inn-s3.png", "lights": "workshop/town/pub-inn-s3-lights.png", "neon": "workshop/town/pub-inn-s3-neon-flicker.png", "at": [134, 634], "k": 1.4, "body": [0, 40], "size": [230, 260], "door": [105, 251], "innWin": [131, 98] },
+      "pub": {
+        "rel": "workshop/town/pub-inn-s3.png",
+        "lights": "workshop/town/pub-inn-s3-lights.png",
+        "neon": "workshop/town/pub-inn-s3-neon-flicker.png",
+        "at": [
+          134,
+          634
+        ],
+        "k": 1.4,
+        "body": [
+          0,
+          40
+        ],
+        "size": [
+          230,
+          260
+        ],
+        "door": [
+          105,
+          251
+        ],
+        "innWin": [
+          131,
+          98
+        ]
+      },
       "board": "workshop/town/weather-board-s3.png",
-      "boardAt": [460, 125],
+      "boardAt": [
+        460,
+        125
+      ],
       "boardK": 1,
       "anemo": false,
       "led": false,
       "neonK": 0.85,
-      "people": [6, 9],
-      "props": [{ "piece": "bench", "at": [328, 920] }, { "piece": "streetlamp", "at": [360, 785] }, { "piece": "stall", "at": [600, 990] }, { "piece": "flags", "at": [330, 710] }]
+      "people": [
+        6,
+        9
+      ],
+      "props": [
+        {
+          "piece": "bench",
+          "at": [
+            328,
+            920
+          ]
+        },
+        {
+          "piece": "streetlamp",
+          "at": [
+            360,
+            785
+          ]
+        },
+        {
+          "piece": "stall",
+          "at": [
+            600,
+            990
+          ]
+        },
+        {
+          "piece": "flags",
+          "at": [
+            330,
+            710
+          ]
+        }
+      ]
     },
     "4": {
-      "pub": { "rel": "workshop/town/pub-inn-s4.png", "lights": "workshop/town/pub-inn-s4-lights.png", "neon": "workshop/town/pub-inn-s4-neon-flicker.png", "at": [54, 711], "k": 1.4, "body": [0, 40], "size": [230, 260], "door": [100, 250], "innWin": [126, 98] },
+      "pub": {
+        "rel": "workshop/town/pub-inn-s4.png",
+        "lights": "workshop/town/pub-inn-s4-lights.png",
+        "neon": "workshop/town/pub-inn-s4-neon-flicker.png",
+        "at": [
+          54,
+          711
+        ],
+        "k": 1.4,
+        "body": [
+          0,
+          40
+        ],
+        "size": [
+          230,
+          260
+        ],
+        "door": [
+          100,
+          250
+        ],
+        "innWin": [
+          126,
+          98
+        ]
+      },
       "board": "workshop/town/weather-board-s4.png",
-      "boardAt": [460, 155],
+      "boardAt": [
+        460,
+        155
+      ],
       "boardK": 1,
       "anemo": true,
       "led": false,
       "neonK": 1,
-      "people": [9, 12],
-      "props": [{ "piece": "bench", "at": [350, 1070] }, { "piece": "streetlamp", "at": [420, 950] }, { "piece": "stall", "at": [730, 1050] }, { "piece": "flags", "at": [360, 780] }, { "piece": "balloon", "at": [500, 600] }, { "piece": "arrow", "at": [690, 870] }]
+      "people": [
+        9,
+        12
+      ],
+      "props": [
+        {
+          "piece": "bench",
+          "at": [
+            350,
+            1070
+          ]
+        },
+        {
+          "piece": "streetlamp",
+          "at": [
+            420,
+            950
+          ]
+        },
+        {
+          "piece": "stall",
+          "at": [
+            730,
+            1050
+          ]
+        },
+        {
+          "piece": "flags",
+          "at": [
+            360,
+            780
+          ]
+        },
+        {
+          "piece": "balloon",
+          "at": [
+            500,
+            600
+          ]
+        },
+        {
+          "piece": "arrow",
+          "at": [
+            690,
+            870
+          ]
+        }
+      ]
     }
   },
   "boards": {
-    "workshop/weather/weather-board.png": { "size": [180, 100], "area": [17, 35, 164, 62] },
-    "workshop/town/weather-board-s3.png": { "size": [200, 100], "area": [38, 48, 150, 70] },
-    "workshop/town/weather-board-s4.png": { "size": [240, 110], "area": [44, 52, 183, 74] }
+    "workshop/weather/weather-board.png": {
+      "size": [
+        180,
+        100
+      ],
+      "area": [
+        17,
+        35,
+        164,
+        62
+      ]
+    },
+    "workshop/town/weather-board-s3.png": {
+      "size": [
+        200,
+        100
+      ],
+      "area": [
+        38,
+        48,
+        150,
+        70
+      ]
+    },
+    "workshop/town/weather-board-s4.png": {
+      "size": [
+        240,
+        110
+      ],
+      "area": [
+        44,
+        52,
+        183,
+        74
+      ]
+    },
+    "workshop/weather/weather-board-tier1.png": {
+      "size": [
+        180,
+        100
+      ],
+      "area": [
+        17,
+        35,
+        164,
+        62
+      ]
+    },
+    "workshop/weather/weather-board-tier2.png": {
+      "size": [
+        180,
+        100
+      ],
+      "area": [
+        17,
+        35,
+        164,
+        62
+      ]
+    }
   }
 }
