@@ -21,7 +21,11 @@
       "hold": 1,
       "size": "S",
       "sizeK": 1,
-      "role": "균형 잡힌 입문용 비행정"
+      "role": "균형 잡힌 입문용 비행정",
+      "crewRoles": [
+        "captain",
+        "navigator"
+      ]
     },
     {
       "id": "courier",
@@ -52,7 +56,11 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/courier.png"
+      "art": "ships/v2/types/courier.png",
+      "crewRoles": [
+        "captain",
+        "navigator"
+      ]
     },
     {
       "id": "gunboat",
@@ -83,7 +91,12 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/gunboat.png"
+      "art": "ships/v2/types/gunboat.png",
+      "crewRoles": [
+        "captain",
+        "gunner",
+        "gunner"
+      ]
     },
     {
       "id": "freighter",
@@ -106,7 +119,12 @@
       "size": "M",
       "sizeK": 1.25,
       "role": "짐을 많이 싣는 대신 조금 느림",
-      "art": "ships/v2/types/freighter.png"
+      "art": "ships/v2/types/freighter.png",
+      "crewRoles": [
+        "captain",
+        "engineer",
+        "deckhand"
+      ]
     },
     {
       "id": "orchardBarge",
@@ -137,7 +155,12 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/orchardBarge.png"
+      "art": "ships/v2/types/orchardBarge.png",
+      "crewRoles": [
+        "captain",
+        "deckhand",
+        "deckhand"
+      ]
     },
     {
       "id": "liner",
@@ -168,7 +191,13 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/liner.png"
+      "art": "ships/v2/types/liner.png",
+      "crewRoles": [
+        "captain",
+        "navigator",
+        "engineer",
+        "deckhand"
+      ]
     },
     {
       "id": "miner",
@@ -199,7 +228,13 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/miner.png"
+      "art": "ships/v2/types/miner.png",
+      "crewRoles": [
+        "captain",
+        "engineer",
+        "deckhand",
+        "deckhand"
+      ]
     },
     {
       "id": "frigate",
@@ -231,7 +266,14 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/frigate.png"
+      "art": "ships/v2/types/frigate.png",
+      "crewRoles": [
+        "captain",
+        "gunner",
+        "gunner",
+        "gunner",
+        "engineer"
+      ]
     },
     {
       "id": "manaship",
@@ -264,7 +306,14 @@
         "engine",
         "lift"
       ],
-      "art": "ships/v2/types/manaship.png"
+      "art": "ships/v2/types/manaship.png",
+      "crewRoles": [
+        "captain",
+        "navigator",
+        "engineer",
+        "gunner",
+        "deckhand"
+      ]
     }
   ],
   "_spec": "(SHIP2) 사양 — 전부 임시. crewSeats = 선원 자리, crewMin = 최소 탑승(선원 해금 뒤부터 — 그 전엔 견습 자동), crewLevel = 권장 선원 레벨(평균, 안내만), hold = 적재 배율(수송력 계산).",
