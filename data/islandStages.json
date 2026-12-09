@@ -347,7 +347,7 @@
       "bell": "황동 공방 완성! 멋져요~",
       "layout": {
         "chimneys": [[416, 112, 1], [600, 200, 0.8]],
-        "roofBoard": [460, 154], "roofBoardK": 1.2, "partsName": [476, 1404], "sockHook": [548, 112],
+        "roofBoard": [460, 154], "roofBoardK": 1.2, "sockHook": [548, 112],
         "benches": [
           [
             365,
