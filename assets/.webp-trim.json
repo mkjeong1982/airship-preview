@@ -247,6 +247,30 @@
 185,
 235
 ],
+"v2/chars/v2/pub/bartender/talk-normal.png": [
+35,
+70,
+360,
+360,
+270,
+260
+],
+"v2/chars/v2/pub/bartender/talk-smile.png": [
+35,
+70,
+360,
+360,
+270,
+260
+],
+"v2/chars/v2/pub/bartender/talk-talk.png": [
+35,
+70,
+360,
+360,
+287,
+260
+],
 "v2/chars/v2/pub/chef/blink.png": [
 80,
 70,
@@ -286,6 +310,30 @@
 270,
 174,
 235
+],
+"v2/chars/v2/pub/chef/talk-normal.png": [
+47,
+70,
+360,
+360,
+266,
+260
+],
+"v2/chars/v2/pub/chef/talk-smile.png": [
+47,
+70,
+360,
+360,
+266,
+260
+],
+"v2/chars/v2/pub/chef/talk-talk.png": [
+47,
+70,
+360,
+360,
+265,
+260
 ],
 "v2/hangar/mod/decor/blueprint-board.png": [
 0,
