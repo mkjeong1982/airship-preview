@@ -33,8 +33,8 @@
 | `mat-windwood.png` | 연두빛 휜 나무와 바람 결, 바람나무 |
 | `mat-cloudsilk.png` | 구름 무늬가 있는 흰·하늘색 비단 두루마리, 구름비단 |
 | `mat-embercore.png` | 안쪽 불꽃 결이 있는 주황·붉은 돌 핵, 화염핵 |
-| `mat-wood.png` | 끈으로 묶은 판자, 기본 목재 |
-| `mat-metal.png` | 쌓인 은회색 주괴, 기본 금속 |
+| `mat-wood.png` | 밧줄로 묶은 통나무 2개의 단면·나이테, 기본 목재 |
+| `mat-metal.png` | 리벳 각인이 있는 은회색 직육면체 주괴 2개, 기본 금속 |
 | `mat-mana.png` | 여러 갈래의 푸른 결정, 기본 마력석 |
 | `mat-food.png` | 빵·소시지·사과가 든 상자, 식량 |
 | `morale-happy.png` | 웃는 선원 얼굴, 신남 |
@@ -43,3 +43,7 @@
 | `morale-angry.png` | 빨간 선원 얼굴과 번개, 폭발 |
 
 `hull`·`engine`·`lift`·`ship`은 실제 정찰정 그림에서 잘라 균등 축소한 것이라 부품과 배의 생김새가 같다. 전체 RGBA8 메모리는 3,068,928바이트(3.07MB, 2.93MiB)다. 기존 아이콘과 텍스트 대체 연결은 코드 작업이다. ART23·ART26·ART28 재현 스크립트와 20·24 논리px 확인본은 각각 `asset_prompts/ART23/`, `asset_prompts/ART26/`, `asset_prompts/ART28/`에 있다.
+
+## ART82 — 기본 재료 가독성
+
+기존 목재는 32 기기 px에서 사다리, 금속은 회색 덩어리처럼 보여 같은 144×144 캔버스에서 다시 그렸다. 목재는 큰 원형 단면 두 개와 나이테·밧줄, 금속은 직선 모서리·윗면 하이라이트·리벳이 있는 주괴 두 개다. 마력석·바람나무·구름비단·화염핵·식량은 32px에서 형태와 색으로 구분되어 유지했다. 두 파일의 RGBA8 GPU 비용은 각각 82,944B, 합계 **165,888B**로 이전과 같다. `asset_prompts/ART82/build_mat_icons.py`가 새 원본·WebP와 32px HUD 확인본 `asset_prompts/ART82/mat-icons-proof-400.png`를 만든다. ART28 스크립트로 전체를 재생성할 때는 ART82 스크립트를 마지막에 실행한다.
