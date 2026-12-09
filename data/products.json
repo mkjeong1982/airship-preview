@@ -1,17 +1,22 @@
 {
-  "_comment": "WP4B 상품 ID 자리(GDD §13) — 전부 draft. 스토어(App Store·Play·RevenueCat)에 만들지 말 것: 상품 ID 는 한 번 만들면 못 바꿈(사용자 사전 고지 대상). 가격은 GDD 제안가(임시). 별조각 amount 는 UI9 상점 표시용 임시값(GDD 미정).",
+  "_comment": "SHOP1 · LEVEL-DESIGN-TIME §5 상품 구성(12/9 대장장이 실데이터) — 가격·양 전부 임시. storeId 는 자리만(draft): 스토어(App Store·Play·RevenueCat)에 만들지 말 것 — 상품 ID 는 한 번 만들면 못 바꿈(사용자 사전 고지 대상). 옛 no_ads_speed·pack_growth·pack_master·crystal_5 는 표에서 빠짐(스토어에 만든 적 없음).",
   "prefix": "com.mkgamestudio.airship",
   "products": [
-    { "id": "no_ads_speed", "storeId": "com.mkgamestudio.airship.no_ads_speed", "kind": "nonconsumable", "priceKrw": 5500, "title": "광고 제거 + 영구 시간 단축", "draft": true },
-    { "id": "pack_starter", "storeId": "com.mkgamestudio.airship.pack_starter", "kind": "nonconsumable", "priceKrw": 2900, "title": "초보 제작자 패키지", "draft": true },
-    { "id": "pack_growth", "storeId": "com.mkgamestudio.airship.pack_growth", "kind": "nonconsumable", "priceKrw": 5500, "title": "공방 성장 패키지", "draft": true },
-    { "id": "pack_master", "storeId": "com.mkgamestudio.airship.pack_master", "kind": "nonconsumable", "priceKrw": 9900, "title": "명장 제작자 패키지", "draft": true },
-    { "id": "crystal_1", "amount": 30, "storeId": "com.mkgamestudio.airship.crystal_1", "kind": "consumable", "priceKrw": 1100, "title": "별조각 한 줌", "draft": true },
-    { "id": "crystal_2", "amount": 160, "storeId": "com.mkgamestudio.airship.crystal_2", "kind": "consumable", "priceKrw": 5500, "title": "별조각 주머니", "draft": true },
-    { "id": "crystal_3", "amount": 340, "storeId": "com.mkgamestudio.airship.crystal_3", "kind": "consumable", "priceKrw": 11000, "title": "별조각 상자", "draft": true },
-    { "id": "crystal_4", "amount": 1100, "storeId": "com.mkgamestudio.airship.crystal_4", "kind": "consumable", "priceKrw": 33000, "title": "별조각 궤짝", "draft": true },
-    { "id": "crystal_5", "amount": 2000, "storeId": "com.mkgamestudio.airship.crystal_5", "kind": "consumable", "priceKrw": 55000, "title": "별조각 금고", "draft": true },
-    { "id": "skin_ship_1", "storeId": "com.mkgamestudio.airship.skin_ship_1", "kind": "nonconsumable", "priceKrw": 3900, "title": "비공정 스킨(자리)", "draft": true },
-    { "id": "skin_workshop_1", "storeId": "com.mkgamestudio.airship.skin_workshop_1", "kind": "nonconsumable", "priceKrw": 9900, "title": "공방 스킨(자리)", "draft": true }
-  ]
+    { "id": "pack_starter", "storeId": "com.mkgamestudio.airship.pack_starter", "kind": "nonconsumable", "priceKrw": 3300, "title": "새내기 선장 묶음", "crystals": 300, "gold": 3000, "draft": true },
+    { "id": "pass_all_30", "storeId": "com.mkgamestudio.airship.pass_all_30", "kind": "consumable", "priceKrw": 7700, "title": "전부 패스 30일", "grants": ["noads", "speed", "crystal"], "draft": true },
+    { "id": "noads_forever", "storeId": "com.mkgamestudio.airship.noads_forever", "kind": "nonconsumable", "priceKrw": 19000, "title": "광고 제거 (영구)", "grants": ["noads"], "draft": true },
+    { "id": "speed_forever", "storeId": "com.mkgamestudio.airship.speed_forever", "kind": "nonconsumable", "priceKrw": 25000, "title": "쾌속 (영구)", "grants": ["speed"], "draft": true },
+    { "id": "crystal_1", "amount": 50, "storeId": "com.mkgamestudio.airship.crystal_1", "kind": "consumable", "priceKrw": 1100, "title": "별조각 한 줌", "draft": true },
+    { "id": "crystal_2", "amount": 560, "storeId": "com.mkgamestudio.airship.crystal_2", "kind": "consumable", "priceKrw": 8800, "title": "별조각 주머니", "draft": true },
+    { "id": "crystal_3", "amount": 1150, "storeId": "com.mkgamestudio.airship.crystal_3", "kind": "consumable", "priceKrw": 15000, "title": "별조각 상자", "draft": true },
+    { "id": "crystal_4", "amount": 3100, "storeId": "com.mkgamestudio.airship.crystal_4", "kind": "consumable", "priceKrw": 39000, "title": "별조각 금고", "draft": true },
+    { "id": "skin_ship_1", "storeId": "com.mkgamestudio.airship.skin_ship_1", "kind": "nonconsumable", "priceKrw": 3900, "title": "비공정 스킨(자리)", "draft": true, "hidden": true },
+    { "id": "skin_workshop_1", "storeId": "com.mkgamestudio.airship.skin_workshop_1", "kind": "nonconsumable", "priceKrw": 9900, "title": "공방 스킨(자리)", "draft": true, "hidden": true }
+  ],
+  "shop": {
+    "_doc": "SHOP1 (전부 임시) — 첫 구매 2배(별조각 묶음 종류마다 1회, 대장장이 firstPurchaseDouble) · 패스 30일(누적 최대 90일, 즉시 300 + 매일 50, 쾌속 ÷1.25, 광고 없이 보상) · 골드 교환(대장장이 goldExchange 구조: 별조각 → 골드 = 기준 × 배수, 기준 = 공방 레벨 표)",
+    "firstPurchaseDouble": true,
+    "pass": { "days": 30, "maxDays": 90, "speed": 1.25, "crystalNow": 300, "crystalDaily": 50 },
+    "goldExchange": { "packs": [{ "id": "gold_s", "crystals": 10, "mult": 1 }, { "id": "gold_m", "crystals": 50, "mult": 6 }, { "id": "gold_l", "crystals": 200, "mult": 26 }], "baseByLevel": [400, 500, 650, 800, 1000, 1200, 1450, 1700, 2000, 2300, 2600, 3000] }
+  }
 }
