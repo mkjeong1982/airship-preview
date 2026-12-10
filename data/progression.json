@@ -16,6 +16,7 @@
   "features": { "parts": 1, "ads": 3, "facilities": 3, "grades": 4, "stats": 5 },
   "grades": { "common": 1, "fine": 4, "rare": 6 },
   "assembleRatio": 0.4,
+  "early": { "untilLevel": 2, "craftSec": 15, "assembleSec": 15 },
   "sortie": { "outMs": 700, "backMs": 700 },
   "guides": [
     { "id": "grades", "level": 4, "target": "craft", "text": "황동 입고! 가끔 ★고급도 나와요", "face": "surprise" },
