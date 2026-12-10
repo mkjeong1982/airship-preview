@@ -10,7 +10,7 @@
     { "id": "crystal_2", "amount": 560, "storeId": "com.mkgamestudio.airship.crystal_2", "kind": "consumable", "priceKrw": 8800, "title": "별조각 주머니", "draft": true },
     { "id": "crystal_3", "amount": 1150, "storeId": "com.mkgamestudio.airship.crystal_3", "kind": "consumable", "priceKrw": 15000, "title": "별조각 상자", "draft": true },
     { "id": "crystal_4", "amount": 3100, "storeId": "com.mkgamestudio.airship.crystal_4", "kind": "consumable", "priceKrw": 39000, "title": "별조각 금고", "draft": true },
-    { "id": "skin_ship_1", "storeId": "com.mkgamestudio.airship.skin_ship_1", "kind": "nonconsumable", "priceKrw": 3900, "title": "비공정 스킨", "draft": true, "hidden": true },
+    { "id": "skin_ship_1", "storeId": "com.mkgamestudio.airship.skin_ship_1", "kind": "nonconsumable", "priceKrw": 3900, "title": "비행정 스킨", "draft": true, "hidden": true },
     { "id": "skin_workshop_1", "storeId": "com.mkgamestudio.airship.skin_workshop_1", "kind": "nonconsumable", "priceKrw": 9900, "title": "공방 스킨", "draft": true, "hidden": true }
   ],
   "shop": {
