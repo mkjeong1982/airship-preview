@@ -84,7 +84,7 @@
         "wood": 6,
         "metal": 2
       },
-      "craftSec": 75,
+      "craftSec": 60,
       "unlockLevel": 1,
       "art": "ships/scout/hull-wood.png"
     },
@@ -119,7 +119,7 @@
         "wood": 5,
         "metal": 2
       },
-      "craftSec": 75,
+      "craftSec": 90,
       "unlockLevel": 1,
       "art": "ships/scout/lift-wood.png"
     },
