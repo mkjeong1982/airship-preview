@@ -28,7 +28,7 @@
     { "id": "layoutHangar", "level": 2, "target": "hangar", "text": "가운데 큰 문이 격납고예요!", "face": "point" },
     { "id": "layoutDock", "level": 2, "target": "dock", "text": "오른쪽 부두는 조립 도크예요!", "face": "point" },
     { "id": "hangar", "level": 2, "target": "hangar", "text": "만든 배는 격납고에 들어가요!", "face": "smile" },
-    { "id": "hangar2", "level": 2, "target": "hangar", "text": "배를 누르면 팔거나 파견 보내요~", "face": "point" },
+    { "id": "hangar2", "level": 2, "target": "hangar", "text": "배를 누르면 팔거나 임무를 맡겨요~", "face": "point" },
     { "id": "crew", "level": 4, "target": "hangar", "text": "선원 모집이 열렸어요!", "face": "cheer", "doneWhen": "crew" },
     { "id": "hunt", "level": 6, "target": "hangar", "text": "화산섬 토벌엔 포수를 꼭 태워요~", "face": "whisper" }
   ]
