@@ -30,8 +30,8 @@
   "partsShop": {
     "name": "부품 공방",
     "levels": [
-      { "lv": 1, "slots": 1, "repeatMax": 3, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "slots": 2, "repeatMax": 5, "cost": 200, "requiresWorkshop": 3, "buildSec": 450 },
+      { "lv": 1, "slots": 3, "repeatMax": 3, "cost": 0, "requiresWorkshop": 1 },
+      { "lv": 2, "slots": 3, "repeatMax": 5, "cost": 200, "requiresWorkshop": 3, "buildSec": 450 },
       { "lv": 3, "slots": 3, "repeatMax": 8, "cost": 700, "requiresWorkshop": 5, "buildSec": 3600 }
     ]
   },
