@@ -10,26 +10,14 @@
       "id": 1,
       "name": "낡은 작업장",
       "minLevel": 1,
-      "island": "workshop/stages/island-s1.png",
+      "island": "workshop/stages/island-s1-no-tent.png",
       "interior": null,
       "approved": true,
       "bell": "공방 문을 열었어요~",
       "layout": {
         "chimneys": [[379, 334, 1]],
-        "benches": [
-          [
-            215,
-            1105
-          ],
-          [
-            425,
-            1040
-          ],
-          [
-            600,
-            1040
-          ]
-        ],
+        "benches": [[760, 1025]],
+        "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "ship": [
           1000,
           1040
@@ -152,22 +140,6 @@
       },
       "lots": [
         {
-          "id": "bench2",
-          "at": [
-            425,
-            1040
-          ],
-          "bench": 1
-        },
-        {
-          "id": "bench3",
-          "at": [
-            600,
-            1040
-          ],
-          "bench": 2
-        },
-        {
           "id": "hangar",
           "at": [
             775,
@@ -188,16 +160,8 @@
       "layout": {
         "chimneys": [[401, 253, 1], [484, 294, 0.8]],
         "roofBoard": [520, 275], "roofBoardK": 1.2, "sockHook": [608, 233],
-        "benches": [
-          [
-            340,
-            1110
-          ],
-          [
-            850,
-            1110
-          ]
-        ],
+        "benches": [[460, 1110]],
+        "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "ship": [
           1010,
           880
@@ -348,20 +312,8 @@
       "layout": {
         "chimneys": [[416, 112, 1], [600, 200, 0.8]],
         "roofBoard": [460, 154], "roofBoardK": 1.2, "sockHook": [548, 112],
-        "benches": [
-          [
-            365,
-            1350
-          ],
-          [
-            650,
-            1350
-          ],
-          [
-            940,
-            1350
-          ]
-        ],
+        "benches": [[365, 1350]],
+        "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "ship": [
           870,
           1170
@@ -495,20 +447,8 @@
       "layout": {
         "chimneys": [[394, 190, 1], [460, 207, 0.8]],
         "roofBoard": [463, 191], "roofBoardK": 1.2, "sockHook": [542, 149], "dockName": [1090, 742],
-        "benches": [
-          [
-            335,
-            1310
-          ],
-          [
-            660,
-            1310
-          ],
-          [
-            985,
-            1310
-          ]
-        ],
+        "benches": [[560, 1320]],
+        "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "ship": [
           1030,
           720
