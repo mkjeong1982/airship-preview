@@ -4,7 +4,7 @@
   "fadeMs": 260,
   "cuts": [
     {
-      "image": "prologue/01.png",
+      "image": "v2/prologue/01.png",
       "lines": [
         {
           "who": "master",
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "image": "prologue/02.png",
+      "image": "v2/prologue/02.png",
       "lines": [
         {
           "who": "master",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "image": "prologue/03.png",
+      "image": "v2/prologue/03.png",
       "lines": [
         {
           "who": "master",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "image": "prologue/04.png",
+      "image": "v2/prologue/04.png",
       "lines": [
         {
           "who": "master",
