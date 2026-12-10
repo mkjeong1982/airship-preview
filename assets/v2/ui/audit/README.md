@@ -90,3 +90,7 @@ H02/H12는 코드 소유 영역이므로 이 ART 커밋에서는 수정하지 �
 | M20 | 새 파일 없음: M04 `v2/ui/audit/ledger-row` 재사용 | 330×64 | `routePopup.ts`·`lanePopup.ts` 항로 장부 행에 9-slice 좌우 24·상하 18px. 내용 글자·진행 막대는 별도. |
 
 M16의 실제 섬 ID는 `green`, `lumina`, `canyon`, `volcano`이다. 새 M17 그림 RGBA **150,336B**. M20 장부 행의 코드 배선과 M17 하늘색 판 교체만 CODE 작업으로 남고, M18/M19는 이미 코드가 시트를 사용한다.
+
+## 중 21~22묶음 (M21~M22)
+
+새 파일·9-slice 없음. M21 `shipTypeRel()`이 가리키는 9종의 대형 그림과 축소판 **각 9/9 존재**를 확인했다. `hangarPopups.ts:ensureArt`는 현재 보유한 함종만 GPU에 올리고, [실제 격납고 화면](../../../../../asset_prompts/ART87/medium-21-22-hangar-game-390.png)에서 쾌속정·포함·과수 화물선 3종이 각자 모습으로 표시된다(WebKit iPhone DPR3, 폭390, 콘솔 오류 0). M22 `ambientShips.ts`는 기존 종류의 배를 섬 앞뒤 연출에 의도적으로 재사용하며 새 그림/추가 GPU가 필요 없다. [섬 화면 확인본](../../../../../asset_prompts/ART87/medium-21-22-island-game-390.png). 적재 지연 때의 M21 정찰정 틴트 안전장치는 코드에 남아 있으므로, 항시 제거할지는 CODE 작업에서 판단한다.
