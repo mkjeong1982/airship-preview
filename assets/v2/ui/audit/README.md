@@ -94,3 +94,39 @@ M16의 실제 섬 ID는 `green`, `lumina`, `canyon`, `volcano`이다. 새 M17 �
 ## 중 21~22묶음 (M21~M22)
 
 새 파일·9-slice 없음. M21 `shipTypeRel()`이 가리키는 9종의 대형 그림과 축소판 **각 9/9 존재**를 확인했다. `hangarPopups.ts:ensureArt`는 현재 보유한 함종만 GPU에 올리고, [실제 격납고 화면](../../../../../asset_prompts/ART87/medium-21-22-hangar-game-390.png)에서 쾌속정·포함·과수 화물선 3종이 각자 모습으로 표시된다(WebKit iPhone DPR3, 폭390, 콘솔 오류 0). M22 `ambientShips.ts`는 기존 종류의 배를 섬 앞뒤 연출에 의도적으로 재사용하며 새 그림/추가 GPU가 필요 없다. [섬 화면 확인본](../../../../../asset_prompts/ART87/medium-21-22-island-game-390.png). 적재 지연 때의 M21 정찰정 틴트 안전장치는 코드에 남아 있으므로, 항시 제거할지는 CODE 작업에서 판단한다.
+
+## 하 우선 5묶음 (L10/L12/L01/L08/L09)
+
+[섬·로드맵 실화면과 새 그림 확인본](../../../../../asset_prompts/ART87/low-visible-game-proof-390.png)은 WebKit iPhone DPR3 폭390에서 캡처한 게임 화면에 새 그림 견본을 붙인 배선 전 확인본이다. 콘솔 오류 0. 생성: `python3 asset_prompts/ART87/build_low_visible.py`.
+
+| ID | 키·상태 | 소스 px | 배선·9-slice |
+|---|---|---:|---|
+| L10 | 새 `ropeway-cable`, `ropeway-pulley`; 기존 `workshop/smoke.png`·`workshop/smoke/puff-*` | 600×18, 36×36 | `WorkshopScene.ts:1018-1032`의 두 줄 로프를 로프 1장으로 대체해 두 끝점 거리·각도로 배치. 양 끝 도르래는 12×12 논리 px. 터미널 밑 구름 부분은 브리프대로 CODE 작업 중이라 수정·제작 제외. 기존 연기 시트 재사용. 9-slice 없음. |
+| L12 | 새 `roadmap-cable` | 9×90 | `roadmapPopup.ts:150` 세로줄의 바탕. 가변 높이 9-slice 좌우 2·상하 12 소스 px; 가운데만 늘림. |
+| L01 | 기존 `ui/v2/panel-wood`, `button`, `bar-top` | 기존 | `BaseScene.ts` 공통 팝업 판은 v2 파일 보유. 로딩 실패 크림판은 조건부 안전장치. 새 그림·9-slice 없음. |
+| L08 | 기존 `sky/clouds-far`, `cloud-sea`, `stars`, `sun`, `moon` | 기존 | `skyBackdrop.ts` 하늘·구름·별 시트 재사용. 점/단색 바탕은 로딩 실패 또는 동적 밤 연출. 새 그림 없음. |
+| L09 | 기존 `workshop/weather/rain`, `snow`, `splash` 및 `workshop/terminal/people/rain/splash`, `snow-land` | 기존 | 날씨 시트 적재 유지. 작은 직선/점은 시트 실패 안전장치. 새 그림 없음. |
+
+새 3장 전체 RGBA **51,624B**. 로프·로드맵은 아직 코드에 연결되지 않았으므로 실제 화면에서는 원래 코드 선이 보인다. 그림은 대상 장면 진입 때만 적재하면 된다.
+
+## 하 조건부 5묶음 (L02~L06)
+
+새 그림·추가 GPU·9-slice 없음. [실제 섬·주점 화면과 기존 그림 확인본](../../../../../asset_prompts/ART87/low-conditional-02-06-game-proof-390.png)은 WebKit iPhone DPR3 폭390 캡처다. 이 다섯 코드는 그림 적재 실패 때만 대체 도형을 그린다.
+
+| ID | 확인한 기존 키/경로 | 결과 |
+|---|---|---|
+| L02 | `ui/icons/*.png` v2, `src/ui/icons.ts` | `resBar.test.ts`의 전수 검사로 누락 0. v1 8종은 비상 경로만 남음. |
+| L03 | `chars/v2/bell/{normal,smile,worry,...}.png` | `bellAlive.ts`가 표정별 파일을 적재·재그림. 실제 섬 벨 안내에서 그림 표시. |
+| L04 | `ui/icons/mood-{joy,ok,sad,angry}.png` | 4/4 존재. `moodFace.ts`는 그림 우선. |
+| L05 | `ui/claim/{claim-btn,claim-btn-pressed,claim-btn-sm,claim-glow}.png`, `ui/icons/hourglass*.png` | 받기 판 4/4 및 모래시계 시트 존재. `claimButton.ts`는 그림 우선. |
+| L06 | `ui/grade/{badge-combat,badge-cargo,grade-frame-C,grade-frame-B,grade-frame-A,grade-frame-S}.png` | 6/6 존재. `gradeBadge.ts`는 그림 우선. |
+
+## 하 마지막 3묶음 (L07/L11/L13)
+
+새 그림·추가 GPU·9-slice 없음. [프롤로그·터미널 실화면 확인본](../../../../../asset_prompts/ART87/low-final-game-proof-390.png)은 WebKit iPhone DPR3 폭390 캡처이며 콘솔 오류 0이다.
+
+| ID | 확인한 기존 키/경로 | 결과 |
+|---|---|---|
+| L07 | `v2/prologue/01..04.png` | 4/4 존재하며 `public/data/prologue.json`의 컷 경로가 모두 v2를 가리킴. `PrologueScene`은 현재 컷만 적재하고 이전 컷을 내린다. 하늘색 사각형은 파일 자체가 없을 때만 보이는 안전장치. |
+| L11 | `workshop/terminal/people/{traveler,merchant,child,elder,porter-a,porter-b}.png` | ART32 보행 시트 6/6 존재. `terminalLife.ts`가 우선 적재·표시한다. 코드 도트는 그림 로딩 전 안전장치다. 현행 생성자는 fallback 캔버스 텍스처를 먼저 만들어 두므로, 불필요 GPU가 남는지는 CODE 성능 점검 대상이다. |
+| L13 | `public/assets/fx/{sparkle,steam,hammer-hit,confetti,coin-pop,tap-finger}.png` | 효과 시트 6/6 존재. `ui/fx.ts`는 시트가 적재됐을 때 그림을 사용한다. `dockBuild.ts`의 일시적 3px 먼지·나사는 현재 동적 효과 유지. |
