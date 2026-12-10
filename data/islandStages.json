@@ -160,7 +160,7 @@
       "layout": {
         "chimneys": [[401, 253, 1], [484, 294, 0.8]],
         "roofBoard": [520, 275], "roofBoardK": 1.2, "sockHook": [608, 233],
-        "benches": [[460, 1110]],
+        "benches": [[585, 1110]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "ship": [
           1010,
@@ -312,7 +312,7 @@
       "layout": {"tower": [930, 572], 
         "chimneys": [[416, 112, 1], [600, 200, 0.8]],
         "roofBoard": [460, 154], "roofBoardK": 1.2, "sockHook": [548, 112],
-        "benches": [[365, 1350]],
+        "benches": [[600, 1350]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "ship": [
           870,
