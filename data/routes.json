@@ -74,9 +74,9 @@
     "ransomRate": 0.4,
     "holdHours": 72
   },
-  "matShare": 0.5,
+  "matShare": 1.0,
   "settle": {
-    "paxPerCargo": 5,
+    "_job": "(DEPLOY1 · PM 12/10 임시) 임무별 운임 배율: 수송(cargo) = 짐 운송료 0.7 · 재료 = 같은 시간 연속 파견 양(matShare 1.0 × 배 시간 계수 = 왕복 시간 ÷ 그 섬 파견 시간, 특산 포함) · 승객 수요 몫 없음(운항비·정박비만) / 여객(pax) = 운임 1.3 · 재료 0 · 수요 몫 나눔. 루미나르 보급(주·추가) = 수송이지만 운임 배율 없음(재료가 그대로라).", "job": {"cargo": {"fare": 0.7}, "pax": {"fare": 1.3}}, "paxPerCargo": 5,
     "paxMin": 2,
     "farePerMin": 1,
     "share": 0.5,
