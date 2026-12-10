@@ -98,5 +98,131 @@
       "unlockLevel": 5
     },
     "_ship4": "(SHIP4) 새 특산 3종 — LD7 섬(광산섬·노을 과수원섬·깃털 등대섬)이 아직 없어 임시로 기존 섬 노선에서 함께 나옴(expeditions islands[].extra). 섬이 생기면 옮김."
+  },
+  "rares": [
+    {
+      "id": "honeyAmber",
+      "name": "꿀단지 호박돌",
+      "island": "green",
+      "star": 2,
+      "kind": "cargo",
+      "value": 60,
+      "desc": "초록섬 광산에서 굴러온 달콤한 돌. 핥으면 안 돼요"
+    },
+    {
+      "id": "daisyLace",
+      "name": "들꽃 레이스",
+      "island": "green",
+      "star": 2,
+      "kind": "pax",
+      "value": 60,
+      "desc": "여행객이 두고 간 손뜨개. 아직 꽃향기가 나요"
+    },
+    {
+      "id": "captainTeeth",
+      "name": "해적 선장 금니",
+      "island": "green",
+      "star": 3,
+      "kind": "fight",
+      "value": 240,
+      "desc": "쫓겨난 해적이 흘리고 간 금니. 반짝반짝"
+    },
+    {
+      "id": "rainbowSeed",
+      "name": "무지개 씨앗",
+      "island": "green",
+      "star": 4,
+      "kind": "any",
+      "value": 1500,
+      "desc": "심으면 하늘에 무지개 다리가 자란대요"
+    },
+    {
+      "id": "stormGlass",
+      "name": "폭풍 유리",
+      "island": "canyon",
+      "star": 2,
+      "kind": "cargo",
+      "value": 60,
+      "desc": "번개 맞은 모래가 굳은 유리. 찌릿해요"
+    },
+    {
+      "id": "windSilk",
+      "name": "바람결 비단",
+      "island": "canyon",
+      "star": 2,
+      "kind": "pax",
+      "value": 60,
+      "desc": "협곡 바람으로 짠 천. 펄럭임이 안 멈춰요"
+    },
+    {
+      "id": "whaleBone",
+      "name": "구름고래 뼈",
+      "island": "canyon",
+      "star": 3,
+      "kind": "fight",
+      "value": 240,
+      "desc": "구름고래가 떨군 가벼운 뼈. 해적들이 탐내요"
+    },
+    {
+      "id": "lighthouseLens",
+      "name": "하늘등대 렌즈",
+      "island": "canyon",
+      "star": 4,
+      "kind": "any",
+      "value": 1500,
+      "desc": "옛 하늘등대의 렌즈. 밤에도 길이 보여요"
+    },
+    {
+      "id": "lavaPearl",
+      "name": "용암 진주",
+      "island": "volcano",
+      "star": 2,
+      "kind": "cargo",
+      "value": 60,
+      "desc": "뜨끈한 진주. 장갑 끼고 만지세요"
+    },
+    {
+      "id": "emberPot",
+      "name": "불꽃 도자기",
+      "island": "volcano",
+      "star": 2,
+      "kind": "pax",
+      "value": 60,
+      "desc": "화산 장인의 찻잔. 차가 안 식어요"
+    },
+    {
+      "id": "thunderAmber",
+      "name": "번개 호박",
+      "island": "volcano",
+      "star": 3,
+      "kind": "fight",
+      "value": 240,
+      "desc": "번개를 품은 호박. 해적선에서 노획"
+    },
+    {
+      "id": "starHeart",
+      "name": "별똥 심장",
+      "island": "volcano",
+      "star": 4,
+      "kind": "any",
+      "value": 1500,
+      "desc": "떨어진 별의 심장. 아직 두근거려요"
+    }
+  ],
+  "rareRules": {
+    "_doc": "(RARE1 · LD12 §1) 노선 도착 1회당 귀함 판정(임시). p = 별 단계별 확률(높은 별부터 판정) · pity = 같은 섬 연속 실패 N회 안에 반드시(★★★·★★★★) — ramp 부터 확률이 1까지 선형 증가 · kindW = 임무 맞는 재료 가중 · fightK = 해적 격퇴한 도착의 ★★★ 배율 · hint = 터미널 '곧 뭔가…' 한 줄(실패 수 ≥ pity × hint). 12/10 RARE1 봇 맞춤: 섬 노선 도착이 하루 7~11번뿐(B 접속) → LD12 §3 시점 목표(★★ 노선 첫날 · ★★★ 3~5일 · ★★★★ 3~6주)에 맞춰 설계 표(5%/0.8%/0.08% · 200/2000)보다 올림.",
+    "p": {
+      "2": 0.15,
+      "3": 0.02,
+      "4": 0.0015
+    },
+    "pity": {
+      "3": 40,
+      "4": 450
+    },
+    "ramp": 0.5,
+    "kindW": 3,
+    "fightK": 1.5,
+    "hint": 0.6
   }
 }
