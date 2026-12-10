@@ -23,3 +23,14 @@
 | H13 | `map-bubble` | 360×90 | `mapPopups.ts:326`; 배 말풍선 가변 9-slice 좌/우 24px·상/하 18px, 현재 흰 글자 유지. |
 
 이 묶음 6장 GPU **1,011,744B**, 두 묶음 합계 **1,624,896B**. [둘째 확인본](../../../../../asset_prompts/ART87/second-five-game-proof-390.png)은 실제 S2 공방에서 임시 장착한 390px 캡처이며, 맵 말풍선은 동일 장면 위치 미리보기다. 프로덕션 연결은 아직 없다.
+
+## H01 프롤로그 4컷
+
+`public/assets/v2/prologue/01..04.png` 및 무손실 WebP. 각 컷 **1170×1332 기기 px**로 현재 `PrologueScene`의 390×444 논리 영역에 1/3배 표시한다. 코드 작업 시 `public/data/prologue.json`의 네 경로를 `v2/prologue/0N.png`로 바꾸고, `PrologueScene.loadPictures()`가 현재 컷만 GPU에 올리도록 수정한다. 이전 컷은 전환 후 내려야 한다. **1컷 6,233,760B**, 네 컷 동시 업로드면 24,935,040B이므로 기존 일괄 업로드 방식은 쓰지 않는다. 기존 대사·장면 흐름은 유지한다. [실제 게임 확인본](../../../../../asset_prompts/ART87/prologue-game-proof-montage-390.png)은 WebKit iPhone DPR3에서 임시 장착한 4컷의 390px 합본이다.
+
+## 새 그림 없이 배선 가능한 상 항목
+
+- H02 로딩 하늘: 기존 `SkyBackdrop`와 `skyFiles()`의 v2 텍스처를 시작 로딩 화면에 배선하면 된다.
+- H12 배 상세 능력치: `v2/ui/icons/stat-attack.png`, `v2/ui/icons/stat-defense.png`가 이미 있으므로 이모지 대신 배선한다.
+
+H02/H12는 코드 소유 영역이므로 이 ART 커밋에서는 수정하지 않았다. 중·하 우선순위는 `md_docs/art/TEMP-ART-LIST.md`의 후속 목록으로 남는다.
