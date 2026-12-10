@@ -1,15 +1,18 @@
 {
   "_doc": "(C2 · LD9 §3.1, 전부 임시) 무장 4계열 × 3등급(나무·황동·강철). 부품과 같은 틀: 공방 부품 칸에서 제작(재료·시간 — 대장장이 기준 부품 시간 규칙: 1등급 몇 분 · 3등급 1시간 안팎), 등급(일반~전설)은 무장엔 없음. atk = 공격 · def = 방어 · power = 전투력 기여(atk × 0.6 + def × 0.4 — 부품 전투력과 같은 식). long = 뒷줄에서도 쏨(로켓) · multi = 한 번에 2척 · capture = 나포 성공 + · slow = 적 속도 − · light = 무장 1칸 배(수송·여객)도 달 수 있음. 1칸 배는 무장 1개당 수송량 −cargoCut. armSlots = 종류별 칸 수(blueprints.json 이 우선, 없으면 여기). powerCap = 배(부품) 전투력 × N 이 상한(§7).",
   "cargoCut": 0.05,
+  "_raid1": "(RAID1 · LD11 §6.2, 임시) 새 2계열: torpedo = 공중 어뢰(원거리 · 섬 공방에서 호위함 엄호 무시, 구축함 ×1.5) · flak = 대공 기관포(섬 공방에서 상대 로켓·어뢰 피해 −flak, 상한 30% · 호위함에 맞음). 순찰·호위(해적) 전투에선 공격·방어·원거리만 씀.",
   "_raidCut": "(C2 임시) 무장 1개 이상 단 노선 배 = 습격 결과 중 손실(통행료·피해·좌초·납치) 비중 × (1 − raidCut) → 기대 손실 약 −30%(수송량 −5% 와 맞바꿈).",
   "raidCut": 0.44,
   "powerCap": 2.5,
-  "armSlots": { "gunboat": 3, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1, "junker": 1 },
+  "armSlots": { "gunboat": 3, "guard": 2, "destroyer": 2, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1, "junker": 1 },
   "lines": [
     { "id": "cannon", "name": "대포", "desc": "가까이서 크게 때림" },
     { "id": "rocket", "name": "로켓 다발", "desc": "뒷줄에서도 두 척 동시" },
     { "id": "harpoon", "name": "작살포", "desc": "나포 쉬움 · 적이 느려짐" },
-    { "id": "plate", "name": "장갑판", "desc": "공격 대신 단단하게" }
+    { "id": "plate", "name": "장갑판", "desc": "공격 대신 단단하게" },
+    { "id": "torpedo", "name": "공중 어뢰", "desc": "느리지만 크게 · 호위함 엄호 무시" },
+    { "id": "flak", "name": "대공 기관포", "desc": "로켓·어뢰를 떨어뜨림 · 자잘하게 계속" }
   ],
   "weapons": [
     { "id": "cannon_wood", "line": "cannon", "tier": 1, "name": "나무 대포", "atk": 14, "def": 0, "cost": { "wood": 6, "metal": 8 }, "craftSec": 240, "unlockLevel": 1 },
@@ -23,6 +26,12 @@
     { "id": "harpoon_steel", "line": "harpoon", "tier": 3, "name": "강철 작살포", "atk": 22, "def": 7, "capture": 0.2, "slow": 0.2, "cost": { "metal": 26, "mana": 3, "windwood": 4 }, "craftSec": 2700, "unlockLevel": 8 },
     { "id": "plate_wood", "line": "plate", "tier": 1, "name": "나무 장갑판", "atk": 0, "def": 16, "light": true, "cost": { "wood": 10, "metal": 6 }, "craftSec": 210, "unlockLevel": 1 },
     { "id": "plate_brass", "line": "plate", "tier": 2, "name": "황동 장갑판", "atk": 0, "def": 34, "light": true, "cost": { "metal": 18, "cloudOre": 2 }, "craftSec": 1080, "unlockLevel": 6 },
-    { "id": "plate_steel", "line": "plate", "tier": 3, "name": "강철 장갑판", "atk": 0, "def": 58, "cost": { "metal": 30, "mana": 3, "cloudOre": 4 }, "craftSec": 2700, "unlockLevel": 8 }
+    { "id": "plate_steel", "line": "plate", "tier": 3, "name": "강철 장갑판", "atk": 0, "def": 58, "cost": { "metal": 30, "mana": 3, "cloudOre": 4 }, "craftSec": 2700, "unlockLevel": 8 },
+    { "id": "torpedo_wood", "line": "torpedo", "tier": 1, "name": "나무 공중 어뢰", "atk": 16, "def": 0, "long": true, "torp": true, "cost": { "wood": 8, "metal": 10 }, "craftSec": 300, "unlockLevel": 5 },
+    { "id": "torpedo_brass", "line": "torpedo", "tier": 2, "name": "황동 공중 어뢰", "atk": 34, "def": 0, "long": true, "torp": true, "cost": { "metal": 18, "mana": 3, "emberCore": 2 }, "craftSec": 1500, "unlockLevel": 7 },
+    { "id": "torpedo_steel", "line": "torpedo", "tier": 3, "name": "강철 공중 어뢰", "atk": 58, "def": 0, "long": true, "torp": true, "cost": { "metal": 30, "mana": 6, "emberCore": 4 }, "craftSec": 3300, "unlockLevel": 9 },
+    { "id": "flak_wood", "line": "flak", "tier": 1, "name": "나무 대공 기관포", "atk": 7, "def": 6, "flak": 0.3, "light": true, "cost": { "wood": 8, "metal": 8 }, "craftSec": 240, "unlockLevel": 4 },
+    { "id": "flak_brass", "line": "flak", "tier": 2, "name": "황동 대공 기관포", "atk": 15, "def": 12, "flak": 0.3, "light": true, "cost": { "metal": 16, "cloudOre": 2 }, "craftSec": 1200, "unlockLevel": 6 },
+    { "id": "flak_steel", "line": "flak", "tier": 3, "name": "강철 대공 기관포", "atk": 26, "def": 20, "flak": 0.3, "cost": { "metal": 28, "mana": 3, "cloudOre": 4 }, "craftSec": 3000, "unlockLevel": 8 }
   ]
 }

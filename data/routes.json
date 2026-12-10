@@ -105,6 +105,8 @@
     "freighter": 1.2,
     "courier": 0.8,
     "gunboat": 1.0,
+    "guard": 1.0,
+    "destroyer": 1.0,
     "orchardBarge": 1.2,
     "liner": 1.3,
     "miner": 1.4,

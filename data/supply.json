@@ -36,6 +36,8 @@
     "freighter": 45,
     "courier": 20,
     "gunboat": 28,
+    "guard": 28,
+    "destroyer": 28,
     "orchardBarge": 70,
     "liner": 40,
     "miner": 40,

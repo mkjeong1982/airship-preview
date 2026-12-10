@@ -439,6 +439,14 @@
         "rec": 2,
         "cls": "multi"
       },
+      "guard": {
+        "rec": 3,
+        "cls": "combat"
+      },
+      "destroyer": {
+        "rec": 3,
+        "cls": "combat"
+      },
       "gunboat": {
         "rec": 3,
         "cls": "combat"
