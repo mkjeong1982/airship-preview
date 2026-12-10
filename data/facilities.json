@@ -323,8 +323,8 @@
   },
   "tower": {
     "name": "관광 타워",
-    "_note": "(TOWER1 · 전부 임시) Lv0 = 안 세움 → 세우기(공방 Lv6). 매력 = 단계 charm + 꾸미기 charm(최대 100). 여객 운임 배율 = 1 + 매력/100 × k × 치안 계수(항로 위험 낮음 1 · 보통 0.6 · 높음 0.3) → 최대 +30%. 비용 = 여객선 2척(수송선, 안전 항로) 기준 매력 1점 ≈ 290골드 → 단계·꾸미기마다 회수 ≈ 8.5일(LD10 목표 7~10일 — 곡선 ×0.8 보다 비쌈: 여객 수입이 커서).",
-    "k": 0.3,
+    "_note": "(TOWER1 · 전부 임시) Lv0 = 안 세움 → 세우기(공방 Lv6). 매력 = 단계 charm + 꾸미기 charm(최대 100). 여객 운임 배율 = 1 + 매력/100 × k × 치안 계수(항로 위험 낮음 1 · 보통 0.6 · 높음 0.3) → 최대 +45%(BALANCE1: k 0.3→0.45 · 단계·꾸미기 골드 약 −40% — 여객 노선이 있어야 효과, 봇 30일 손익 아직 −2~−7% = 여객 수입 비중이 작아서, 임시).",
+    "k": 0.45,
     "secK": {
       "low": 1,
       "mid": 0.6,
@@ -339,28 +339,28 @@
       },
       {
         "lv": 1,
-        "cost": 5800,
+        "cost": 3500,
         "requiresWorkshop": 6,
         "buildSec": 7200,
         "charm": 20
       },
       {
         "lv": 2,
-        "cost": 4400,
+        "cost": 2600,
         "requiresWorkshop": 7,
         "buildSec": 14400,
         "charm": 35
       },
       {
         "lv": 3,
-        "cost": 4400,
+        "cost": 2600,
         "requiresWorkshop": 8,
         "buildSec": 21600,
         "charm": 50
       },
       {
         "lv": 4,
-        "cost": 4400,
+        "cost": 2600,
         "requiresWorkshop": 9,
         "buildSec": 28800,
         "charm": 65
@@ -372,7 +372,7 @@
         "name": "조명 줄",
         "rel": "workshop/tower/tower-light-string.png",
         "needLv": 1,
-        "gold": 3500,
+        "gold": 2100,
         "mats": {
           "wood": 200
         },
@@ -383,7 +383,7 @@
         "name": "깃발 줄",
         "rel": "workshop/tower/tower-flag-string.png",
         "needLv": 2,
-        "gold": 3200,
+        "gold": 1900,
         "mats": {
           "metal": 200
         },
@@ -394,7 +394,7 @@
         "name": "망원경",
         "rel": "workshop/tower/tower-telescope.png",
         "needLv": 3,
-        "gold": 3500,
+        "gold": 2100,
         "mats": {
           "mana": 100
         },
