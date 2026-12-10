@@ -1,61 +1,324 @@
 {
   "offlineCapHours": 8,
   "supplyTripSec": 600,
-  "supplyFast": { "sec": 20, "untilLevel": 1 },
+  "supplyFast": {
+    "sec": 20,
+    "untilLevel": 1
+  },
   "workshop": {
-    "name": "제작소",
+    "name": "공방",
     "levels": [
-      { "lv": 1, "fameToNext": 10, "buildSec": 0, "buildGold": 0 },
-      { "lv": 2, "fameToNext": 6, "buildSec": 900, "buildGold": 300 },
-      { "lv": 3, "fameToNext": 30, "buildSec": 3600, "buildGold": 600 },
-      { "lv": 4, "fameToNext": 100, "buildSec": 7200, "buildGold": 900 },
-      { "lv": 5, "fameToNext": 160, "buildSec": 20400, "buildGold": 2000, "buildMats": { "wood": 1260, "metal": 990 } },
-      { "lv": 6, "fameToNext": 120, "buildSec": 37800, "buildGold": 2800, "buildMats": { "wood": 1260, "metal": 990, "mana": 360 } },
-      { "lv": 7, "fameToNext": 200, "buildSec": 75600, "buildGold": 4500, "buildMats": { "wood": 1620, "metal": 1260, "mana": 450 } },
-      { "lv": 8, "fameToNext": 300, "buildSec": 151200, "buildGold": 6500, "buildMats": { "wood": 1980, "metal": 1620, "mana": 630 } },
-      { "lv": 9, "fameToNext": 450, "buildSec": 216000, "buildGold": 9500, "buildMats": { "wood": 2280, "metal": 1860, "mana": 720 } },
-      { "lv": 10, "fameToNext": 0, "buildSec": 0, "buildGold": 0 }
+      {
+        "lv": 1,
+        "fameToNext": 10,
+        "buildSec": 0,
+        "buildGold": 0
+      },
+      {
+        "lv": 2,
+        "fameToNext": 6,
+        "buildSec": 900,
+        "buildGold": 300
+      },
+      {
+        "lv": 3,
+        "fameToNext": 30,
+        "buildSec": 3600,
+        "buildGold": 600
+      },
+      {
+        "lv": 4,
+        "fameToNext": 100,
+        "buildSec": 7200,
+        "buildGold": 900
+      },
+      {
+        "lv": 5,
+        "fameToNext": 160,
+        "buildSec": 20400,
+        "buildGold": 2000,
+        "buildMats": {
+          "wood": 1260,
+          "metal": 990
+        }
+      },
+      {
+        "lv": 6,
+        "fameToNext": 120,
+        "buildSec": 37800,
+        "buildGold": 2800,
+        "buildMats": {
+          "wood": 1260,
+          "metal": 990,
+          "mana": 360
+        }
+      },
+      {
+        "lv": 7,
+        "fameToNext": 200,
+        "buildSec": 75600,
+        "buildGold": 4500,
+        "buildMats": {
+          "wood": 1620,
+          "metal": 1260,
+          "mana": 450
+        }
+      },
+      {
+        "lv": 8,
+        "fameToNext": 300,
+        "buildSec": 151200,
+        "buildGold": 6500,
+        "buildMats": {
+          "wood": 1980,
+          "metal": 1620,
+          "mana": 630
+        }
+      },
+      {
+        "lv": 9,
+        "fameToNext": 450,
+        "buildSec": 216000,
+        "buildGold": 9500,
+        "buildMats": {
+          "wood": 2280,
+          "metal": 1860,
+          "mana": 720
+        }
+      },
+      {
+        "lv": 10,
+        "fameToNext": 0,
+        "buildSec": 0,
+        "buildGold": 0
+      }
     ]
   },
   "processor": {
-    "name": "보급 항로",
+    "name": "수송 터미널",
     "levels": [
-      { "lv": 1, "perMin": { "wood": 8, "metal": 6, "mana": 2 }, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "perMin": { "wood": 11, "metal": 8, "mana": 3 }, "cost": 120, "requiresWorkshop": 3, "buildSec": 450 },
-      { "lv": 3, "perMin": { "wood": 14, "metal": 11, "mana": 4 }, "cost": 350, "requiresWorkshop": 4, "buildSec": 1800 },
-      { "lv": 4, "perMin": { "wood": 18, "metal": 14, "mana": 5 }, "cost": 800, "requiresWorkshop": 5, "buildSec": 3600 },
-      { "lv": 5, "perMin": { "wood": 22, "metal": 18, "mana": 7 }, "cost": 1600, "requiresWorkshop": 6, "buildSec": 7200 }
-    ]
+      {
+        "lv": 1,
+        "perMin": {
+          "wood": 8,
+          "metal": 6,
+          "mana": 2
+        },
+        "cost": 0,
+        "requiresWorkshop": 1,
+        "berths": 1
+      },
+      {
+        "lv": 2,
+        "perMin": {
+          "wood": 11,
+          "metal": 8,
+          "mana": 3
+        },
+        "cost": 120,
+        "requiresWorkshop": 3,
+        "buildSec": 450,
+        "berths": 1
+      },
+      {
+        "lv": 3,
+        "perMin": {
+          "wood": 14,
+          "metal": 11,
+          "mana": 4
+        },
+        "cost": 350,
+        "requiresWorkshop": 4,
+        "buildSec": 1800,
+        "berths": 2
+      },
+      {
+        "lv": 4,
+        "perMin": {
+          "wood": 18,
+          "metal": 14,
+          "mana": 5
+        },
+        "cost": 800,
+        "requiresWorkshop": 5,
+        "buildSec": 3600,
+        "berths": 2
+      },
+      {
+        "lv": 5,
+        "perMin": {
+          "wood": 22,
+          "metal": 18,
+          "mana": 7
+        },
+        "cost": 1600,
+        "requiresWorkshop": 6,
+        "buildSec": 7200,
+        "berths": 3
+      },
+      {
+        "lv": 6,
+        "perMin": {
+          "wood": 27,
+          "metal": 22,
+          "mana": 9
+        },
+        "cost": 2400,
+        "requiresWorkshop": 8,
+        "buildSec": 14400,
+        "berths": 3
+      },
+      {
+        "lv": 7,
+        "perMin": {
+          "wood": 32,
+          "metal": 26,
+          "mana": 11
+        },
+        "cost": 3600,
+        "requiresWorkshop": 9,
+        "buildSec": 21600,
+        "berths": 4
+      }
+    ],
+    "_berths": "(FAC-TERMINAL-UNIFY · 임시) 선착장 수 = 수송 터미널 레벨(Lv1 1 · Lv3 2 · Lv5 3 · Lv7 4) — 터미널 그림 단계 T1~T4 도 이 수. 공방 레벨 자동 X."
   },
   "partsShop": {
-    "name": "부품 공방",
+    "name": "부품 공장",
     "levels": [
-      { "lv": 1, "slots": 1, "repeatMax": 3, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "slots": 2, "repeatMax": 5, "cost": 200, "requiresWorkshop": 3, "buildSec": 450 },
-      { "lv": 3, "slots": 3, "repeatMax": 8, "cost": 700, "requiresWorkshop": 5, "buildSec": 3600 }
+      {
+        "lv": 1,
+        "slots": 1,
+        "repeatMax": 3,
+        "cost": 0,
+        "requiresWorkshop": 1
+      },
+      {
+        "lv": 2,
+        "slots": 2,
+        "repeatMax": 5,
+        "cost": 200,
+        "requiresWorkshop": 3,
+        "buildSec": 450
+      },
+      {
+        "lv": 3,
+        "slots": 3,
+        "repeatMax": 8,
+        "cost": 700,
+        "requiresWorkshop": 5,
+        "buildSec": 3600
+      }
     ]
   },
   "dock": {
     "name": "조립 도크",
     "levels": [
-      { "lv": 1, "speed": 1, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "speed": 1.25, "cost": 300, "requiresWorkshop": 5, "buildSec": 3600 },
-      { "lv": 3, "speed": 1.5, "cost": 900, "requiresWorkshop": 6, "buildSec": 7200 }
+      {
+        "lv": 1,
+        "speed": 1,
+        "cost": 0,
+        "requiresWorkshop": 1
+      },
+      {
+        "lv": 2,
+        "speed": 1.25,
+        "cost": 300,
+        "requiresWorkshop": 5,
+        "buildSec": 3600
+      },
+      {
+        "lv": 3,
+        "speed": 1.5,
+        "cost": 900,
+        "requiresWorkshop": 6,
+        "buildSec": 7200
+      }
     ]
   },
   "trade": {
     "name": "주문 게시판",
     "levels": [
-      { "lv": 1, "orderSlots": 2, "cost": 0, "requiresWorkshop": 1 },
-      { "lv": 2, "orderSlots": 3, "cost": 250, "requiresWorkshop": 3, "buildSec": 450 },
-      { "lv": 3, "orderSlots": 4, "cost": 750, "requiresWorkshop": 5, "buildSec": 3600 }
+      {
+        "lv": 1,
+        "orderSlots": 2,
+        "cost": 0,
+        "requiresWorkshop": 1
+      },
+      {
+        "lv": 2,
+        "orderSlots": 3,
+        "cost": 250,
+        "requiresWorkshop": 3,
+        "buildSec": 450
+      },
+      {
+        "lv": 3,
+        "orderSlots": 4,
+        "cost": 750,
+        "requiresWorkshop": 5,
+        "buildSec": 3600
+      }
     ]
   },
   "locked": [
-    { "id": "lab", "name": "연구소", "locked": true },
-    { "id": "hangar", "name": "격납고", "locked": true },
-    { "id": "crew", "name": "선원 숙소", "locked": true },
-    { "id": "expedition", "name": "탐험", "locked": true }
+    {
+      "id": "lab",
+      "name": "연구소",
+      "locked": true
+    },
+    {
+      "id": "hangar",
+      "name": "격납고",
+      "locked": true
+    },
+    {
+      "id": "crew",
+      "name": "선원 숙소",
+      "locked": true
+    },
+    {
+      "id": "expedition",
+      "name": "탐험",
+      "locked": true
+    }
   ],
-  "construction": { "_noteMats": "(SUPPLY2B) workshop.levels[].buildMats = 그 레벨 A봇 기본 재료 수입(보급 손실 없을 때)의 1.5시간치(10 단위 반올림) — Lv5→6 공사부터(Lv4 에 넣으면 상시 봇이 30분 넘게 할 일 없음 + A봇 Lv5 +21%), Lv6부터 마력석(임시)", "_note": "UPG1 공사 단축 — 대장장이 ads.json(remain 0.5·minRemainingSec 60·upgradeMaxSaveSec 14400)·shop.json rush(6·8) 그대로(임시)", "adMul": 0.5, "adMinRemainingSec": 60, "adMaxSaveSec": 43200, "rushFirstHourMinPerCrystal": 4.8, "rushAfterMinPerCrystal": 6.4, "_notePrice": "(12/8 가격 원칙) 게임 안 별조각 소비 = 대장장이(6·8분당 1) 대비 +25% → 4.8·6.4분당 1(임시)" }
+  "construction": {
+    "_noteMats": "(SUPPLY2B) workshop.levels[].buildMats = 그 레벨 A봇 기본 재료 수입(보급 손실 없을 때)의 1.5시간치(10 단위 반올림) — Lv5→6 공사부터(Lv4 에 넣으면 상시 봇이 30분 넘게 할 일 없음 + A봇 Lv5 +21%), Lv6부터 마력석(임시)",
+    "_note": "UPG1 공사 단축 — 대장장이 ads.json(remain 0.5·minRemainingSec 60·upgradeMaxSaveSec 14400)·shop.json rush(6·8) 그대로(임시)",
+    "adMul": 0.5,
+    "adMinRemainingSec": 60,
+    "adMaxSaveSec": 43200,
+    "rushFirstHourMinPerCrystal": 4.8,
+    "rushAfterMinPerCrystal": 6.4,
+    "_notePrice": "(12/8 가격 원칙) 게임 안 별조각 소비 = 대장장이(6·8분당 1) 대비 +25% → 4.8·6.4분당 1(임시)"
+  },
+  "terminal2": {
+    "name": "제2터미널",
+    "_note": "(FAC-TERMINAL-UNIFY · 임시) Lv0 = 안 열림 → 개통(공방 Lv7 · 수송 터미널 Lv3) → 선착장 1 → Lv2 선착장 2. 그림·자리 = TERMINAL2/TOWER1.",
+    "levels": [
+      {
+        "lv": 0,
+        "cost": 0,
+        "requiresWorkshop": 1,
+        "berths": 0
+      },
+      {
+        "lv": 1,
+        "cost": 3000,
+        "requiresWorkshop": 7,
+        "needTerminal": 3,
+        "buildSec": 14400,
+        "berths": 1
+      },
+      {
+        "lv": 2,
+        "cost": 5000,
+        "requiresWorkshop": 9,
+        "needTerminal": 5,
+        "buildSec": 28800,
+        "berths": 2
+      }
+    ]
+  }
 }

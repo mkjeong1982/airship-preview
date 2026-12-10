@@ -4,7 +4,7 @@
   "routes": [
     {
       "id": "main",
-      "name": "루미나르 보급",
+      "name": "루미나르 수송",
       "island": null,
       "oneWayMin": 10
     },
