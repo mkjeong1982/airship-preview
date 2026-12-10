@@ -320,5 +320,86 @@
         "berths": 2
       }
     ]
+  },
+  "tower": {
+    "name": "관광 타워",
+    "_note": "(TOWER1 · 전부 임시) Lv0 = 안 세움 → 세우기(공방 Lv6). 매력 = 단계 charm + 꾸미기 charm(최대 100). 여객 운임 배율 = 1 + 매력/100 × k × 치안 계수(항로 위험 낮음 1 · 보통 0.6 · 높음 0.3) → 최대 +30%. 비용 = 여객선 2척(수송선, 안전 항로) 기준 매력 1점 ≈ 290골드 → 단계·꾸미기마다 회수 ≈ 8.5일(LD10 목표 7~10일 — 곡선 ×0.8 보다 비쌈: 여객 수입이 커서).",
+    "k": 0.3,
+    "secK": {
+      "low": 1,
+      "mid": 0.6,
+      "high": 0.3
+    },
+    "levels": [
+      {
+        "lv": 0,
+        "cost": 0,
+        "requiresWorkshop": 1,
+        "charm": 0
+      },
+      {
+        "lv": 1,
+        "cost": 5800,
+        "requiresWorkshop": 6,
+        "buildSec": 7200,
+        "charm": 20
+      },
+      {
+        "lv": 2,
+        "cost": 4400,
+        "requiresWorkshop": 7,
+        "buildSec": 14400,
+        "charm": 35
+      },
+      {
+        "lv": 3,
+        "cost": 4400,
+        "requiresWorkshop": 8,
+        "buildSec": 21600,
+        "charm": 50
+      },
+      {
+        "lv": 4,
+        "cost": 4400,
+        "requiresWorkshop": 9,
+        "buildSec": 28800,
+        "charm": 65
+      }
+    ],
+    "deco": [
+      {
+        "id": "light",
+        "name": "조명 줄",
+        "rel": "workshop/tower/tower-light-string.png",
+        "needLv": 1,
+        "gold": 3500,
+        "mats": {
+          "wood": 200
+        },
+        "charm": 12
+      },
+      {
+        "id": "flag",
+        "name": "깃발 줄",
+        "rel": "workshop/tower/tower-flag-string.png",
+        "needLv": 2,
+        "gold": 3200,
+        "mats": {
+          "metal": 200
+        },
+        "charm": 11
+      },
+      {
+        "id": "telescope",
+        "name": "망원경",
+        "rel": "workshop/tower/tower-telescope.png",
+        "needLv": 3,
+        "gold": 3500,
+        "mats": {
+          "mana": 100
+        },
+        "charm": 12
+      }
+    ]
   }
 }

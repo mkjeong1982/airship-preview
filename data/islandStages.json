@@ -309,7 +309,7 @@
       "interior": "hangar/interior.png",
       "approved": true,
       "bell": "황동 공방 완성! 멋져요~",
-      "layout": {
+      "layout": {"tower": [930, 572], 
         "chimneys": [[416, 112, 1], [600, 200, 0.8]],
         "roofBoard": [460, 154], "roofBoardK": 1.2, "sockHook": [548, 112],
         "benches": [[365, 1350]],
@@ -444,7 +444,7 @@
       "interior": null,
       "approved": true,
       "bell": "명장의 공방이에요! 대단해요~",
-      "layout": {
+      "layout": {"tower": [960, 1305], 
         "chimneys": [[394, 190, 1], [460, 207, 0.8]],
         "roofBoard": [463, 191], "roofBoardK": 1.2, "sockHook": [542, 149], "dockName": [1090, 742],
         "benches": [[560, 1320]],
