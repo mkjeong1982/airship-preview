@@ -147,6 +147,8 @@
       "n": 4
     }
   ],
+  "_store": "(TERMINAL2 · 임시) 노선 배 자동 하역 → 터미널 창고(유저가 한 번에 받기 · 광고 2배). 상한 = 선착장 수 × perBerth 회차 — 차면 배가 터미널 앞에서 기다림.",
+  "store": { "perBerth": 8 },
   "unloadMin": 2,
   "maxShips": 4,
   "contract": {
