@@ -162,6 +162,8 @@
         "roofBoard": [520, 275], "roofBoardK": 1.2, "sockHook": [608, 233],
         "benches": [[585, 1110]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
+        "_lineCells": "(FIX-LINE-SLOTS · ART91) 라인 2·3 = 공장 옆 나무 테두리 칸(섬 px [x0,y0,x1,y1]) — 라인 작업대 발선 = 칸 아래 가운데",
+        "lineCells": [[745, 1025, 930, 1105], [280, 1025, 455, 1105]],
         "ship": [
           1010,
           880
@@ -314,6 +316,10 @@
         "roofBoard": [460, 154], "roofBoardK": 1.2, "sockHook": [548, 112],
         "benches": [[600, 1350]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
+        "_lineCells": "(FIX-LINE-SLOTS · ART91) 라인 2·3 = 공장 옆 나무 테두리 칸(섬 px [x0,y0,x1,y1]) — 라인 작업대 발선 = 칸 아래 가운데",
+        "lineCells": [[747, 1228, 992, 1292], [312, 1228, 471, 1292]],
+        "dockName": [1035, 1160],
+        "_dockName": "(FIX-LINE-SLOTS) 배 바닥 아래 = 라인 2 칸 → 배 오른쪽(S4 처럼)",
         "ship": [
           870,
           1170
@@ -449,6 +455,8 @@
         "roofBoard": [463, 191], "roofBoardK": 1.2, "sockHook": [542, 149], "dockName": [1090, 742],
         "benches": [[560, 1320]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
+        "_lineCells": "(FIX-LINE-SLOTS · ART91) 라인 2·3 = 공장 옆 나무 테두리 칸(섬 px [x0,y0,x1,y1]) — 라인 작업대 발선 = 칸 아래 가운데",
+        "lineCells": [[746, 1172, 1016, 1249], [167, 1172, 431, 1249]],
         "ship": [
           1030,
           720
