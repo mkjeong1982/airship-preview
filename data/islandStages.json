@@ -50,7 +50,7 @@
             328,
             158
           ],
-          "stationSign": [572, 512],
+          "stationSign": [562, 481],
           "gear-1": [590, 600],
           "ledClock": [360, 560],
           "gear-2": null,
@@ -204,7 +204,7 @@
             350,
             77
           ],
-          "stationSign": [520, 436],
+          "stationSign": [591, 402],
           "gear-1": [600, 545],
           "ledClock": [355, 540],
           "gear-2": null,
@@ -360,7 +360,7 @@
             362,
             -64
           ],
-          "stationSign": [470, 212],
+          "stationSign": [493, 201],
           "gear-1": [510, 295],
           "ledClock": [262, 385],
           "gear-2": [392, 767],
@@ -503,7 +503,7 @@
             408,
             32
           ],
-          "stationSign": [485, 300],
+          "stationSign": [538, 279],
           "gear-1": [565, 400],
           "ledClock": [262, 470],
           "gear-2": [590, 1320],
