@@ -51,7 +51,7 @@
     "capDay": 0.3,
     "weakMul": 0.5,
     "corr": [[0.5, 0.5], [1, 1], [1.5, 1.3]],
-    "invade": { "maxDay": 2, "w": [0.25, 0.45, 0.3], "pow": [0.6, 1.25], "weak": 0.6, "protectH": 24, "emptyPow": 0.5, "waves": [[3, 1], [5, 2], [8, 3]], "facK": 0.5, "warnSec": 90 },
+    "invade": { "maxDay": 2, "w": [0.25, 0.45, 0.3], "pow": [0.6, 1.25], "weak": 0.6, "protectH": 24, "emptyPow": 0.5, "waves": [[3, 1], [5, 2], [8, 3]], "facK": 2, "warnSec": 90 },
     "shieldH": 8,
     "pen": { "sec": [5, 10, 20], "mDef": [10, 20, 30], "mAll": [0, 5, 10] },
     "secFloor": 30,
@@ -61,8 +61,10 @@
     "scout": { "free": 5, "ad": 5, "crystal": 5, "crystalN": 5 },
     "atk": { "free": 3, "ad": 1, "adMax": 2, "crystal": 10 },
     "match": { "lo": 0.5, "hi": 1.5, "min": 3 },
-    "_siege": "(DEFENSE1·2 · LD13 §8.1, 전부 임시) 섬 방어전(포탑·방어막·물결이 있을 때 — 없으면 옛 섬 공방 그대로). durSec = 제한(끝나면 별 0 = 방어 승리) · appSec = 물결이 들어와 쏘기 전 접근(포탑만 쏨 — 사거리 김) · waveSec/waveHalf = 다음 물결(앞 물결 들어온 지 N초 또는 절반 손실) · gaugeVol = 막을 것(방어막·함대·포탑)이 없을 때 처음 세기로 몇 번 포격하면 약탈 게이지 가득 · cmd = 명령(방어: 방어막 과충전 +over 1회 / 공격: 방어막 집중 포격 · 포탑 노려! · 돌격). 별(침공자): 1 방어막 파괴(방어막 없으면 섬 도달) · 2 포탑 절반 고장 또는 함대 전멸 · 3 약탈 게이지 가득.",
-    "siege": { "durSec": 60, "appSec": 3, "waveSec": 6, "waveHalf": 0.3, "gaugeVol": 8, "luck": 0.7, "cmd": { "over": { "cd": 999, "add": 0.2 }, "shieldHit": { "cd": 12, "dur": 4, "mul": 1.6 }, "turretHit": { "cd": 12, "dur": 4 }, "charge": { "cd": 15, "dur": 4, "mul": 1.3 } } },
+    "_siege": "(DEFENSE1·2 · LD13 §8.1, 전부 임시) 섬 방어전(포탑·방어막·물결이 있을 때 — 없으면 옛 섬 공방 그대로). durSec = 제한(끝나면 방어 승리 — 약탈 0) · appSec = 물결이 들어와 쏘기 전 접근(포탑만 쏨 — 사거리 김) · waveSec/waveHalf = 다음 물결(앞 물결 들어온 지 N초 또는 절반 손실) · gaugeVol = 막을 것(방어막·함대·포탑)이 없을 때 처음 세기로 몇 번 포격하면 약탈 게이지 가득 · leak = 방어막을 넘은 포격 중 섬(약탈 게이지)에 닿는 몫(DEFENSE2 · 시간 끝 = 방어 승리 뒤) · cmd = 명령(방어: 방어막 과충전 +over 1회 / 공격: 방어막 집중 포격 · 포탑 노려! · 돌격). 별(침공자): 1 방어막 파괴(방어막 없으면 섬 도달) · 2 포탑 절반 고장 또는 함대 전멸 · 3 약탈 게이지 가득.",
+    "_squad": "(DEFENSE2 · LD13 §8.2, 전부 임시) 공격 부대 — cap = [하늘섬 레벨, 데려갈 부대 수] · food = 출격 비용(배 한 척 식량, 부대 k번째는 × (1 + foodAdd × k)) · botFac = 봇 해적 섬 전투력 중 포탑·방어막 몫(최대, 같은 규칙으로 생성) · home = 공격당하는 섬 홈 이점(함대·포탑·방어막 체력·공격 ×, 부대 1 vs 같은 전투력 = 승률 30~35%) · reinf = 증원 기세(부대 2번째부터 × (1 + reinf × (부대 수 − 1)) — 전투력 1.5배를 부대로 채우면 반반) · waveSec/waveHalf = 증원 시점(20초 또는 절반 손실) · durAdd = 부대 하나 늘 때마다 제한 시간 +초.",
+    "squad": { "cap": [[5, 1], [7, 2], [9, 3], [11, 4]], "food": 3, "foodAdd": 0.5, "botFac": 0.35, "home": 1.1, "reinf": 0.35, "waveSec": 20, "waveHalf": 0.5, "durAdd": 20 },
+    "siege": { "durSec": 60, "appSec": 3, "waveSec": 6, "waveHalf": 0.3, "gaugeVol": 5, "leak": 0.4, "luck": 0.7, "cmd": { "over": { "cd": 999, "add": 0.2 }, "shieldHit": { "cd": 12, "dur": 4, "mul": 1.6 }, "turretHit": { "cd": 12, "dur": 4 }, "charge": { "cd": 15, "dur": 4, "mul": 1.3 } } },
     "bot": { "names": ["검은 돛 해적 섬", "녹슨 닻 해적 섬", "떠돌이 고철 선단", "구름 속 해적 요새", "번개 해적 항구", "난파선 무덤 섬"], "ships": [3, 5], "stock": [0.3, 0.8] }
   }
 }
