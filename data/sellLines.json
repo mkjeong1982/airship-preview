@@ -10,7 +10,9 @@
     { "who": "bell", "face": "thumbs", "text": "잘 가~ 좋은 주인 만났네!" },
     { "who": "bell", "face": "wink", "text": "또 만들면 되죠! 아쉽지만 안녕!" },
     { "who": "bell", "face": "excited", "text": "첫 손님이에요! 꼭 잘 날아야 해!", "first": true },
-    { "who": "me", "text": "잘 부탁드려요. 아끼던 녀석이에요" }
+    { "who": "me", "text": "잘 부탁드려요. 아끼던 녀석이에요" },
+    { "who": "bell", "face": "teary", "text": "우리 첫 비행선… 그동안 고마웠어!", "junker": true },
+    { "who": "bell", "face": "teary", "text": "비둘기호, 잊지 않을게…", "junker": true }
   ],
   "dismantle": { "face": "smile", "text": "쓸 만한 건 다 챙겼어요!" }
 }
