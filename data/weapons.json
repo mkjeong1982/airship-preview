@@ -15,6 +15,7 @@
     {"id": "torpedo", "name": "공중 어뢰", "desc": "큰 비행선일수록 아픈 어뢰", "tip": "구축함에 달아 큰 적을 노려요", "bestFor": ["destroyer"]},
     {"id": "flak", "name": "대공 기관포", "desc": "빠른 적도 드르륵!", "tip": "호위함에 달아 쾌속 해적을 막아요", "bestFor": ["guard", "frigate"]}
   ],
+  "_rare2": "(RARE2 12/11 · 전부 임시) 4~6등급 무기 = 강철 x 공격·방어 1.2/1.4/1.65 · 일반 재료·시간 x1.3/1.6/2 · rare = 등급 재료 + 섬 귀한 재료 · 열리는 레벨 9/10/10 · 전설 고유 효과는 다음 단계.",
   "weapons": [
     { "id": "cannon_wood", "line": "cannon", "tier": 1, "name": "나무 대포", "atk": 14, "def": 0, "cost": { "wood": 6, "metal": 8 }, "craftSec": 240, "unlockLevel": 1 },
     { "id": "cannon_brass", "line": "cannon", "tier": 2, "name": "황동 대포", "atk": 30, "def": 0, "cost": { "metal": 18, "emberCore": 2 }, "craftSec": 1200, "unlockLevel": 6 },
@@ -33,6 +34,24 @@
     { "id": "torpedo_steel", "line": "torpedo", "tier": 3, "name": "강철 공중 어뢰", "atk": 58, "def": 0, "long": true, "torp": true, "cost": { "metal": 30, "mana": 6, "emberCore": 4 }, "craftSec": 3300, "unlockLevel": 9 },
     { "id": "flak_wood", "line": "flak", "tier": 1, "name": "나무 대공 기관포", "atk": 7, "def": 6, "flak": 0.3, "light": true, "cost": { "wood": 8, "metal": 8 }, "craftSec": 240, "unlockLevel": 4 },
     { "id": "flak_brass", "line": "flak", "tier": 2, "name": "황동 대공 기관포", "atk": 15, "def": 12, "flak": 0.3, "light": true, "cost": { "metal": 16, "cloudOre": 2 }, "craftSec": 1200, "unlockLevel": 6 },
-    { "id": "flak_steel", "line": "flak", "tier": 3, "name": "강철 대공 기관포", "atk": 26, "def": 20, "flak": 0.3, "cost": { "metal": 28, "mana": 3, "cloudOre": 4 }, "craftSec": 3000, "unlockLevel": 8 }
+    { "id": "flak_steel", "line": "flak", "tier": 3, "name": "강철 대공 기관포", "atk": 26, "def": 20, "flak": 0.3, "cost": { "metal": 28, "mana": 3, "cloudOre": 4 }, "craftSec": 3000, "unlockLevel": 8 },
+    { "id": "cannon_titanium", "line": "cannon", "tier": 4, "name": "티타늄 대포", "atk": 62, "def": 0, "cost": { "metal": 39, "mana": 5, "emberCore": 5 }, "craftSec": 3900, "unlockLevel": 9, "rare": { "titanium": 3, "lavaPearl": 1 } },
+    { "id": "cannon_skyalloy", "line": "cannon", "tier": 5, "name": "하늘 합금 대포", "atk": 73, "def": 0, "cost": { "metal": 48, "mana": 6, "emberCore": 6 }, "craftSec": 4800, "unlockLevel": 10, "rare": { "skyAlloy": 2, "titanium": 3, "thunderAmber": 1 } },
+    { "id": "cannon_stariron", "line": "cannon", "tier": 6, "name": "별철 대포", "atk": 86, "def": 0, "cost": { "metal": 60, "mana": 8, "emberCore": 8 }, "craftSec": 6000, "unlockLevel": 10, "rare": { "starIron": 1, "skyAlloy": 2, "captainTeeth": 2 } },
+    { "id": "rocket_titanium", "line": "rocket", "tier": 4, "name": "티타늄 로켓 다발", "atk": 43, "def": 0, "long": true, "multi": 2, "cost": { "metal": 36, "mana": 8, "emberCore": 5 }, "craftSec": 4320, "unlockLevel": 9, "rare": { "titanium": 3, "stormGlass": 1 } },
+    { "id": "rocket_skyalloy", "line": "rocket", "tier": 5, "name": "하늘 합금 로켓 다발", "atk": 50, "def": 0, "long": true, "multi": 2, "cost": { "metal": 45, "mana": 10, "emberCore": 6 }, "craftSec": 5280, "unlockLevel": 10, "rare": { "skyAlloy": 2, "titanium": 3, "whaleBone": 1 } },
+    { "id": "rocket_stariron", "line": "rocket", "tier": 6, "name": "별철 로켓 다발", "atk": 59, "def": 0, "long": true, "multi": 2, "cost": { "metal": 56, "mana": 12, "emberCore": 8 }, "craftSec": 6600, "unlockLevel": 10, "rare": { "starIron": 1, "skyAlloy": 2, "thunderAmber": 2 } },
+    { "id": "harpoon_titanium", "line": "harpoon", "tier": 4, "name": "티타늄 작살포", "atk": 26, "def": 8, "capture": 0.2, "slow": 0.2, "cost": { "metal": 34, "mana": 4, "windwood": 5 }, "craftSec": 3480, "unlockLevel": 9, "rare": { "titanium": 3, "daisyLace": 1 } },
+    { "id": "harpoon_skyalloy", "line": "harpoon", "tier": 5, "name": "하늘 합금 작살포", "atk": 31, "def": 10, "capture": 0.2, "slow": 0.2, "cost": { "metal": 42, "mana": 5, "windwood": 6 }, "craftSec": 4320, "unlockLevel": 10, "rare": { "skyAlloy": 2, "titanium": 3, "captainTeeth": 1 } },
+    { "id": "harpoon_stariron", "line": "harpoon", "tier": 6, "name": "별철 작살포", "atk": 36, "def": 12, "capture": 0.2, "slow": 0.2, "cost": { "metal": 52, "mana": 6, "windwood": 8 }, "craftSec": 5400, "unlockLevel": 10, "rare": { "starIron": 1, "skyAlloy": 2, "whaleBone": 2 } },
+    { "id": "plate_titanium", "line": "plate", "tier": 4, "name": "티타늄 장갑판", "atk": 0, "def": 70, "cost": { "metal": 39, "mana": 4, "cloudOre": 5 }, "craftSec": 3480, "unlockLevel": 9, "rare": { "titanium": 3, "honeyAmber": 1 } },
+    { "id": "plate_skyalloy", "line": "plate", "tier": 5, "name": "하늘 합금 장갑판", "atk": 0, "def": 81, "cost": { "metal": 48, "mana": 5, "cloudOre": 6 }, "craftSec": 4320, "unlockLevel": 10, "rare": { "skyAlloy": 2, "titanium": 3, "whaleBone": 1 } },
+    { "id": "plate_stariron", "line": "plate", "tier": 6, "name": "별철 장갑판", "atk": 0, "def": 96, "cost": { "metal": 60, "mana": 6, "cloudOre": 8 }, "craftSec": 5400, "unlockLevel": 10, "rare": { "starIron": 1, "skyAlloy": 2, "captainTeeth": 2 } },
+    { "id": "torpedo_titanium", "line": "torpedo", "tier": 4, "name": "티타늄 공중 어뢰", "atk": 70, "def": 0, "long": true, "torp": true, "cost": { "metal": 39, "mana": 8, "emberCore": 5 }, "craftSec": 4320, "unlockLevel": 9, "rare": { "titanium": 3, "emberPot": 1 } },
+    { "id": "torpedo_skyalloy", "line": "torpedo", "tier": 5, "name": "하늘 합금 공중 어뢰", "atk": 81, "def": 0, "long": true, "torp": true, "cost": { "metal": 48, "mana": 10, "emberCore": 6 }, "craftSec": 5280, "unlockLevel": 10, "rare": { "skyAlloy": 2, "titanium": 3, "thunderAmber": 1 } },
+    { "id": "torpedo_stariron", "line": "torpedo", "tier": 6, "name": "별철 공중 어뢰", "atk": 96, "def": 0, "long": true, "torp": true, "cost": { "metal": 60, "mana": 12, "emberCore": 8 }, "craftSec": 6600, "unlockLevel": 10, "rare": { "starIron": 1, "skyAlloy": 2, "whaleBone": 2 } },
+    { "id": "flak_titanium", "line": "flak", "tier": 4, "name": "티타늄 대공 기관포", "atk": 31, "def": 24, "flak": 0.3, "cost": { "metal": 36, "mana": 4, "cloudOre": 5 }, "craftSec": 3900, "unlockLevel": 9, "rare": { "titanium": 3, "windSilk": 1 } },
+    { "id": "flak_skyalloy", "line": "flak", "tier": 5, "name": "하늘 합금 대공 기관포", "atk": 36, "def": 28, "flak": 0.3, "cost": { "metal": 45, "mana": 5, "cloudOre": 6 }, "craftSec": 4800, "unlockLevel": 10, "rare": { "skyAlloy": 2, "titanium": 3, "captainTeeth": 1 } },
+    { "id": "flak_stariron", "line": "flak", "tier": 6, "name": "별철 대공 기관포", "atk": 43, "def": 33, "flak": 0.3, "cost": { "metal": 56, "mana": 6, "cloudOre": 8 }, "craftSec": 6000, "unlockLevel": 10, "rare": { "starIron": 1, "skyAlloy": 2, "thunderAmber": 2 } }
   ]
 }

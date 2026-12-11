@@ -67,6 +67,21 @@
       "tier": 3,
       "name": "강철",
       "priceMul": 2.5
+    },
+    {
+      "tier": 4,
+      "name": "티타늄",
+      "priceMul": 4
+    },
+    {
+      "tier": 5,
+      "name": "하늘 합금",
+      "priceMul": 6.5
+    },
+    {
+      "tier": 6,
+      "name": "별철",
+      "priceMul": 10
     }
   ],
   "parts": [
@@ -222,6 +237,198 @@
       },
       "craftSec": 3240,
       "unlockLevel": 4
+    },
+    {
+      "id": "hull_titanium",
+      "slot": "hull",
+      "tier": 4,
+      "name": "티타늄 선체",
+      "stats": {
+        "durability": 108,
+        "cargo": 60
+      },
+      "weight": 22,
+      "cost": {
+        "metal": 26,
+        "mana": 5
+      },
+      "rare": {
+        "titanium": 2,
+        "honeyAmber": 1
+      },
+      "craftSec": 4680,
+      "unlockLevel": 5
+    },
+    {
+      "id": "hull_skyalloy",
+      "slot": "hull",
+      "tier": 5,
+      "name": "하늘 합금 선체",
+      "stats": {
+        "durability": 126,
+        "cargo": 70
+      },
+      "weight": 20,
+      "cost": {
+        "metal": 32,
+        "mana": 6
+      },
+      "rare": {
+        "skyAlloy": 2,
+        "titanium": 3,
+        "captainTeeth": 1
+      },
+      "craftSec": 5760,
+      "unlockLevel": 8
+    },
+    {
+      "id": "hull_stariron",
+      "slot": "hull",
+      "tier": 6,
+      "name": "별철 선체",
+      "stats": {
+        "durability": 148,
+        "cargo": 82
+      },
+      "weight": 19,
+      "cost": {
+        "metal": 40,
+        "mana": 8
+      },
+      "rare": {
+        "starIron": 1,
+        "skyAlloy": 2,
+        "thunderAmber": 2
+      },
+      "craftSec": 7200,
+      "unlockLevel": 10
+    },
+    {
+      "id": "engine_titanium",
+      "slot": "engine",
+      "tier": 4,
+      "name": "티타늄 엔진",
+      "stats": {
+        "power": 48,
+        "range": 96
+      },
+      "weight": 16,
+      "cost": {
+        "metal": 23,
+        "mana": 8
+      },
+      "rare": {
+        "titanium": 2,
+        "stormGlass": 1
+      },
+      "craftSec": 4680,
+      "unlockLevel": 5
+    },
+    {
+      "id": "engine_skyalloy",
+      "slot": "engine",
+      "tier": 5,
+      "name": "하늘 합금 엔진",
+      "stats": {
+        "power": 56,
+        "range": 112
+      },
+      "weight": 15,
+      "cost": {
+        "metal": 29,
+        "mana": 10
+      },
+      "rare": {
+        "skyAlloy": 2,
+        "titanium": 3,
+        "whaleBone": 1
+      },
+      "craftSec": 5760,
+      "unlockLevel": 8
+    },
+    {
+      "id": "engine_stariron",
+      "slot": "engine",
+      "tier": 6,
+      "name": "별철 엔진",
+      "stats": {
+        "power": 66,
+        "range": 132
+      },
+      "weight": 14,
+      "cost": {
+        "metal": 36,
+        "mana": 12
+      },
+      "rare": {
+        "starIron": 1,
+        "skyAlloy": 2,
+        "thunderAmber": 2
+      },
+      "craftSec": 7200,
+      "unlockLevel": 10
+    },
+    {
+      "id": "lift_titanium",
+      "slot": "lift",
+      "tier": 4,
+      "name": "티타늄 부양 장치",
+      "stats": {
+        "lift": 102
+      },
+      "weight": 7,
+      "cost": {
+        "metal": 16,
+        "mana": 8
+      },
+      "rare": {
+        "titanium": 2,
+        "windSilk": 1
+      },
+      "craftSec": 4200,
+      "unlockLevel": 5
+    },
+    {
+      "id": "lift_skyalloy",
+      "slot": "lift",
+      "tier": 5,
+      "name": "하늘 합금 부양 장치",
+      "stats": {
+        "lift": 119
+      },
+      "weight": 7,
+      "cost": {
+        "metal": 19,
+        "mana": 10
+      },
+      "rare": {
+        "skyAlloy": 2,
+        "titanium": 3,
+        "thunderAmber": 1
+      },
+      "craftSec": 5160,
+      "unlockLevel": 8
+    },
+    {
+      "id": "lift_stariron",
+      "slot": "lift",
+      "tier": 6,
+      "name": "별철 부양 장치",
+      "stats": {
+        "lift": 140
+      },
+      "weight": 6,
+      "cost": {
+        "metal": 24,
+        "mana": 12
+      },
+      "rare": {
+        "starIron": 1,
+        "skyAlloy": 2,
+        "whaleBone": 2
+      },
+      "craftSec": 6480,
+      "unlockLevel": 10
     }
   ],
   "_variants": "(SHIP2) 부품 변형 — 전부 임시. std = 표준(기존 부품·저장), combat = 전투형, cargo = 수송형. costMul = 재료 배합(표준 대비, 기존 재료에만 곱함 — 합이 표준보다 적어지면 모자란 만큼 favor 재료로 채움), statMul = 능력치 배율(전투·수송 능력치 계산에만 — 조립 조건·주문 성능 조건은 표준 수치 그대로). unlockLevel = 변형 선택이 열리는 공방 레벨. tierTraits = 재질 특성(나무 가벼움·황동 적재·강철 단단함).",
@@ -279,6 +486,22 @@
       "durability": 1.25,
       "power": 1.25,
       "weight": 1.2
+    },
+    "4": {
+      "durability": 1.25,
+      "power": 1.25,
+      "weight": 1.2
+    },
+    "5": {
+      "durability": 1.25,
+      "power": 1.25,
+      "weight": 1.2
+    },
+    "6": {
+      "durability": 1.25,
+      "power": 1.25,
+      "weight": 1.2
     }
-  }
+  },
+  "_rare2": "(RARE2 12/11 · 전부 임시) 4~6등급 = 강철 x 능력 1.2/1.4/1.65 · 무게 0.9/0.85/0.8 · 일반 재료·시간 x1.3/1.6/2 · rare = 등급 재료 + 섬 귀한 재료(보조 1종, 여러 노선 돌릴 이유) · 열리는 레벨 6/8/10. 그림 = 강철 그림 임시(ART103)."
 }
