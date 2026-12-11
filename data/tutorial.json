@@ -175,6 +175,10 @@
       {
         "key": "tutCrewClaim",
         "face": "thumbs"
+      },
+      {
+        "key": "tutCrewClaim2",
+        "face": "cheer"
       }
     ]
   }
