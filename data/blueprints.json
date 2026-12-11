@@ -21,7 +21,7 @@
       "hold": 1,
       "size": "S",
       "sizeK": 1,
-      "role": "균형 잡힌 입문용 비행정",
+      "role": "균형 잡힌 입문용 비행선",
       "crewRoles": [
         "captain",
         "navigator"
@@ -354,7 +354,7 @@
       "name": "마력 비행선",
       "size": "XL",
       "sizeK": 1.8,
-      "role": "모든 능력이 고르게 높은 꿈의 배",
+      "role": "모든 능력이 고르게 높은 꿈의 비행선",
       "unlockLevel": 10,
       "frameWeight": 26,
       "requirePower": 32,
