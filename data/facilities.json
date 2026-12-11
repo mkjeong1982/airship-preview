@@ -208,13 +208,22 @@
         "cost": 700,
         "requiresWorkshop": 5,
         "buildSec": 3600
+      },
+      {
+        "lv": 4,
+        "slots": 4,
+        "repeatMax": 10,
+        "cost": 3000,
+        "requiresWorkshop": 8,
+        "buildSec": 14400,
+        "_note": "FIX-ART98-WIRE 임시 — 라인 4(S4 네 칸 데크 · ART98)"
       }
     ]
   },
   "dock": {
     "name": "조립 도크",
     "_count": "(FAC-EXPAND 12/11 PM 결정 · 임시) 하늘섬 레벨별 조립 도크 수(동시 조립) Lv5 = 2 · Lv8 = 3 · Lv10 = 4. countOn = false 동안 1개(그림 ART98 오면 true — 섬 도크 자리·작업 표시 배선과 같이).",
-    "countOn": false,
+    "countOn": true,
     "count": [{ "lv": 1, "n": 1 }, { "lv": 5, "n": 2 }, { "lv": 8, "n": 3 }, { "lv": 10, "n": 4 }],
     "levels": [
       {
