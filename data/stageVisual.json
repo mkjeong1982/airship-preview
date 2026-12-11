@@ -124,8 +124,8 @@
       },
       "board": "workshop/town/weather-board-s3.png",
       "boardAt": [
-        460,
-        125
+        160,
+        238
       ],
       "boardK": 1,
       "anemo": false,
@@ -195,8 +195,8 @@
       },
       "board": "workshop/town/weather-board-s4.png",
       "boardAt": [
-        460,
-        155
+        440,
+        218
       ],
       "boardK": 1,
       "anemo": true,
@@ -259,10 +259,10 @@
         100
       ],
       "area": [
-        17,
-        35,
-        164,
-        62
+        20,
+        33,
+        162,
+        72
       ]
     },
     "workshop/town/weather-board-s3.png": {
@@ -271,10 +271,10 @@
         100
       ],
       "area": [
-        38,
-        48,
-        150,
-        70
+        36,
+        45,
+        155,
+        77
       ]
     },
     "workshop/town/weather-board-s4.png": {
@@ -283,10 +283,10 @@
         110
       ],
       "area": [
-        44,
-        52,
-        183,
-        74
+        42,
+        47,
+        192,
+        82
       ]
     },
     "workshop/weather/weather-board-tier1.png": {
@@ -295,10 +295,10 @@
         100
       ],
       "area": [
-        17,
-        35,
-        164,
-        62
+        20,
+        33,
+        162,
+        72
       ]
     },
     "workshop/weather/weather-board-tier2.png": {
@@ -307,10 +307,10 @@
         100
       ],
       "area": [
-        17,
-        35,
-        164,
-        62
+        20,
+        33,
+        162,
+        72
       ]
     }
   }
