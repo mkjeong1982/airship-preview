@@ -19,3 +19,7 @@
 확인본: [섬 3종](../../../../asset_prompts/ART88/raid-islands-game-proof-390.png) · [정찰/결과 판](../../../../asset_prompts/ART88/raid-ui-game-proof-390.png) · [함종/무기](../../../../asset_prompts/ART88/raid-ships-game-proof-390.png). 모두 WebKit iPhone DPR3 실제 게임 장면에 그림을 임시 장착한 390px 캡처다. **프로덕션 RAID1/RAID2 코드 배선은 아직 없다.**
 
 재생성: `python3 asset_prompts/ART88/build_raid_art.py`. 원화와 사용 프롬프트는 `asset_prompts/ART88/source/`, `asset_prompts/ART88/PROMPTS.md`에 있다.
+
+## ART107 — 방어전 해적 섬 가장자리
+
+`islands/siege-{small,large}.png`는 ART88의 요새·네온 항구 원화에서 배경을 제거한 투명 960×720px 전투용 그림이다. 상대 방어 함대 2척 이하/3척 이상에서 각각 한 장만 받고 화면을 나갈 때 해제한다. 한 장 RGBA8 비용은 2,764,800B. 실제 게임 화면과 재현 절차는 `asset_prompts/ART107/README.md`에 있다.
