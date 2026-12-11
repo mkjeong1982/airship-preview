@@ -13,7 +13,7 @@
       "island": "workshop/stages/island-s1-no-tent.png",
       "interior": null,
       "approved": true,
-      "bell": "하늘섬 문을 활짝 열었어요~",
+      "bell": "섬 문을 활짝 열었어요~",
       "layout": {
         "chimneys": [[379, 334, 1]],
         "benches": [[760, 1025]],
@@ -156,7 +156,7 @@
       "island": "workshop/weather/island-s2-no-flag.png",
       "interior": null,
       "approved": true,
-      "bell": "하늘섬을 새로 단장했어요! 반짝반짝~",
+      "bell": "섬을 새로 단장했어요! 반짝반짝~",
       "layout": {
         "chimneys": [[401, 253, 1], [484, 294, 0.8]],
         "roofBoard": [520, 275], "roofBoardK": 1.2, "sockHook": [608, 233],
@@ -316,7 +316,7 @@
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "_lineCells": "(FIX-LINE-SLOTS · ART91) 라인 2·3 = 공장 옆 나무 테두리 칸(섬 px [x0,y0,x1,y1]) — 라인 작업대 발선 = 칸 아래 가운데",
         "lineCells": [[747, 1228, 992, 1292], [312, 1228, 471, 1292]],
-        "dockName": [1035, 1160],
+        "dockName": [870, 826],
         "_dockName": "(FIX-LINE-SLOTS) 배 바닥 아래 = 라인 2 칸 → 배 오른쪽(S4 처럼)",
         "ship": [
           870,
@@ -449,7 +449,7 @@
       "bell": "명장의 하늘섬이에요! 대단해요~",
       "layout": {"tower": [960, 1305], 
         "chimneys": [[394, 190, 1], [460, 207, 0.8]],
-        "roofBoard": [463, 191], "roofBoardK": 1.2, "sockHook": [542, 149], "dockName": [1090, 742],
+        "roofBoard": [463, 191], "roofBoardK": 1.2, "sockHook": [542, 149], "dockName": [1030, 375],
         "benches": [[225, 1237]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "_lineCells": "(FIX-LINE-SLOTS · ART91) 라인 2·3 = 공장 옆 나무 테두리 칸(섬 px [x0,y0,x1,y1]) — 라인 작업대 발선 = 칸 아래 가운데",
