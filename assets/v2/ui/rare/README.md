@@ -1,6 +1,6 @@
 # ART89 귀한 재료 UI 그림
 
-`asset_prompts/ART89/build_rare_art.py`로 재현. `public/data/materials.json`의 `rares` 12종 ID가 소스 오브 트루스이며, 실행 시 12종/중복 없음 검사를 한다. PNG는 커밋하고 무손실 WebP는 생성 스크립트 및 `scripts/webp.py`가 만든다. 모든 그림은 알파 0/255, 글자 없음.
+ART89 원래 귀한 재료 12종은 `asset_prompts/ART89/build_rare_art.py`로 재현한다. 현재 `public/data/materials.json`의 `rares`는 등급 재료 3종을 포함해 15종이며, ART89 스크립트는 등급 재료를 제외한 12종/중복 없음만 검사한다. PNG는 커밋하고 무손실 WebP는 생성 스크립트 및 `scripts/webp.py`가 만든다. 모든 그림은 알파 0/255, 글자 없음.
 
 | 용도 | 키(이 폴더 기준) | 소스 크기 | 표시·재생 |
 |---|---|---:|---|
@@ -9,3 +9,7 @@
 | 받기 상자 | `chest-{green,blue,purple,gold}` | 864×216(216×216×4) | 왼쪽부터 0 닫힘·1 뚜껑 들림·2 열림·3 보상 반짝. 각 셀 아래 중심 기준을 같은 곳에 둔다. 72×72 논리 px 이하로 표시. |
 
 아이콘은 12종 동시 업로드 시 **995,328B**; 테 8프레임은 **663,552B**; 상자 4시트는 **2,985,984B**다. 실제 장면에서 보이는 것만 적재한다. [`rare-catalog-game-proof-390.png`](../../../../../asset_prompts/ART89/rare-catalog-game-proof-390.png)은 WebKit iPhone DPR3 실제 재료 도감의 빈 아이콘 칸에 임시 장착한 확인본이다. [`rare-contact-390.png`](../../../../../asset_prompts/ART89/rare-contact-390.png)은 12종 전체를 작은 크기로 비교한 목록이다. **프로덕션 코드 연결은 CODE 작업**이다.
+
+## ART106 등급 재료 3종
+
+`materials/{titanium,skyAlloy,starIron}.png`를 추가했다. 모두 기존 `mat-metal.png` 주괴의 같은 144×144 실루엣·알파 0/255를 사용하고, 은청·푸른 결·금빛 별 문양으로 재질을 구분한다. `rareIconRel(id)`가 세 키를 도감·재료 상세·희귀 장비 잠금 카드·섬 정보·보상에 공통 사용한다. 테는 기존 별 단계 규칙 그대로 ★★ 파랑, ★★★ 보라, ★★★★ 금이다. 별도 HUD 표시 호출은 현재 코드에 없으며 같은 키를 사용할 수 있다. 세 아이콘 RGBA 합계 **248,832B**; 도감 동시 표시 시 전체 15종 아이콘은 **1,244,160B**. 재현 스크립트·실제 화면 확인본은 `asset_prompts/ART106/`에 있다.
