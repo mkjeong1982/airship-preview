@@ -16,6 +16,12 @@
 
 ART100 간판의 원화는 `asset_prompts/ART100/source/station-panel.png` 한 벌이며 `build.py`가 정확한 한글과 낮·밤 점등을 합성해 시트를 만든다. 이전 시트와 치수가 같아 **GPU 증분 0B**(간판 RGBA8 311,040B 유지)다. 실제 최대 표시 폭은 360×0.76=274 기기 px로 360px 프레임보다 작다.
 
+## ART100B · 다국어 LED 점판 간판
+
+`station-sign-led.png`/무손실 WebP는 **글자 없는** 720×108 시트(가로 낮·밤 360×108). ART100 황동 틀·고리·전선·비행선 장식을 그대로 두고 중앙에 LED 점판을 만들었다. 프레임 안 점판 내부는 **(64,48)–(296,78) 기기 px**(폭 232·높이 30), 꺼진 점 격자는 3px 간격 `(68,51)`부터다. 밤 프레임은 전체 시트 X에 360을 더한다. 글자는 그림에 없으며 코드가 `STR.stationName`을 점으로 렌더해야 한다(`TASK-FIX-SIGN-LED`).
+
+코드 교체 위치: `src/ui/v2/stationSign.ts`의 `STATION_ART.sign`을 `workshop/station-sign-led.png`로 바꾸고, 같은 프레임·좌표에 LED 글자만 별도 동적 텍스처로 얹는다. `STR.stationName` 키는 현재 없으므로 코딩 작업에서 추가한다. 기존 `station-sign.png`를 함께 GPU에 싣지 않으면 **GPU 증분 0B**(동일 치수 311,040B 교체)다. `asset_prompts/ART100B/station-sign-led-game-390.png`는 WebKit iPhone DPR 3 실제 게임 Lv2/Lv7 낮·밤 크롭이다. 단, 새 그림과 점 글자는 **캡처 런타임에 임시 장착한 배치 미리보기**이며 생산 코드 배선 확인본은 `TASK-FIX-SIGN-LED`에서 다시 찍어야 한다. 알파 0/255.
+
 배치 확인본 기준점은 섬 원본 1170×1600 기기 px의 **중심 좌표**다. S1~S4 간판 중심은 각각 `(590,400)`, `(600,300)`, `(510,200)`, `(565,200)`. 시계 중심은 단계 JSON의 `pieces.gear-1`을 사용한다. 확인본의 간판 화면 폭은 S1/S2/S4 약 105 CSS px, HUD 여백이 좁은 S3는 약 80 CSS px(0.76배)이다. 실제 코드에서는 단계별 배율과 HUD 간격에 맞춘다.
 
 코드 배선 시 바람자루/깃발과 `gear-1-sheet` 오버레이를 제거하고, 지붕의 기존 `roofBoard` 표시는 간판과 중복되지 않게 처리해야 한다. 이 작업에는 배선 코드를 포함하지 않았다.
