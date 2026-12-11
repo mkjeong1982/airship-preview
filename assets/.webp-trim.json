@@ -654,12 +654,12 @@
 810
 ],
 "v2/workshop/island-lv1-dock.png": [
-40,
+43,
 74,
 1170,
 1600,
-1075,
-1526
+1086,
+1525
 ],
 "v2/workshop/island-lv1.png": [
 140,
@@ -814,11 +814,11 @@
 1321
 ],
 "v2/workshop/weather/island-s4-no-flag.png": [
-21,
+15,
 19,
 1170,
 1600,
-1127,
-1563
+1140,
+1562
 ]
 }
