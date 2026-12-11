@@ -3,7 +3,7 @@
   "goods": {
     "_doc": "(SUPPLY3 · LD8 §물자, 전부 임시) 물자 = 섬 생필품 한 가지 수치(제작 재료 아님). 들어옴/일 = inPerDay[보급 항로 Lv] × 보급선 배 계수 + 섬 노선 1개당 perRoute. 나감/일 = 인구 × perPop + 하루 방문객(지난 24시간 노선 운항 × paxPerTrip) × perVisitor. 만족도 0~100: 비축 ≥ 1일 = 시간당 +upPerH(100까지) · 0.5~1일 = 그대로 · 0.5일 미만 = 시간당 −lowPerH · 0 = −emptyPerH. 앱 밖 = 한 번에 최대 −offlineMax. 인지도 배율: 100 = 0(임시 — +5% 는 Lv10 11.5일 → 9.5일, LD4 일정이 깨져서 벌만) · 50 = 0 · 0 = −20%(선형). 만족도 < stopPop = 인구 증가 멈춤 · < dropPop = 하루 dropPerDay 씩 감소(최저 = 그 단계 기본). 시작 비축 = startDays 일치 · 창고 = 하루 나감 × capDays(넘치면 버림).",
     "inPerDay": [140, 210, 300, 420, 600],
-    "perRoute": 12,
+    "perRoute": 12, "perCrewDay": 6, "_food": "(FIX-FOOD 보충 2, 임시) 물자 = 식량 하나: 나감 += (기본 인원 + 선원) x perCrewDay · 들어옴 += 보급선 식량 몫(선원 칸 → perCrewDay / (perPersonMin x 1440) 환산). 섬 만족도 = 식량 비축 일수.",
     "perPop": 2,
     "perVisitor": 0.15,
     "paxPerTrip": 10,

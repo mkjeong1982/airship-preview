@@ -50,7 +50,8 @@
             328,
             158
           ],
-          "stationSign": [590, 600],
+          "stationSign": [590, 930],
+          "gear-1": [590, 600],
           "ledClock": [360, 560],
           "gear-2": null,
           "crane-hook": [-28, 725],
@@ -203,7 +204,8 @@
             350,
             77
           ],
-          "stationSign": [600, 550],
+          "stationSign": [600, 930],
+          "gear-1": [600, 545],
           "ledClock": [355, 540],
           "gear-2": null,
           "crane-hook": [-33, 617],
@@ -311,7 +313,7 @@
       "layout": {"tower": [930, 572], 
         "chimneys": [[416, 112, 1], [600, 200, 0.8]],
         "roofBoard": [460, 154], "roofBoardK": 1.2,
-        "stationSignK": 0.76, "sockHook": [548, 112],
+        "sockHook": [548, 112],
         "benches": [[600, 1350]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
         "_lineCells": "(FIX-LINE-SLOTS · ART91) 라인 2·3 = 공장 옆 나무 테두리 칸(섬 px [x0,y0,x1,y1]) — 라인 작업대 발선 = 칸 아래 가운데",
@@ -358,7 +360,8 @@
             362,
             -64
           ],
-          "stationSign": [510, 300],
+          "stationSign": [720, 650],
+          "gear-1": [510, 295],
           "ledClock": [262, 385],
           "gear-2": [392, 767],
           "crane-hook": [-37, 1015],
@@ -500,7 +503,8 @@
             408,
             32
           ],
-          "stationSign": [565, 395],
+          "stationSign": [560, 770],
+          "gear-1": [565, 400],
           "ledClock": [262, 470],
           "gear-2": [590, 1320],
           "crane-hook": [-74, 970],
