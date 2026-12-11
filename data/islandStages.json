@@ -14,7 +14,7 @@
       "interior": null,
       "approved": true,
       "bell": "섬 문을 활짝 열었어요~",
-      "layout": {
+      "layout": { "stationSignK": 0.7,
         "chimneys": [[379, 334, 1]],
         "benches": [[760, 1025]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
@@ -50,7 +50,7 @@
             328,
             158
           ],
-          "stationSign": [590, 930],
+          "stationSign": [572, 512],
           "gear-1": [590, 600],
           "ledClock": [360, 560],
           "gear-2": null,
@@ -158,7 +158,7 @@
       "interior": null,
       "approved": true,
       "bell": "섬을 새로 단장했어요! 반짝반짝~",
-      "layout": {
+      "layout": { "stationSignK": 1.1,
         "chimneys": [[401, 253, 1], [484, 294, 0.8]],
         "roofBoard": [520, 275], "roofBoardK": 1.2, "sockHook": [608, 233],
         "benches": [[585, 1110]],
@@ -204,7 +204,7 @@
             350,
             77
           ],
-          "stationSign": [600, 930],
+          "stationSign": [520, 436],
           "gear-1": [600, 545],
           "ledClock": [355, 540],
           "gear-2": null,
