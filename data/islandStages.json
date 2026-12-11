@@ -507,7 +507,7 @@
           "stationSign": [565, 395],
           "ledClock": [262, 470],
           "gear-2": [590, 1320],
-          "crane-hook": [-58, 970],
+          "crane-hook": [-74, 970],
           "lights-night": [
             0,
             0
@@ -515,7 +515,7 @@
           "lights-dock": null
         },
         "lights": "workshop/stages/lights-s4.png",
-        "opaqueX": [22, 1147],
+        "opaqueX": [15, 1154],
         "opaque": [
           19,
           1581
@@ -565,9 +565,9 @@
         ],
         "supplyBoard": [-393, 962],
         "supplyBoardScale": 0.58,
-        "terminal": { "at": [-423, 882], "k": 0.76 },
+        "terminal": { "at": [-439, 882], "k": 0.76 },
         "supplyDock": [-393, 752],
-        "bridge": { "at": [30, 1177], "size": "l" },
+        "bridge": { "at": [12, 1177], "size": "l" },
         "islet": { "rel": "workshop/terminal/islet-t1.png", "at": [-423, 1217] },
         "town": {
           "toPub": [[30, 1205], [90, 1205], [300, 1210], [418, 1178], [420, 1085], [194, 1062]],
