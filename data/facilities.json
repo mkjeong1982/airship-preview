@@ -414,5 +414,238 @@
         "charm": 12
       }
     ]
+  },
+  "defense": {
+    "_doc": "(DEFENSE1 · LD13 12/11, 전부 임시) 섬 방어 시설. turret = 방어 포탑: slots = 하늘섬 레벨별 자리 수(빈 받침 고정) · grades = 등급 1~6(나무→황동→강철→티타늄★★→하늘 합금★★★→별철★★★★ — RARE2 사다리 재료) · 짓기/올리기 = 시설 공사 흐름(공사 칸 1개 공용) · atk/def/hp = 방어전 고정 아군(포격만, 사거리 김 — 접근 중에도 쏨) · power = 방어 전투력 환산 · lines = 포탑에 다는 무기 계열(weapons mount 'turret') 배율: 대포 = 한 척 묵직 · 로켓 = 두 척(multi) · 작살 = 뒷줄 먼저(구축함처럼). shield = 방어막 발전기(Lv6~): cap = 방어막(침공자 피해를 먼저 받음, 남은 채 끝나면 약탈 0) · rechargeH = 완충 시간 · power = 환산.",
+    "turret": {
+      "slots": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "lines": {
+        "cannon": {
+          "atk": 1
+        },
+        "rocket": {
+          "atk": 0.7,
+          "multi": 2
+        },
+        "harpoon": {
+          "atk": 0.85,
+          "hunt": true
+        }
+      },
+      "grades": [
+        {
+          "g": 1,
+          "name": "나무 포탑",
+          "lv": 4,
+          "atk": 60,
+          "def": 40,
+          "hp": 600,
+          "power": 31,
+          "cost": 800,
+          "mats": {
+            "wood": 300,
+            "metal": 200
+          },
+          "buildSec": 1800
+        },
+        {
+          "g": 2,
+          "name": "황동 포탑",
+          "lv": 6,
+          "atk": 120,
+          "def": 85,
+          "hp": 1150,
+          "power": 80,
+          "cost": 2000,
+          "mats": {
+            "wood": 400,
+            "metal": 500,
+            "mana": 80
+          },
+          "buildSec": 7200
+        },
+        {
+          "g": 3,
+          "name": "강철 포탑",
+          "lv": 8,
+          "atk": 230,
+          "def": 170,
+          "hp": 2200,
+          "power": 98,
+          "cost": 4000,
+          "mats": {
+            "metal": 900,
+            "mana": 200
+          },
+          "buildSec": 21600
+        },
+        {
+          "g": 4,
+          "name": "티타늄 포탑",
+          "lv": 9,
+          "atk": 280,
+          "def": 205,
+          "hp": 2650,
+          "power": 125,
+          "cost": 6000,
+          "mats": {
+            "metal": 1100,
+            "mana": 260
+          },
+          "rare": {
+            "titanium": 4,
+            "whaleBone": 1
+          },
+          "buildSec": 28800
+        },
+        {
+          "g": 5,
+          "name": "하늘 합금 포탑",
+          "lv": 10,
+          "atk": 330,
+          "def": 240,
+          "hp": 3100,
+          "power": 153,
+          "cost": 8000,
+          "mats": {
+            "metal": 1300,
+            "mana": 320
+          },
+          "rare": {
+            "skyAlloy": 3,
+            "titanium": 3
+          },
+          "buildSec": 36000
+        },
+        {
+          "g": 6,
+          "name": "별철 포탑",
+          "lv": 10,
+          "atk": 390,
+          "def": 285,
+          "hp": 3700,
+          "power": 205,
+          "cost": 11000,
+          "mats": {
+            "metal": 1600,
+            "mana": 400
+          },
+          "rare": {
+            "starIron": 1,
+            "skyAlloy": 2,
+            "captainTeeth": 1
+          },
+          "buildSec": 43200
+        }
+      ]
+    },
+    "shield": {
+      "name": "방어막 발전기",
+      "lv": 6,
+      "rechargeH": 8,
+      "levels": [
+        {
+          "lv": 1,
+          "requiresWorkshop": 6,
+          "cap": 800,
+          "power": 50,
+          "cost": 2500,
+          "mats": {
+            "wood": 400,
+            "metal": 400,
+            "mana": 100
+          },
+          "buildSec": 7200
+        },
+        {
+          "lv": 2,
+          "requiresWorkshop": 8,
+          "cap": 2500,
+          "power": 90,
+          "cost": 4500,
+          "mats": {
+            "metal": 800,
+            "mana": 220
+          },
+          "buildSec": 21600
+        },
+        {
+          "lv": 3,
+          "requiresWorkshop": 9,
+          "cap": 4000,
+          "power": 130,
+          "cost": 6500,
+          "mats": {
+            "metal": 1000,
+            "mana": 280
+          },
+          "buildSec": 28800
+        },
+        {
+          "lv": 4,
+          "requiresWorkshop": 9,
+          "cap": 5500,
+          "power": 175,
+          "cost": 7500,
+          "mats": {
+            "metal": 1100,
+            "mana": 300
+          },
+          "rare": {
+            "titanium": 4
+          },
+          "buildSec": 32400
+        },
+        {
+          "lv": 5,
+          "requiresWorkshop": 10,
+          "cap": 7000,
+          "power": 215,
+          "cost": 9000,
+          "mats": {
+            "metal": 1300,
+            "mana": 340
+          },
+          "rare": {
+            "skyAlloy": 3,
+            "titanium": 2
+          },
+          "buildSec": 36000
+        },
+        {
+          "lv": 6,
+          "requiresWorkshop": 10,
+          "cap": 9000,
+          "power": 255,
+          "cost": 12000,
+          "mats": {
+            "metal": 1600,
+            "mana": 420
+          },
+          "rare": {
+            "starIron": 1,
+            "skyAlloy": 2
+          },
+          "buildSec": 43200
+        }
+      ]
+    }
   }
 }

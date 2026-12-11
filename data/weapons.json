@@ -7,10 +7,11 @@
   "powerCap": 2.5,
   "armSlots": { "gunboat": 3, "guard": 2, "destroyer": 2, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1, "junker": 1 },
   "_lines": "(WEAPON-INFO 12/11 · 임시) desc = 설명 창 한 줄(PM 표) · tip·bestFor = 조언 — 근거 combat.raid.wpnK(공격함 = 대포·로켓 · 호위함 = 장갑판·대공 · 구축함 = 작살포·어뢰). PM 표 로켓 \"뒷줄 구축함\"·작살포 \"호위함\" 은 wpnK 와 어긋나 공격함·구축함으로 고침. 장갑판 수송선 = 가벼운 무장(나무·황동)만.",
+  "_mount": "(DEFENSE1 · LD13 §2, 임시) mount = 다는 곳: ship(비행선) · turret(섬 방어 포탑 계열 — facilities.defense.turret.lines 배율). 없으면 ship.",
   "lines": [
-    {"id": "cannon", "name": "대포", "desc": "가까이서 쾅! 한 방이 묵직해요", "tip": "앞줄 공격함에 딱이에요", "bestFor": ["gunboat"]},
-    {"id": "rocket", "name": "로켓 다발", "desc": "멀리서 두 척을 한꺼번에!", "tip": "공격함 뒷줄에서 쏘면 딱이에요", "bestFor": ["gunboat"]},
-    {"id": "harpoon", "name": "작살포", "desc": "붙잡아서 느리게, 나포도 쉽게", "tip": "구축함에 달면 해적이 못 도망가요", "bestFor": ["destroyer"]},
+    {"id": "cannon", "mount": ["ship", "turret"], "name": "대포", "desc": "가까이서 쾅! 한 방이 묵직해요", "tip": "앞줄 공격함에 딱이에요", "bestFor": ["gunboat"]},
+    {"id": "rocket", "mount": ["ship", "turret"], "name": "로켓 다발", "desc": "멀리서 두 척을 한꺼번에!", "tip": "공격함 뒷줄에서 쏘면 딱이에요", "bestFor": ["gunboat"]},
+    {"id": "harpoon", "mount": ["ship", "turret"], "name": "작살포", "desc": "붙잡아서 느리게, 나포도 쉽게", "tip": "구축함에 달면 해적이 못 도망가요", "bestFor": ["destroyer"]},
     {"id": "plate", "name": "장갑판", "desc": "맞아도 끄떡없는 철판", "tip": "앞줄 호위함·수송선에 좋아요", "bestFor": ["guard", "frigate", "freighter"]},
     {"id": "torpedo", "name": "공중 어뢰", "desc": "큰 비행선일수록 아픈 어뢰", "tip": "구축함에 달아 큰 적을 노려요", "bestFor": ["destroyer"]},
     {"id": "flak", "name": "대공 기관포", "desc": "빠른 적도 드르륵!", "tip": "호위함에 달아 쾌속 해적을 막아요", "bestFor": ["guard", "frigate"]}

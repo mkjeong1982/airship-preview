@@ -178,6 +178,7 @@
       {"id": "upgrade1", "g": "shop", "k": "ev:upgrade", "n": 1, "mul": 0.15, "how": ["facTag"]},
       {"id": "lv4", "g": "shop", "k": "lv", "n": 4, "mul": 0.6, "crystal": 5, "how": ["levelup", "deliver", "order"]},
       {"id": "hire", "g": "crew", "k": "crewN", "n": 5, "mul": 0.15, "how": ["hire_0", "pubTap", "town_pub"]},
+      {"id": "turret1", "g": "crew", "k": "turret", "n": 1, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]},
       {"id": "guard1", "g": "crew", "k": "cls:guard", "n": 1, "mul": 0.15, "how": ["craft"]},
       {"id": "def2", "g": "crew", "k": "defN", "n": 2, "mul": 0.15, "how": ["raidAuto", "side_raid"]},
       {"id": "seat2", "g": "crew", "k": "seatN", "n": 2, "mul": 0.15, "how": ["shipCrewEdit", "sdTab_crew", "berth0", "hangar"]},
@@ -196,6 +197,8 @@
       {"id": "canyon", "g": "route", "k": "ev:route_canyon", "n": 1, "mul": 0.15, "how": ["pickRow_route_canyon", "dispatch", "berth0", "hangar"]},
       {"id": "famous", "g": "route", "k": "renown", "n": 2, "mul": 0.15, "how": ["hudMood"]},
       {"id": "lv6", "g": "route", "k": "lv", "n": 6, "mul": 0.7, "crystal": 10, "how": ["levelup", "lvpanel"]},
+      {"id": "shield1", "g": "fight", "k": "shield", "n": 1, "mul": 0.15, "how": ["shieldBuild", "shieldGen"]},
+      {"id": "turret2", "g": "fight", "k": "turret", "n": 2, "mul": 0.15, "how": ["turretBuild_1", "turretBase_1"]},
       {"id": "patrol1", "g": "fight", "k": "patrolN", "n": 1, "mul": 0.15, "how": ["map_routes", "side_map"]},
       {"id": "fightCmd", "g": "fight", "k": "ev:fight_end", "n": 1, "mul": 0.15, "how": ["fightcmd"]},
       {"id": "armMake", "g": "fight", "k": "ev:craft_arm", "n": 1, "mul": 0.15, "how": ["armMake", "craft"]},
@@ -207,14 +210,19 @@
       {"id": "enh1", "g": "grow", "k": "enh", "n": 1, "mul": 0.15, "how": ["enhance", "berth0", "hangar"]},
       {"id": "steel", "g": "grow", "k": "ev:craft_steel", "n": 1, "mul": 0.15, "how": ["craft"]},
       {"id": "def5", "g": "grow", "k": "defN", "n": 5, "mul": 0.15, "how": ["raidAuto", "side_raid"]},
+      {"id": "turretG2", "g": "grow", "k": "turretG", "n": 2, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]},
       {"id": "newType", "g": "grow", "k": "newType", "n": 1, "mul": 0.15, "how": ["side_tech"]},
       {"id": "seat3", "g": "grow", "k": "seatN", "n": 3, "mul": 0.15, "how": ["shipCrewEdit", "sdTab_crew", "berth0", "hangar"]},
       {"id": "enh3", "g": "grow", "k": "enh", "n": 3, "mul": 0.15, "how": ["enhance", "berth0", "hangar"]},
       {"id": "morale", "g": "grow", "k": "morale", "n": 1, "mul": 0.15, "how": ["hudMood"]},
       {"id": "req1", "g": "grow", "k": "ev:req_done", "n": 1, "mul": 0.15, "how": ["hangarReq", "hangar"]},
       {"id": "lv8", "g": "grow", "k": "lv", "n": 8, "mul": 0.8, "crystal": 15, "how": ["levelup", "lvpanel"]},
+      {"id": "turret3", "g": "top", "k": "turret", "n": 3, "mul": 0.15, "how": ["turretBuild_2", "turretBase_2"]},
+      {"id": "shield2", "g": "top", "k": "shield", "n": 2, "mul": 0.15, "how": ["shieldBuild", "shieldGen"]},
       {"id": "lv9", "g": "top", "k": "lv", "n": 9, "mul": 0.9, "how": ["levelup", "lvpanel"]},
-      {"id": "lv10", "g": "top", "k": "lv", "n": 10, "mul": 1, "crystal": 10, "how": ["levelup", "lvpanel"]}
+      {"id": "lv10", "g": "top", "k": "lv", "n": 10, "mul": 1, "crystal": 10, "how": ["levelup", "lvpanel"]},
+      {"id": "turret4", "g": "top", "k": "turret", "n": 4, "mul": 0.15, "how": ["turretBuild_3", "turretBase_3"]},
+      {"id": "turretG3", "g": "top", "k": "turretG", "n": 3, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]}
     ]
   }
 }

@@ -196,7 +196,7 @@
       "board": "workshop/town/weather-board-s4.png",
       "boardAt": [
         440,
-        218
+        130
       ],
       "boardK": 1,
       "anemo": true,
