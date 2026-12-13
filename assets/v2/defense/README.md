@@ -8,9 +8,9 @@
 | `defense/dome/dome-hit.png` | 768×192, 가로 4프레임 | 침공 때 돔 충격 지점 물결 | 그림 준비됨. 전투 피격 이벤트 연결은 코딩 워커 담당 |
 | `defense/icons/turret.png`, `defense/icons/shield-generator.png` | 각 64×64 | 방어 창 포탑·청록 육각 방어막 | 그림 준비됨. 방어 창 카드 아이콘 연결은 코딩 워커 담당 |
 
-## ART112 — 공중 포탑 받침
+## ART112B — 로켓식 공중 포탑 받침
 
-`defense/turrets/hover-pad.png`는 가로 2프레임 시트 432×120 기기 px(각 216×120)다. 프레임 0·1의 형상과 알파는 같고 추진기 시안 빛의 밝기만 바뀐다. 바위 조각 위 건메탈 원판은 3/4 시점으로, 포탑 밑면을 올리는 **윗면 중앙 장착점은 각 프레임 좌상단 기준 (108,38) 기기 px**이다. 제품 배치·움직임은 TASK-DEF-TOWER-FLOAT에서 연결한다. 알파는 0/255, GPU는 시트 207,360B다. 원화와 재현 스크립트: `asset_prompts/ART112/source/hover-pad-master.png`, `asset_prompts/ART112/build.py`. 실제 게임 장면 위 합성 확인본: `tasks/review-art112.png`.
+`defense/turrets/hover-pad.png`는 가로 **4프레임 시트 864×200 기기 px**(각 216×200)다. 윗면은 3/4 시점의 건메탈 포탑 받침이고, 아래는 바위·흙·풀 없는 기계식 로켓 추진부와 주황·노랑 불꽃이다. 상단 추진부 **y<132는 4프레임 모두 픽셀 단위로 동일**하며 불꽃 끝만 프레임별 y=180·186·190·183으로 달라진다. 포탑 밑면을 올리는 **윗면 중앙 장착점은 각 프레임 좌상단 기준 (108,38) 기기 px**이다. 알파는 0/255, 시트 GPU는 **691,200B**. 제품 배치·움직임은 TASK-DEF-TOWER-FLOAT에서 연결한다. 원화·재현: `asset_prompts/ART112B/source/rocket-pad-master.png`, `asset_prompts/ART112B/build.py`. 실제 게임 낮·밤 합성 확인본 및 4프레임 행: `tasks/review-art112b.png`. 이전 ART112의 바위 받침은 폐기했고 기록 원화만 남긴다.
 
 6등급 재질은 나무→황동→강철→은청 티타늄→푸른 하늘 합금→금빛 별철이다. 원화는 포탑 6종 1장, 발전기 6종 1장을 각각 한 번에 확정해 같은 3/4 시점으로 잘랐다. 발사·반짝·돔·아이콘은 `asset_prompts/ART104/build.py`에서 결정론으로 만든다. 글자 없음. 포탑·발전기·아이콘 알파 0/255; 반투명 돔과 물결만 중간 알파를 쓴다.
 
