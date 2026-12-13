@@ -78,3 +78,16 @@
 `asset_prompts/ART20/island-stages-1-2-3-4-same-scale-400.png`는 네 단계를 같은 배율로 나란히 놓은 그림입니다. `stage2-benches-ship-390.png`, `stage4-benches-ships-390.png`는 제작대와 배를 얹은 그림 검토용 재조립입니다.
 
 `asset_prompts/ART20/runtime-webkit-s{2,4}-{day,night}.png` 4장은 WebKit 아이폰 390×844 논리px/DPR 3 실제 공방 화면입니다. 테스트 중에만 단계 데이터에 새 섬 경로·위 기준점을 넣고 고정된 밤 조명 요청을 해당 단계 그림으로 바꿔 전달했습니다. 저장소의 `islandStages.json`과 코드에는 적용하지 않았습니다. 네 화면 모두 새 섬·밤 그림 요청 성공, 콘솔 오류 0건입니다. 현 코드가 밤 조각 파일을 `workshop/lights-night.png` 하나로 고정해 두므로 단계별 `lights-s2.png`·`lights-s4.png` 선택은 코드 연동이 필요합니다. 또한 현 `IslandLayout`에는 둘째 정박대, `IslandLot.facility`에는 선원 숙소가 없습니다.
+
+## ART110B — 조립 도크 팔 아래 기존 갈고리 제거
+
+좌표는 각 **1170×1600 기기 px 섬 배경의 좌상단 기준**이다. 아래 bbox는 오른쪽·아래쪽 제외이며, 실제 RGBA 픽셀 변경은 이 안에만 있다. 하늘은 원래 투명이므로 매달린 줄·S자 갈고리 자리를 투명하게 지웠고, 팔·도르래·팔에 감긴 지지 로프는 남겼다. 밤 조명 오버레이에는 해당 갈고리 픽셀이 없어서 수정하지 않았다.
+
+| 단계 | 현재 게임 섬 파일 | 같이 수정한 원본 | 지운 영역 bbox | 새 집게 줄 시작점(팔 끝 밑) |
+| --- | --- | --- | --- | --- |
+| S1 | `island-s1-no-tent.png` | `island-s1.png` | `(874,522,900,608)` | `(890,522)` |
+| S2 | `../weather/island-s2-no-flag.png` | `island-s2.png` | `(927,496,964,598)` | `(943,496)` |
+| S3 | `../island-lv1-dock.png` | `../island-lv1.png` | 지울 줄·갈고리 없음 | `(804,258)` 빈 크레인 팔 |
+| S4 | `../weather/island-s4-no-flag.png` | `island-s4.png` | 지울 줄·갈고리 없음 | 크레인 팔 없음 — 별도 장착점 필요 |
+
+S1·S2 변경 파일 4장은 크기 **1170×1600 유지**. 직전 커밋과 픽셀 비교에서 위 bbox 바깥 차이는 **0픽셀**이다. S3·S4와 모든 밤 조명 파일은 수정하지 않았다. 확인본 `tasks/review-art110b.png`는 실제 게임의 단계 1·4 낮·밤 화면 크롭으로, S1 원래/수정 후를 나란히 기록한다. S4에는 원래 크레인 팔이 없어 바뀐 픽셀이 없다. 코드 `TASK-FIX-CRANE-MOTION`은 S4 매달 점을 별도로 정해야 한다.

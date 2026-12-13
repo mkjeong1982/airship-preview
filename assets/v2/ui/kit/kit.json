@@ -13,10 +13,14 @@
     "br"
   ],
   "tileMode": "repeat",
-  "centerTile": [
-    64,
-    64
-  ],
+  "centerTile": {
+    "default": [64, 64],
+    "panel/normal": [256, 256],
+    "card/normal": [256, 256],
+    "btn-m/normal": [256, 128],
+    "btn-m/pressed": [256, 128],
+    "tab/on": [256, 128]
+  },
   "styles": {
     "panel": {
       "corner": 24,
