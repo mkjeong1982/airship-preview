@@ -304,5 +304,19 @@
     "repairShare": 0.4,
     "accidents": 2,
     "delayMin": 10
+  },
+  "_inbound": "(INBOUND-ROUTES 사용자 12/14 · 전부 임시) 다른 섬이 우리 섬으로 노선을 연다: 인지도가 openAt 을 넘을 때마다 우리 섬에서 가까운 섬(월드맵 핀 거리, 루미나르 제외)부터 1노선. 동시에 운항하는 찾아오는 노선 수 = 터미널 단계(T1 1 · T4 4 — 나머지는 자리 대기). 우호(섬 우호도 0~100 공유) 30 = 화물선(우리 특산물 수출) · 60 = 순찰 협정(우리 순찰선이 그 항로에 있을 때만 상대도 순찰 = 맞순찰 · 큰 여객선). 수입 = 여객(손님 × spend) + 터미널 이용료 + 특산물 수출 = 바로 입금(터미널 창고 X). 항로 치안 낮으면 결항. 목표: 우리 노선 수입의 10~25%(botSim 표 — LEVEL-DESIGN-ROUTES §14).",
+  "inbound": {
+    "exclude": ["mainland"],
+    "openAt": [540, 1460, 2200, 3200, 4000, 4800],
+    "periodH": 6,
+    "firstMin": 3,
+    "dockSec": 40,
+    "pax": { "base": 6, "tierK": 0.25, "secLo": 0.6, "spend": 6, "bigMul": 1.5, "firstMul": 2 },
+    "fee": 18,
+    "export": { "perSlotH": 1, "capBase": 10, "capPerLv": 4, "take": 3, "price": 10, "farK": 0.5 },
+    "friend": { "visit": 0.5, "route": 1, "patrol": 1, "stage2": 30, "stage3": 60 },
+    "patrol": { "share": 0.75 },
+    "cancel": { "okSec": 50, "max": 0.8 }
   }
 }
