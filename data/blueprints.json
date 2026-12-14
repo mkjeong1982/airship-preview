@@ -70,7 +70,7 @@
       "role": "포탑이 많은 화력 전투함 — 뒷줄에서 포격",
       "unlockLevel": 3,
       "frameWeight": 11,
-      "requirePower": 12,
+      "requirePower": 10,
       "basePrice": 180,
       "sellFame": 4,
       "assembleSec": 130,

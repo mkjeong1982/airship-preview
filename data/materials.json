@@ -67,11 +67,7 @@
       3
     ],
     "fallback": {
-      "emberCore": {
-        "belowLv": 6,
-        "mat": "mana",
-        "mul": 2
-      },
+      "emberCore": { "belowLv": 6, "mat": "metal", "mul": 4 },
       "cloudsilk": {
         "belowLv": 5,
         "mat": "windwood",
