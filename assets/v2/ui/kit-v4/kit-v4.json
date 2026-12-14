@@ -1,6 +1,5 @@
 {
   "format": "kit-v4",
-  "source": "ART123D sheets A-D + ART123E sheet E + ART123F nav-main sheet",
   "states": {
     "tab/on": {
       "file": "tab/on.png",
@@ -341,30 +340,6 @@
         1080,
         533
       ]
-    },
-    "nav-main/normal": {
-      "file": "nav-main/normal.png",
-      "size": [
-        342,
-        252
-      ],
-      "bytes": 98392
-    },
-    "nav-main/on": {
-      "file": "nav-main/on.png",
-      "size": [
-        342,
-        252
-      ],
-      "bytes": 99451
-    },
-    "nav-main/pressed": {
-      "file": "nav-main/pressed.png",
-      "size": [
-        342,
-        252
-      ],
-      "bytes": 85062
     }
   },
   "contentInsets": {
@@ -433,12 +408,6 @@
       60,
       60,
       60
-    ],
-    "nav-main": [
-      30,
-      26,
-      30,
-      42
     ]
   },
   "units": "device pixels",
@@ -463,9 +432,7 @@
     "nav/on": 0.5585,
     "help/normal": 0.2588,
     "close/normal": 0.3235,
-    "panel/normal": 0.7448,
-    "nav-main/normal": 0.5249,
-    "nav-main/on": 0.5237
+    "panel/normal": 0.7448
   },
   "pressedVisualOffsetY": 2,
   "reuse": [

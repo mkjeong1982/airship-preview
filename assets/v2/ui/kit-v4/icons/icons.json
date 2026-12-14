@@ -1,0 +1,177 @@
+{
+  "source": "asset_prompts/ART128/source",
+  "generationCount": 3,
+  "units": "device pixels",
+  "icons": {
+    "tabs/parts": {
+      "file": "tabs/parts.png",
+      "sizeDevicePx": [
+        72,
+        72
+      ],
+      "visibleLongestSideFraction": 0.944,
+      "fileBytes": 10239,
+      "gpuRgbaBytes": 20736
+    },
+    "tabs/arms": {
+      "file": "tabs/arms.png",
+      "sizeDevicePx": [
+        72,
+        72
+      ],
+      "visibleLongestSideFraction": 0.944,
+      "fileBytes": 8144,
+      "gpuRgbaBytes": 20736
+    },
+    "tabs/assembly": {
+      "file": "tabs/assembly.png",
+      "sizeDevicePx": [
+        72,
+        72
+      ],
+      "visibleLongestSideFraction": 0.944,
+      "fileBytes": 7225,
+      "gpuRgbaBytes": 20736
+    },
+    "categories/hull": {
+      "file": "categories/hull.png",
+      "sizeDevicePx": [
+        96,
+        96
+      ],
+      "visibleLongestSideFraction": 0.958,
+      "fileBytes": 11405,
+      "gpuRgbaBytes": 36864
+    },
+    "categories/engine": {
+      "file": "categories/engine.png",
+      "sizeDevicePx": [
+        96,
+        96
+      ],
+      "visibleLongestSideFraction": 0.958,
+      "fileBytes": 18558,
+      "gpuRgbaBytes": 36864
+    },
+    "categories/lift": {
+      "file": "categories/lift.png",
+      "sizeDevicePx": [
+        96,
+        96
+      ],
+      "visibleLongestSideFraction": 0.958,
+      "fileBytes": 14376,
+      "gpuRgbaBytes": 36864
+    },
+    "filters/standard": {
+      "file": "filters/standard.png",
+      "sizeDevicePx": [
+        66,
+        66
+      ],
+      "visibleLongestSideFraction": 0.939,
+      "fileBytes": 10061,
+      "gpuRgbaBytes": 17424
+    },
+    "filters/combat": {
+      "file": "filters/combat.png",
+      "sizeDevicePx": [
+        66,
+        66
+      ],
+      "visibleLongestSideFraction": 0.939,
+      "fileBytes": 7871,
+      "gpuRgbaBytes": 17424
+    },
+    "filters/cargo": {
+      "file": "filters/cargo.png",
+      "sizeDevicePx": [
+        66,
+        66
+      ],
+      "visibleLongestSideFraction": 0.939,
+      "fileBytes": 9564,
+      "gpuRgbaBytes": 17424
+    },
+    "chips/slot": {
+      "file": "chips/slot.png",
+      "sizeDevicePx": [
+        60,
+        60
+      ],
+      "visibleLongestSideFraction": 0.933,
+      "fileBytes": 9105,
+      "gpuRgbaBytes": 14400
+    },
+    "chips/wood": {
+      "file": "chips/wood.png",
+      "sizeDevicePx": [
+        60,
+        60
+      ],
+      "visibleLongestSideFraction": 0.933,
+      "fileBytes": 7856,
+      "gpuRgbaBytes": 14400
+    },
+    "chips/metal": {
+      "file": "chips/metal.png",
+      "sizeDevicePx": [
+        60,
+        60
+      ],
+      "visibleLongestSideFraction": 0.933,
+      "fileBytes": 6133,
+      "gpuRgbaBytes": 14400
+    },
+    "chips/catalyst": {
+      "file": "chips/catalyst.png",
+      "sizeDevicePx": [
+        60,
+        60
+      ],
+      "visibleLongestSideFraction": 0.933,
+      "fileBytes": 7848,
+      "gpuRgbaBytes": 14400
+    },
+    "cards/wood": {
+      "file": "cards/wood.png",
+      "sizeDevicePx": [
+        48,
+        48
+      ],
+      "visibleLongestSideFraction": 0.917,
+      "fileBytes": 5173,
+      "gpuRgbaBytes": 9216
+    },
+    "cards/metal": {
+      "file": "cards/metal.png",
+      "sizeDevicePx": [
+        48,
+        48
+      ],
+      "visibleLongestSideFraction": 0.917,
+      "fileBytes": 3990,
+      "gpuRgbaBytes": 9216
+    },
+    "cards/time": {
+      "file": "cards/time.png",
+      "sizeDevicePx": [
+        48,
+        48
+      ],
+      "visibleLongestSideFraction": 0.917,
+      "fileBytes": 4179,
+      "gpuRgbaBytes": 9216
+    },
+    "bell/point": {
+      "file": "bell/point.png",
+      "sizeDevicePx": [
+        210,
+        240
+      ],
+      "visibleLongestSideFraction": 0.981,
+      "fileBytes": 84785,
+      "gpuRgbaBytes": 201600
+    }
+  }
+}
