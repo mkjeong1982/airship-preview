@@ -3,7 +3,7 @@
   "supplyTripSec": 600,
   "supplyFast": {
     "sec": 20,
-    "untilLevel": 1
+    "untilLevel": 2
   },
   "workshop": {
     "name": "하늘섬",
@@ -17,7 +17,7 @@
       {
         "lv": 2,
         "fameToNext": 6,
-        "buildSec": 900,
+        "buildSec": 300,
         "buildGold": 300
       },
       {

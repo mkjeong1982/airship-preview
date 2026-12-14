@@ -1,0 +1,346 @@
+{
+  "source": "asset_prompts/ART124/blank-main.png",
+  "conceptSize": [
+    941,
+    1672
+  ],
+  "deviceSize": [
+    1170,
+    2079
+  ],
+  "fixed": {
+    "lv-panel.png": {
+      "boxConceptPx": [
+        32,
+        27,
+        359,
+        148
+      ],
+      "sizeDevicePx": [
+        406,
+        150
+      ]
+    },
+    "lv-badge.png": {
+      "boxConceptPx": [
+        32,
+        27,
+        124,
+        124
+      ],
+      "sizeDevicePx": [
+        114,
+        120
+      ]
+    },
+    "res-panel.png": {
+      "boxConceptPx": [
+        366,
+        28,
+        717,
+        147
+      ],
+      "sizeDevicePx": [
+        436,
+        148
+      ]
+    },
+    "res-plus.png": {
+      "boxConceptPx": [
+        638,
+        80,
+        699,
+        142
+      ],
+      "sizeDevicePx": [
+        76,
+        78
+      ]
+    },
+    "mat-panel.png": {
+      "boxConceptPx": [
+        29,
+        158,
+        473,
+        279
+      ],
+      "sizeDevicePx": [
+        552,
+        151
+      ]
+    },
+    "mat-plus.png": {
+      "boxConceptPx": [
+        389,
+        191,
+        452,
+        253
+      ],
+      "sizeDevicePx": [
+        78,
+        78
+      ]
+    },
+    "goal-panel.png": {
+      "boxConceptPx": [
+        474,
+        158,
+        915,
+        279
+      ],
+      "sizeDevicePx": [
+        549,
+        151
+      ]
+    },
+    "side-icons/world.png": {
+      "boxConceptPx": [
+        59,
+        309,
+        137,
+        371
+      ],
+      "sizeDevicePx": [
+        97,
+        77
+      ]
+    },
+    "side-icons/tech.png": {
+      "boxConceptPx": [
+        277,
+        307,
+        358,
+        374
+      ],
+      "sizeDevicePx": [
+        101,
+        83
+      ]
+    },
+    "side-icons/report.png": {
+      "boxConceptPx": [
+        512,
+        307,
+        593,
+        375
+      ],
+      "sizeDevicePx": [
+        100,
+        84
+      ]
+    },
+    "side-icons/fleet.png": {
+      "boxConceptPx": [
+        730,
+        307,
+        808,
+        373
+      ],
+      "sizeDevicePx": [
+        97,
+        82
+      ]
+    },
+    "side-icons/world-dot.png": {
+      "boxConceptPx": [
+        214,
+        289,
+        248,
+        326
+      ],
+      "sizeDevicePx": [
+        42,
+        46
+      ]
+    },
+    "top-icons/bell.png": {
+      "boxConceptPx": [
+        735,
+        31,
+        812,
+        130
+      ],
+      "sizeDevicePx": [
+        96,
+        123
+      ]
+    },
+    "top-icons/bell-dot.png": {
+      "boxConceptPx": [
+        774,
+        47,
+        807,
+        80
+      ],
+      "sizeDevicePx": [
+        41,
+        41
+      ]
+    },
+    "top-icons/settings.png": {
+      "boxConceptPx": [
+        824,
+        48,
+        911,
+        137
+      ],
+      "sizeDevicePx": [
+        108,
+        110
+      ]
+    },
+    "ad-btn/normal.png": {
+      "boxConceptPx": [
+        623,
+        1158,
+        913,
+        1254
+      ],
+      "sizeDevicePx": [
+        360,
+        119
+      ]
+    },
+    "ad-btn/clapper.png": {
+      "boxConceptPx": [
+        652,
+        1174,
+        721,
+        1245
+      ],
+      "sizeDevicePx": [
+        85,
+        88
+      ]
+    },
+    "bell-nameplate.png": {
+      "boxConceptPx": [
+        233,
+        1272,
+        363,
+        1316
+      ],
+      "sizeDevicePx": [
+        161,
+        54
+      ]
+    },
+    "bell-arrow.png": {
+      "boxConceptPx": [
+        827,
+        1368,
+        874,
+        1417
+      ],
+      "sizeDevicePx": [
+        59,
+        61
+      ]
+    },
+    "plaque-gear.png": {
+      "boxConceptPx": [
+        389,
+        1118,
+        634,
+        1174
+      ],
+      "sizeDevicePx": [
+        304,
+        70
+      ]
+    },
+    "ad-btn/pressed.png": {
+      "derivedFrom": "ad-btn/normal.png",
+      "sizeDevicePx": [
+        360,
+        119
+      ]
+    }
+  },
+  "slices": {
+    "side-btn": {
+      "boxConceptPx": [
+        495,
+        294,
+        698,
+        384
+      ],
+      "sizeDevicePx": [
+        253,
+        111
+      ],
+      "cornerDevicePx": 22,
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "side-btn/normal/tl.png",
+            "tr": "side-btn/normal/tr.png",
+            "bl": "side-btn/normal/bl.png",
+            "br": "side-btn/normal/br.png",
+            "t": "side-btn/normal/t.png",
+            "b": "side-btn/normal/b.png",
+            "l": "side-btn/normal/l.png",
+            "r": "side-btn/normal/r.png",
+            "c": "side-btn/normal/c.png"
+          }
+        }
+      }
+    },
+    "bell-box": {
+      "boxConceptPx": [
+        28,
+        1285,
+        904,
+        1439
+      ],
+      "sizeDevicePx": [
+        1089,
+        191
+      ],
+      "cornerDevicePx": 30,
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "bell-box/normal/tl.png",
+            "tr": "bell-box/normal/tr.png",
+            "bl": "bell-box/normal/bl.png",
+            "br": "bell-box/normal/br.png",
+            "t": "bell-box/normal/t.png",
+            "b": "bell-box/normal/b.png",
+            "l": "bell-box/normal/l.png",
+            "r": "bell-box/normal/r.png",
+            "c": "bell-box/normal/c.png"
+          }
+        }
+      }
+    },
+    "plaque": {
+      "boxConceptPx": [
+        134,
+        924,
+        279,
+        967
+      ],
+      "sizeDevicePx": [
+        180,
+        53
+      ],
+      "cornerDevicePx": 12,
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "plaque/normal/tl.png",
+            "tr": "plaque/normal/tr.png",
+            "bl": "plaque/normal/bl.png",
+            "br": "plaque/normal/br.png",
+            "t": "plaque/normal/t.png",
+            "b": "plaque/normal/b.png",
+            "l": "plaque/normal/l.png",
+            "r": "plaque/normal/r.png",
+            "c": "plaque/normal/c.png"
+          }
+        }
+      }
+    }
+  }
+}

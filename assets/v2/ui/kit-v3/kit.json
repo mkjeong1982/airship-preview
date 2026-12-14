@@ -1,0 +1,619 @@
+{
+  "pixelSpace": "device",
+  "displayScale": 0.3333333333333333,
+  "sliceOrder": [
+    "tl",
+    "t",
+    "tr",
+    "l",
+    "c",
+    "r",
+    "bl",
+    "b",
+    "br"
+  ],
+  "tileMode": "repeat",
+  "centerTile": {
+    "default": [
+      64,
+      64
+    ],
+    "panel/normal": [
+      200,
+      96
+    ],
+    "card/normal": [
+      170,
+      136
+    ],
+    "btn-m/normal": [
+      92,
+      106
+    ],
+    "btn-m/pressed": [
+      92,
+      106
+    ],
+    "tab/on": [
+      184,
+      94
+    ],
+    "btn-l/normal": [
+      146,
+      88
+    ],
+    "tab/off": [
+      180,
+      90
+    ],
+    "bar/normal": [
+      186,
+      112
+    ],
+    "slot/normal": [
+      188,
+      178
+    ],
+    "slot/locked": [
+      124,
+      122
+    ],
+    "chip/normal": [
+      172,
+      70
+    ],
+    "chip/gold": [
+      164,
+      64
+    ],
+    "nav/normal": [
+      88,
+      100
+    ],
+    "nav/on": [
+      102,
+      94
+    ],
+    "btn-l/pressed": [
+      146,
+      88
+    ],
+    "btn-l/disabled": [
+      146,
+      88
+    ],
+    "btn-m/disabled": [
+      92,
+      106
+    ]
+  },
+  "styles": {
+    "panel": {
+      "corner": 35,
+      "border": 17,
+      "contentInsets": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "sizeDeviceMin": [
+        1134,
+        1499
+      ],
+      "sizeDeviceMax": [
+        1134,
+        2100
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "panel/normal/tl.png",
+            "tr": "panel/normal/tr.png",
+            "bl": "panel/normal/bl.png",
+            "br": "panel/normal/br.png",
+            "t": "panel/normal/t.png",
+            "b": "panel/normal/b.png",
+            "l": "panel/normal/l.png",
+            "r": "panel/normal/r.png",
+            "c": "panel/normal/c.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "card": {
+      "corner": 31,
+      "border": 16,
+      "contentInsets": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "sizeDeviceMin": [
+        1071,
+        310
+      ],
+      "sizeDeviceMax": [
+        1071,
+        360
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "card/normal/tl.png",
+            "tr": "card/normal/tr.png",
+            "bl": "card/normal/bl.png",
+            "br": "card/normal/br.png",
+            "t": "card/normal/t.png",
+            "b": "card/normal/b.png",
+            "l": "card/normal/l.png",
+            "r": "card/normal/r.png",
+            "c": "card/normal/c.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "btn-l": {
+      "corner": 25,
+      "border": 15,
+      "contentInsets": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "sizeDeviceMin": [
+        286,
+        108
+      ],
+      "sizeDeviceMax": [
+        520,
+        156
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "btn-l/normal/tl.png",
+            "tr": "btn-l/normal/tr.png",
+            "bl": "btn-l/normal/bl.png",
+            "br": "btn-l/normal/br.png",
+            "t": "btn-l/normal/t.png",
+            "b": "btn-l/normal/b.png",
+            "l": "btn-l/normal/l.png",
+            "r": "btn-l/normal/r.png",
+            "c": "btn-l/normal/c.png"
+          },
+          "visualOffsetY": 0
+        },
+        "pressed": {
+          "parts": {
+            "tl": "btn-l/pressed/tl.png",
+            "t": "btn-l/pressed/t.png",
+            "tr": "btn-l/pressed/tr.png",
+            "l": "btn-l/pressed/l.png",
+            "c": "btn-l/pressed/c.png",
+            "r": "btn-l/pressed/r.png",
+            "bl": "btn-l/pressed/bl.png",
+            "b": "btn-l/pressed/b.png",
+            "br": "btn-l/pressed/br.png"
+          },
+          "visualOffsetY": 2
+        },
+        "disabled": {
+          "parts": {
+            "tl": "btn-l/disabled/tl.png",
+            "t": "btn-l/disabled/t.png",
+            "tr": "btn-l/disabled/tr.png",
+            "l": "btn-l/disabled/l.png",
+            "c": "btn-l/disabled/c.png",
+            "r": "btn-l/disabled/r.png",
+            "bl": "btn-l/disabled/bl.png",
+            "b": "btn-l/disabled/b.png",
+            "br": "btn-l/disabled/br.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "btn-m": {
+      "corner": 27,
+      "border": 14,
+      "contentInsets": [
+        22,
+        22,
+        22,
+        22
+      ],
+      "sizeDeviceMin": [
+        301,
+        149
+      ],
+      "sizeDeviceMax": [
+        420,
+        149
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "btn-m/normal/tl.png",
+            "tr": "btn-m/normal/tr.png",
+            "bl": "btn-m/normal/bl.png",
+            "br": "btn-m/normal/br.png",
+            "t": "btn-m/normal/t.png",
+            "b": "btn-m/normal/b.png",
+            "l": "btn-m/normal/l.png",
+            "r": "btn-m/normal/r.png",
+            "c": "btn-m/normal/c.png"
+          },
+          "visualOffsetY": 0
+        },
+        "pressed": {
+          "parts": {
+            "tl": "btn-m/pressed/tl.png",
+            "t": "btn-m/pressed/t.png",
+            "tr": "btn-m/pressed/tr.png",
+            "l": "btn-m/pressed/l.png",
+            "c": "btn-m/pressed/c.png",
+            "r": "btn-m/pressed/r.png",
+            "bl": "btn-m/pressed/bl.png",
+            "b": "btn-m/pressed/b.png",
+            "br": "btn-m/pressed/br.png"
+          },
+          "visualOffsetY": 2
+        },
+        "disabled": {
+          "parts": {
+            "tl": "btn-m/disabled/tl.png",
+            "t": "btn-m/disabled/t.png",
+            "tr": "btn-m/disabled/tr.png",
+            "l": "btn-m/disabled/l.png",
+            "c": "btn-m/disabled/c.png",
+            "r": "btn-m/disabled/r.png",
+            "bl": "btn-m/disabled/bl.png",
+            "b": "btn-m/disabled/b.png",
+            "br": "btn-m/disabled/br.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "tab": {
+      "corner": 26,
+      "border": 12,
+      "contentInsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "sizeDeviceMin": [
+        290,
+        108
+      ],
+      "sizeDeviceMax": [
+        500,
+        120
+      ],
+      "states": {
+        "off": {
+          "parts": {
+            "tl": "tab/off/tl.png",
+            "tr": "tab/off/tr.png",
+            "bl": "tab/off/bl.png",
+            "br": "tab/off/br.png",
+            "t": "tab/off/t.png",
+            "b": "tab/off/b.png",
+            "l": "tab/off/l.png",
+            "r": "tab/off/r.png",
+            "c": "tab/off/c.png"
+          },
+          "visualOffsetY": 0
+        },
+        "on": {
+          "parts": {
+            "tl": "tab/on/tl.png",
+            "tr": "tab/on/tr.png",
+            "bl": "tab/on/bl.png",
+            "br": "tab/on/br.png",
+            "t": "tab/on/t.png",
+            "b": "tab/on/b.png",
+            "l": "tab/on/l.png",
+            "r": "tab/on/r.png",
+            "c": "tab/on/c.png"
+          },
+          "visualOffsetY": -2
+        }
+      }
+    },
+    "bar": {
+      "corner": 27,
+      "border": 12,
+      "contentInsets": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "sizeDeviceMin": [
+        831,
+        117
+      ],
+      "sizeDeviceMax": [
+        1000,
+        117
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "bar/normal/tl.png",
+            "tr": "bar/normal/tr.png",
+            "bl": "bar/normal/bl.png",
+            "br": "bar/normal/br.png",
+            "t": "bar/normal/t.png",
+            "b": "bar/normal/b.png",
+            "l": "bar/normal/l.png",
+            "r": "bar/normal/r.png",
+            "c": "bar/normal/c.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "btn-close": {
+      "sizeDeviceMin": [
+        159,
+        173
+      ],
+      "sizeDeviceMax": [
+        159,
+        173
+      ],
+      "contentInsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "states": {
+        "normal": {
+          "image": "btn-close/normal.png",
+          "visualOffsetY": 0
+        },
+        "pressed": {
+          "image": "btn-close/pressed.png",
+          "visualOffsetY": 2
+        }
+      }
+    },
+    "slot": {
+      "corner": 26,
+      "border": 12,
+      "contentInsets": [
+        26,
+        26,
+        26,
+        26
+      ],
+      "sizeDeviceMin": [
+        249,
+        213
+      ],
+      "sizeDeviceMax": [
+        255,
+        213
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "slot/normal/tl.png",
+            "tr": "slot/normal/tr.png",
+            "bl": "slot/normal/bl.png",
+            "br": "slot/normal/br.png",
+            "t": "slot/normal/t.png",
+            "b": "slot/normal/b.png",
+            "l": "slot/normal/l.png",
+            "r": "slot/normal/r.png",
+            "c": "slot/normal/c.png"
+          },
+          "visualOffsetY": 0
+        },
+        "locked": {
+          "parts": {
+            "tl": "slot/locked/tl.png",
+            "tr": "slot/locked/tr.png",
+            "bl": "slot/locked/bl.png",
+            "br": "slot/locked/br.png",
+            "t": "slot/locked/t.png",
+            "b": "slot/locked/b.png",
+            "l": "slot/locked/l.png",
+            "r": "slot/locked/r.png",
+            "c": "slot/locked/c.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "chip": {
+      "corner": 20,
+      "border": 9,
+      "contentInsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "sizeDeviceMin": [
+        193,
+        83
+      ],
+      "sizeDeviceMax": [
+        250,
+        83
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "chip/normal/tl.png",
+            "tr": "chip/normal/tr.png",
+            "bl": "chip/normal/bl.png",
+            "br": "chip/normal/br.png",
+            "t": "chip/normal/t.png",
+            "b": "chip/normal/b.png",
+            "l": "chip/normal/l.png",
+            "r": "chip/normal/r.png",
+            "c": "chip/normal/c.png"
+          },
+          "visualOffsetY": 0
+        },
+        "gold": {
+          "parts": {
+            "tl": "chip/gold/tl.png",
+            "tr": "chip/gold/tr.png",
+            "bl": "chip/gold/bl.png",
+            "br": "chip/gold/br.png",
+            "t": "chip/gold/t.png",
+            "b": "chip/gold/b.png",
+            "l": "chip/gold/l.png",
+            "r": "chip/gold/r.png",
+            "c": "chip/gold/c.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "nav": {
+      "corner": 31,
+      "border": 17,
+      "contentInsets": [
+        31,
+        31,
+        31,
+        31
+      ],
+      "sizeDeviceMin": [
+        313,
+        205
+      ],
+      "sizeDeviceMax": [
+        313,
+        205
+      ],
+      "states": {
+        "normal": {
+          "parts": {
+            "tl": "nav/normal/tl.png",
+            "tr": "nav/normal/tr.png",
+            "bl": "nav/normal/bl.png",
+            "br": "nav/normal/br.png",
+            "t": "nav/normal/t.png",
+            "b": "nav/normal/b.png",
+            "l": "nav/normal/l.png",
+            "r": "nav/normal/r.png",
+            "c": "nav/normal/c.png"
+          },
+          "visualOffsetY": 0
+        },
+        "on": {
+          "parts": {
+            "tl": "nav/on/tl.png",
+            "tr": "nav/on/tr.png",
+            "bl": "nav/on/bl.png",
+            "br": "nav/on/br.png",
+            "t": "nav/on/t.png",
+            "b": "nav/on/b.png",
+            "l": "nav/on/l.png",
+            "r": "nav/on/r.png",
+            "c": "nav/on/c.png"
+          },
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "help": {
+      "sizeDeviceMin": [
+        99,
+        110
+      ],
+      "sizeDeviceMax": [
+        99,
+        110
+      ],
+      "contentInsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "states": {
+        "normal": {
+          "image": "help/normal.png",
+          "visualOffsetY": 0
+        },
+        "pressed": {
+          "image": "help/pressed.png",
+          "visualOffsetY": 2
+        }
+      }
+    },
+    "header": {
+      "sizeDeviceMin": [
+        1170,
+        195
+      ],
+      "sizeDeviceMax": [
+        1170,
+        195
+      ],
+      "states": {
+        "normal": {
+          "image": "header.png",
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "banner": {
+      "sizeDeviceMin": [
+        1097,
+        252
+      ],
+      "sizeDeviceMax": [
+        1097,
+        252
+      ],
+      "states": {
+        "normal": {
+          "image": "banner.png",
+          "visualOffsetY": 0
+        }
+      }
+    },
+    "floor": {
+      "sizeDeviceMin": [
+        1170,
+        274
+      ],
+      "sizeDeviceMax": [
+        1170,
+        274
+      ],
+      "states": {
+        "normal": {
+          "image": "floor.png",
+          "visualOffsetY": 0
+        }
+      }
+    }
+  },
+  "source": "asset_prompts/ART123/blank-ui.png",
+  "sourceConceptSize": [
+    941,
+    1672
+  ],
+  "sourceDeviceSize": [
+    1170,
+    2079
+  ]
+}
