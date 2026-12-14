@@ -767,11 +767,11 @@
 ],
 "v2/workshop/terminal/t2.png": [
 3,
-75,
+104,
 620,
 480,
 615,
-327
+298
 ],
 "v2/workshop/terminal/t3-lights.png": [
 11,
@@ -781,6 +781,14 @@
 639,
 302
 ],
+"v2/workshop/terminal/t3.png": [
+6,
+35,
+660,
+450,
+649,
+402
+],
 "v2/workshop/terminal/t4-lights.png": [
 40,
 74,
@@ -788,6 +796,14 @@
 400,
 693,
 229
+],
+"v2/workshop/terminal/t4.png": [
+7,
+32,
+750,
+400,
+736,
+361
 ],
 "v2/workshop/terminal/terminal-lights.png": [
 108,
@@ -799,11 +815,11 @@
 ],
 "v2/workshop/terminal/terminal.png": [
 0,
-42,
+79,
 600,
 500,
 600,
-458
+421
 ],
 "v2/workshop/weather/island-s2-no-flag.png": [
 67,
