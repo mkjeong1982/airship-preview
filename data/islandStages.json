@@ -310,7 +310,7 @@
       "interior": "hangar/interior.png",
       "approved": true,
       "bell": "황동 하늘섬 완성! 멋져요~",
-      "layout": { "dockClaw": [804, 258, 200], "orderBoard": [215, 1290], "stationSignK": 0.75,"turrets": [[1045, 1140], [930, 905]], "shieldGen": [215, 1135], "tower": [930, 572], 
+      "layout": { "dockClaw": [792.5, 262, 200], "orderBoard": [215, 1290], "stationSignK": 0.75,"turrets": [[1045, 1140], [930, 905]], "shieldGen": [215, 1135], "tower": [930, 572], 
         "chimneys": [[416, 112, 1], [600, 200, 0.8]],
         "roofBoard": [460, 154], "roofBoardK": 1.2,
         "sockHook": [548, 112],
