@@ -1,0 +1,475 @@
+{
+  "format": "kit-v4",
+  "source": "ART123D sheets A-D + ART123E sheet E + ART123F nav-main sheet",
+  "states": {
+    "tab/on": {
+      "file": "tab/on.png",
+      "size": [
+        330,
+        96
+      ],
+      "bytes": 31292
+    },
+    "tab/off": {
+      "file": "tab/off.png",
+      "size": [
+        330,
+        96
+      ],
+      "bytes": 31774
+    },
+    "cat-btn/on": {
+      "file": "cat-btn/on.png",
+      "size": [
+        315,
+        138
+      ],
+      "bytes": 50159
+    },
+    "cat-btn/off": {
+      "file": "cat-btn/off.png",
+      "size": [
+        315,
+        138
+      ],
+      "bytes": 49804
+    },
+    "filter-btn/on": {
+      "file": "filter-btn/on.png",
+      "size": [
+        315,
+        102
+      ],
+      "bytes": 41066
+    },
+    "filter-btn/off": {
+      "file": "filter-btn/off.png",
+      "size": [
+        315,
+        102
+      ],
+      "bytes": 40625
+    },
+    "chip/normal": {
+      "left": {
+        "file": "chip/normal/l.png",
+        "size": [
+          40,
+          72
+        ],
+        "bytes": 5780
+      },
+      "middle": {
+        "file": "chip/normal/m.png",
+        "size": [
+          171,
+          72
+        ],
+        "bytes": 14818
+      },
+      "right": {
+        "file": "chip/normal/r.png",
+        "size": [
+          40,
+          72
+        ],
+        "bytes": 5991
+      },
+      "endWidth": 40,
+      "baseSize": [
+        251,
+        72
+      ]
+    },
+    "chip/gold": {
+      "left": {
+        "file": "chip/gold/l.png",
+        "size": [
+          40,
+          72
+        ],
+        "bytes": 5397
+      },
+      "middle": {
+        "file": "chip/gold/m.png",
+        "size": [
+          173,
+          72
+        ],
+        "bytes": 12737
+      },
+      "right": {
+        "file": "chip/gold/r.png",
+        "size": [
+          40,
+          72
+        ],
+        "bytes": 5383
+      },
+      "endWidth": 40,
+      "baseSize": [
+        253,
+        72
+      ]
+    },
+    "card/normal": {
+      "file": "card/normal.png",
+      "size": [
+        1080,
+        297
+      ],
+      "bytes": 294956
+    },
+    "card/dim": {
+      "file": "card/dim.png",
+      "size": [
+        1080,
+        297
+      ],
+      "bytes": 241207
+    },
+    "banner/normal": {
+      "left": {
+        "file": "banner/normal/l.png",
+        "size": [
+          48,
+          93
+        ],
+        "bytes": 7591
+      },
+      "middle": {
+        "file": "banner/normal/m.png",
+        "size": [
+          676,
+          93
+        ],
+        "bytes": 60752
+      },
+      "right": {
+        "file": "banner/normal/r.png",
+        "size": [
+          48,
+          93
+        ],
+        "bytes": 7931
+      },
+      "endWidth": 48,
+      "baseSize": [
+        772,
+        93
+      ]
+    },
+    "banner/arrow": {
+      "file": "banner/arrow.png",
+      "size": [
+        96,
+        96
+      ],
+      "bytes": 15509
+    },
+    "slot/normal": {
+      "file": "slot/normal.png",
+      "size": [
+        240,
+        207
+      ],
+      "bytes": 65409
+    },
+    "slot/locked": {
+      "file": "slot/locked.png",
+      "size": [
+        240,
+        207
+      ],
+      "bytes": 64812
+    },
+    "item-slot/normal": {
+      "file": "item-slot/normal.png",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 47755
+    },
+    "btn-gold/normal": {
+      "file": "btn-gold/normal.png",
+      "size": [
+        240,
+        99
+      ],
+      "bytes": 29651
+    },
+    "btn-gold/pressed": {
+      "file": "btn-gold/pressed.png",
+      "size": [
+        240,
+        99
+      ],
+      "bytes": 27122
+    },
+    "btn-gold/disabled": {
+      "file": "btn-gold/disabled.png",
+      "size": [
+        240,
+        99
+      ],
+      "bytes": 13873
+    },
+    "nav/normal": {
+      "file": "nav/normal.png",
+      "size": [
+        330,
+        186
+      ],
+      "bytes": 35447
+    },
+    "nav/on": {
+      "file": "nav/on.png",
+      "size": [
+        330,
+        186
+      ],
+      "bytes": 35557
+    },
+    "help/normal": {
+      "file": "help/normal.png",
+      "size": [
+        96,
+        96
+      ],
+      "bytes": 18822
+    },
+    "help/pressed": {
+      "file": "help/pressed.png",
+      "size": [
+        96,
+        96
+      ],
+      "bytes": 18118
+    },
+    "close/normal": {
+      "file": "close/normal.png",
+      "size": [
+        120,
+        120
+      ],
+      "bytes": 27701
+    },
+    "close/pressed": {
+      "file": "close/pressed.png",
+      "size": [
+        120,
+        120
+      ],
+      "bytes": 26086
+    },
+    "panel/normal": {
+      "tl": {
+        "file": "panel/normal/tl.png",
+        "size": [
+          60,
+          60
+        ],
+        "bytes": 8026
+      },
+      "t": {
+        "file": "panel/normal/t.png",
+        "size": [
+          960,
+          60
+        ],
+        "bytes": 57599
+      },
+      "tr": {
+        "file": "panel/normal/tr.png",
+        "size": [
+          60,
+          60
+        ],
+        "bytes": 8130
+      },
+      "l": {
+        "file": "panel/normal/l.png",
+        "size": [
+          60,
+          413
+        ],
+        "bytes": 27398
+      },
+      "c": {
+        "file": "panel/normal/c.png",
+        "size": [
+          960,
+          413
+        ],
+        "bytes": 403961
+      },
+      "r": {
+        "file": "panel/normal/r.png",
+        "size": [
+          60,
+          413
+        ],
+        "bytes": 27504
+      },
+      "bl": {
+        "file": "panel/normal/bl.png",
+        "size": [
+          60,
+          60
+        ],
+        "bytes": 8076
+      },
+      "b": {
+        "file": "panel/normal/b.png",
+        "size": [
+          960,
+          60
+        ],
+        "bytes": 58852
+      },
+      "br": {
+        "file": "panel/normal/br.png",
+        "size": [
+          60,
+          60
+        ],
+        "bytes": 7944
+      },
+      "cornerSize": 60,
+      "baseSize": [
+        1080,
+        533
+      ]
+    },
+    "nav-main/normal": {
+      "file": "nav-main/normal.png",
+      "size": [
+        342,
+        252
+      ],
+      "bytes": 98392
+    },
+    "nav-main/on": {
+      "file": "nav-main/on.png",
+      "size": [
+        342,
+        252
+      ],
+      "bytes": 99451
+    },
+    "nav-main/pressed": {
+      "file": "nav-main/pressed.png",
+      "size": [
+        342,
+        252
+      ],
+      "bytes": 85062
+    }
+  },
+  "contentInsets": {
+    "tab": [
+      81,
+      15,
+      18,
+      15
+    ],
+    "cat-btn": [
+      46,
+      18,
+      46,
+      18
+    ],
+    "filter-btn": [
+      24,
+      15,
+      24,
+      15
+    ],
+    "chip": [
+      39,
+      12,
+      39,
+      12
+    ],
+    "slot": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "item-slot": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "card": [
+      48,
+      40,
+      48,
+      40
+    ],
+    "btn-gold": [
+      18,
+      12,
+      18,
+      12
+    ],
+    "banner": [
+      42,
+      12,
+      42,
+      12
+    ],
+    "nav": [
+      28,
+      50,
+      28,
+      50
+    ],
+    "panel": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "nav-main": [
+      30,
+      26,
+      30,
+      42
+    ]
+  },
+  "units": "device pixels",
+  "generationCount": 6,
+  "sourceScale": {
+    "tab/on": 0.5288,
+    "tab/off": 0.528,
+    "cat-btn/on": 0.7302,
+    "cat-btn/off": 0.734,
+    "filter-btn/on": 0.4751,
+    "filter-btn/off": 0.4744,
+    "chip/normal": 0.5854,
+    "chip/gold": 0.5902,
+    "card/normal": 0.7703,
+    "banner/normal": 0.637,
+    "banner/arrow": 0.5455,
+    "slot/normal": 0.7901,
+    "slot/locked": 0.7901,
+    "item-slot/normal": 0.8889,
+    "btn-gold/normal": 0.5625,
+    "nav/normal": 0.5585,
+    "nav/on": 0.5585,
+    "help/normal": 0.2588,
+    "close/normal": 0.3235,
+    "panel/normal": 0.7448,
+    "nav-main/normal": 0.5249,
+    "nav-main/on": 0.5237
+  },
+  "pressedVisualOffsetY": 2,
+  "reuse": [
+    "../kit-v3/header.png",
+    "ART123B part glow"
+  ]
+}

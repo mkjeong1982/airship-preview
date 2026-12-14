@@ -13,6 +13,22 @@
     "parts": { "hull_wood": 1, "engine_wood": 1, "lift_wood": 1, "hull_brass": 4, "engine_brass": 4, "lift_brass": 4, "hull_steel": 6, "engine_steel": 6, "lift_steel": 6 },
     "blueprints": { "scout": 1, "freighter": 5 }
   },
+  "_gates": "(UX3B 12/14 · 전부 임시) 기능 해금 = 그 기능을 가르치는 목표 단계(step)가 지금 목표가 되면 열림(레벨만으로 X) · lv = 하한(그 전엔 절대 안 열림) · old = 옛 해금 레벨(옛 저장은 그 레벨까지 열린 것 그대로). 코드 = src/game/gates.ts.",
+  "gates": {
+    "map": {"step": "patrol1", "lv": 3, "old": 3},
+    "econ": {"step": "econ", "lv": 3, "old": 2},
+    "facilities": {"step": "upgrade1", "lv": 3, "old": 3},
+    "patrol": {"step": "patrol1", "lv": 3, "old": 3},
+    "turret": {"step": "turret1", "lv": 4, "old": 4},
+    "raid": {"step": "def1", "lv": 3, "old": 3},
+    "attack": {"step": "raid1", "lv": 5, "old": 5},
+    "shield": {"step": "shield1", "lv": 6, "old": 6},
+    "escort": {"step": "escort", "lv": 3, "old": 3},
+    "arms": {"step": "armMake", "lv": 3, "old": 3},
+    "hunt": {"step": "hunt", "lv": 6, "old": 6},
+    "enhance": {"step": "enh1", "lv": 2, "old": 2},
+    "requests": {"step": "req1", "lv": 5, "old": 5}
+  },
   "features": { "parts": 1, "ads": 3, "facilities": 3, "grades": 4, "stats": 5 },
   "grades": { "common": 1, "fine": 4, "rare": 6 },
   "assembleRatio": 0.4,

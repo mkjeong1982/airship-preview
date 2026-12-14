@@ -1,0 +1,50 @@
+{
+  "storage": {
+    "fileBytes": 1162669,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 36.6,
+    "cardBorderBrightness": 102.9,
+    "difference": 66.3,
+    "generationCount": 1
+  },
+  "forge": {
+    "fileBytes": 1122871,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 38.6,
+    "cardBorderBrightness": 102.9,
+    "difference": 64.3,
+    "generationCount": 1
+  },
+  "chartroom": {
+    "fileBytes": 1129047,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 34.4,
+    "cardBorderBrightness": 102.9,
+    "difference": 68.5,
+    "generationCount": 1
+  },
+  "hangar": {
+    "fileBytes": 1144849,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 37.7,
+    "cardBorderBrightness": 102.9,
+    "difference": 65.2,
+    "generationCount": 1
+  },
+  "market": {
+    "fileBytes": 1118446,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 37.6,
+    "cardBorderBrightness": 102.9,
+    "difference": 65.3,
+    "generationCount": 1
+  },
+  "office": {
+    "fileBytes": 1111868,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 34.0,
+    "cardBorderBrightness": 102.9,
+    "difference": 68.9,
+    "generationCount": 1
+  }
+}

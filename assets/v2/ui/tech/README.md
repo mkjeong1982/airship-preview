@@ -30,3 +30,24 @@ All alpha values are 0 or 255. Loading every node file, including the open
 alias, plus the link sheet costs **221,184 RGBA8 bytes (0.221 MB)**, below the
 0.3 MB limit. `asset_prompts/ART52/tech-nodes-links-390.png` compares the
 three states with existing part icons placed in their openings.
+
+## ART125 설계실 배경
+
+`tech-bg.png`는 내장 이미지 생성 **1회**로 만든 비행선 설계실 배경이다. `kit-v3/header.png`는 화풍 참고로만 사용했다. 생성 원본은 `asset_prompts/ART125/source-generated.png`(907×1733)이며, 최종본은 그림을 다시 그리지 않고 **732×1400 RGB**로 한 번 축소했다. 글자·숫자·노드 그림은 배경에 없다. 중앙 청사진을 낮은 대비로 두고 제도 도구·등불은 가장자리에만 배치했다.
+
+| 항목 | 수치 |
+| --- | ---: |
+| PNG 파일 | 1,301,610B |
+| WebP 파이프라인 산출물(무손실·git 제외) | 1,023,690B |
+| RGBA GPU 비용 | 4,099,200B(약 3.91MiB) |
+| 중앙 배경 평균 밝기 | 57.74 / 255 |
+
+노드 대비는 중앙 `(100,300,632,1080)`의 회색조 평균 밝기 **57.74**와 기존 노드 테의 금색 픽셀 평균을 비교했다. 테 픽셀 조건은 알파 ≥192, `R>1.05G`, `G>1.1B`, `R≥100`, `G≥65`이며 밝기는 `0.2126R+0.7152G+0.0722B`다.
+
+| 기존 노드 테 | 테 평균 밝기 | 배경과 차이 | ≥30 |
+| --- | ---: | ---: | --- |
+| open | 140.11 | **82.37** | 통과 |
+| ready | 133.93 | **76.19** | 통과 |
+| locked | 105.68 | **47.94** | 통과 |
+
+`tasks/review-art125.png`(400×765)는 이 배경 위에 기존 `node-frame*.png`, 아이콘, 게임 글꼴을 얹은 가독성 확인본이다. 이 그림은 창을 열 때만 GPU에 올리고 닫을 때 해제해야 한다. 게임 코드 배선은 UIR-C 작업 범위다.
