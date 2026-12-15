@@ -46,5 +46,13 @@
     "cardBorderBrightness": 102.9,
     "difference": 68.9,
     "generationCount": 1
+  },
+  "celebrate": {
+    "fileBytes": 1105127,
+    "gpuBytes": 4099200,
+    "backgroundBrightness": 31.6,
+    "cardBorderBrightness": 102.9,
+    "difference": 71.3,
+    "generationCount": 1
   }
 }
