@@ -1,147 +1,147 @@
 {
 "v2/chars/v2/bell/angry.png": [
-53,
-58,
-360,
-360,
-267,
-295
-],
-"v2/chars/v2/bell/bow.png": [
-54,
-59,
-360,
-360,
-237,
-294
-],
-"v2/chars/v2/bell/cheer.png": [
-44,
-69,
-360,
-360,
-261,
-270
-],
-"v2/chars/v2/bell/clipboard.png": [
-46,
-69,
-360,
-360,
-257,
-270
-],
-"v2/chars/v2/bell/excited.png": [
 56,
-70,
-360,
-360,
-242,
-270
-],
-"v2/chars/v2/bell/normal.png": [
-56,
-70,
-360,
-360,
-242,
-270
-],
-"v2/chars/v2/bell/panic.png": [
-52,
-71,
-360,
-360,
-256,
-261
-],
-"v2/chars/v2/bell/point.png": [
-46,
-69,
-360,
-360,
-271,
-270
-],
-"v2/chars/v2/bell/pout.png": [
-56,
-70,
-360,
-360,
-242,
-270
-],
-"v2/chars/v2/bell/proud.png": [
-56,
-70,
-360,
-360,
-242,
-270
-],
-"v2/chars/v2/bell/shy.png": [
-56,
-70,
-360,
-360,
-242,
-270
-],
-"v2/chars/v2/bell/sigh.png": [
-51,
-71,
-360,
-360,
-263,
-261
-],
-"v2/chars/v2/bell/sleepy.png": [
-44,
-71,
-360,
-360,
-272,
-261
-],
-"v2/chars/v2/bell/smile.png": [
-54,
-58,
-360,
-360,
-256,
-270
-],
-"v2/chars/v2/bell/surprise.png": [
-54,
-70,
+65,
 360,
 360,
 244,
-270
+280
+],
+"v2/chars/v2/bell/bow.png": [
+68,
+65,
+360,
+360,
+221,
+280
+],
+"v2/chars/v2/bell/cheer.png": [
+46,
+65,
+360,
+360,
+264,
+280
+],
+"v2/chars/v2/bell/clipboard.png": [
+59,
+63,
+360,
+360,
+237,
+285
+],
+"v2/chars/v2/bell/excited.png": [
+61,
+65,
+360,
+360,
+234,
+280
+],
+"v2/chars/v2/bell/normal.png": [
+59,
+63,
+360,
+360,
+238,
+283
+],
+"v2/chars/v2/bell/panic.png": [
+63,
+65,
+360,
+360,
+230,
+280
+],
+"v2/chars/v2/bell/point.png": [
+62,
+65,
+360,
+360,
+233,
+280
+],
+"v2/chars/v2/bell/pout.png": [
+61,
+65,
+360,
+360,
+234,
+280
+],
+"v2/chars/v2/bell/proud.png": [
+64,
+65,
+360,
+360,
+228,
+280
+],
+"v2/chars/v2/bell/shy.png": [
+61,
+65,
+360,
+360,
+234,
+280
+],
+"v2/chars/v2/bell/sigh.png": [
+61,
+65,
+360,
+360,
+235,
+280
+],
+"v2/chars/v2/bell/sleepy.png": [
+66,
+65,
+360,
+360,
+224,
+280
+],
+"v2/chars/v2/bell/smile.png": [
+65,
+65,
+360,
+360,
+227,
+280
+],
+"v2/chars/v2/bell/surprise.png": [
+64,
+65,
+360,
+360,
+228,
+280
 ],
 "v2/chars/v2/bell/teary.png": [
-52,
-58,
+68,
+65,
 360,
 360,
-245,
-295
+221,
+280
 ],
 "v2/chars/v2/bell/think.png": [
-56,
-70,
+61,
+65,
 360,
 360,
-242,
-270
+235,
+280
 ],
 "v2/chars/v2/bell/thumbs.png": [
-46,
-69,
+66,
+65,
 360,
 360,
-261,
-270
+225,
+280
 ],
 "v2/chars/v2/bell/umbrella.png": [
 31,
@@ -152,28 +152,28 @@
 279
 ],
 "v2/chars/v2/bell/whisper.png": [
-57,
-60,
+65,
+65,
 360,
 360,
-246,
-293
+226,
+280
 ],
 "v2/chars/v2/bell/wink.png": [
-56,
-70,
+64,
+65,
 360,
 360,
-242,
-270
+229,
+280
 ],
 "v2/chars/v2/bell/worry.png": [
-54,
-70,
+64,
+65,
 360,
 360,
-244,
-268
+228,
+280
 ],
 "v2/chars/v2/master/normal.png": [
 72,
