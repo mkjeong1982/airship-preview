@@ -14,5 +14,5 @@
     { "who": "bell", "face": "teary", "text": "우리 첫 비행선… 그동안 고마웠어!", "junker": true },
     { "who": "bell", "face": "teary", "text": "비둘기호, 잊지 않을게…", "junker": true }
   ],
-  "dismantle": { "face": "smile", "text": "쓸 만한 건 다 챙겼어요!" }
+  "dismantle": { "face": "smile", "text": "쓸 만한 건 다 건졌어요!" }
 }
