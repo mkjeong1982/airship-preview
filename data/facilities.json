@@ -67,7 +67,7 @@
       {
         "lv": 8,
         "fameToNext": 300,
-        "buildSec": 151200,
+        "buildSec": 108000,
         "buildGold": 6500,
         "buildMats": {
           "wood": 1980,
@@ -78,7 +78,7 @@
       {
         "lv": 9,
         "fameToNext": 450,
-        "buildSec": 216000,
+        "buildSec": 172800,
         "buildGold": 9500,
         "buildMats": {
           "wood": 2280,
