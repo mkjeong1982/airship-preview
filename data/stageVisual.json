@@ -41,7 +41,7 @@
         506,
         359
       ],
-      "boardK": 1
+      "boardK": 1.09
     },
     "2": {
       "pub": {
@@ -127,7 +127,7 @@
         160,
         238
       ],
-      "boardK": 1,
+      "boardK": 1.09,
       "anemo": false,
       "led": false,
       "neonK": 0.85,
