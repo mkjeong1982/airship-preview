@@ -1,6 +1,6 @@
 {
   "offlineCapHours": 8,
-  "supplyTripSec": 600,
+  "supplyTripSec": 1500,
   "supplyFast": {
     "sec": 20,
     "untilLevel": 2
