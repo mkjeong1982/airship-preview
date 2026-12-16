@@ -15,7 +15,6 @@
   },
   "_gates": "(UX3B 12/14 · 전부 임시) 기능 해금 = 그 기능을 가르치는 목표 단계(step)가 지금 목표가 되면 열림(레벨만으로 X) · lv = 하한(그 전엔 절대 안 열림) · old = 옛 해금 레벨(옛 저장은 그 레벨까지 열린 것 그대로). 코드 = src/game/gates.ts.",
   "gates": {
-    "map": {"step": "patrol1", "lv": 3, "old": 3},
     "econ": {"step": "econ", "lv": 3, "old": 2},
     "facilities": {"step": "upgrade1", "lv": 3, "old": 3},
     "patrol": {"step": "patrol1", "lv": 3, "old": 3},
