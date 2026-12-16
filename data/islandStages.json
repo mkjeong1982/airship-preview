@@ -472,6 +472,8 @@
         "docks": [[1030, 720], [1000, 955], [965, 1080], [965, 820]],
         "_docks": "(FIX-ART98-WIRE) ART98 도크 3 = 아래 데크(Lv8) · 도크 4 = dock-pad 겹침(Lv10)",
         "dockPad": { "rel": "workshop/docks/dock-pad.png", "at": [785, 700], "k": 0.75, "dock": 4 },
+        "pubTagDy": -64,
+        "_pubTagDy": "(FIX-DOCK4-SIGN 임시) 주점·숙소 이름표 = 건물 아래에서 64 위 — 아래 자리 = 주문 게시판·터미널 짐 숫자판과 겹쳐 이름표 피하기가 흔들림",
         "hangar": {
           "dark": [442, 544, 658, 573],
           "zone": [
