@@ -37,13 +37,16 @@ ART97 예외: `time.png`와 `help.png`는 **96×96** 기기 px이다(이전 48×
 | `stat-defense.png` | 리벳 방패, 방어력 |
 | `stat-cargo.png` | 상자 더미, 적재량 |
 | `stat-speed.png` | 프로펠러와 바람 선, 속도 |
-| `mat-windwood.png` | 연두빛 휜 나무와 바람 결, 바람나무 |
-| `mat-cloudsilk.png` | 구름 무늬가 있는 흰·하늘색 비단 두루마리, 구름비단 |
-| `mat-embercore.png` | 안쪽 불꽃 결이 있는 주황·붉은 돌 핵, 화염핵 |
-| `mat-wood.png` | 밧줄로 묶은 통나무 2개의 단면·나이테, 기본 목재 |
-| `mat-metal.png` | 리벳 각인이 있는 은회색 직육면체 주괴 2개, 기본 금속 |
-| `mat-mana.png` | 여러 갈래의 푸른 결정, 기본 마력석 |
+| `mat-windwood.png` | 초록 바람결 나무 토막, 바람나무 |
+| `mat-cloudsilk.png` | 구름 무늬가 있는 하늘색 비단 두루마리, 구름비단 |
+| `mat-embercore.png` | 안쪽 불씨가 빛나는 붉은 돌 핵, 화염핵 |
+| `mat-wood.png` | 밧줄로 묶은 통나무 3개의 단면·나이테, 기본 목재 |
+| `mat-metal.png` | 은회색 주괴 더미, 기본 금속 |
+| `mat-mana.png` | 푸른 단일 결정, 기본 마력석 |
 | `mat-food.png` | 빵·소시지·사과가 든 상자, 식량 |
+| `mat-cloudore.png` | 하늘색 거친 광석, 구름 광석 |
+| `mat-skyapple.png` | 붉은 사과와 초록 잎, 하늘 사과 |
+| `mat-shinyfeather.png` | 은빛·하늘빛 깃털, 반짝 깃털 |
 | `morale-happy.png` | 웃는 선원 얼굴, 신남 |
 | `morale-ok.png` | 담담한 선원 얼굴, 보통 |
 | `morale-grumpy.png` | 찡그린 선원 얼굴과 김, 불만 |
@@ -54,6 +57,10 @@ ART97 예외: `time.png`와 `help.png`는 **96×96** 기기 px이다(이전 48×
 ## ART82 — 기본 재료 가독성
 
 기존 목재는 32 기기 px에서 사다리, 금속은 회색 덩어리처럼 보여 같은 144×144 캔버스에서 다시 그렸다. 목재는 큰 원형 단면 두 개와 나이테·밧줄, 금속은 직선 모서리·윗면 하이라이트·리벳이 있는 주괴 두 개다. 마력석·바람나무·구름비단·화염핵·식량은 32px에서 형태와 색으로 구분되어 유지했다. 두 파일의 RGBA8 GPU 비용은 각각 82,944B, 합계 **165,888B**로 이전과 같다. `asset_prompts/ART82/build_mat_icons.py`가 새 원본·WebP와 32px HUD 확인본 `asset_prompts/ART82/mat-icons-proof-400.png`를 만든다. ART28 스크립트로 전체를 재생성할 때는 ART82 스크립트를 마지막에 실행한다.
+
+## ART139 — 기본·특산 재료 10종 화풍 통일
+
+ART135 귀한 재료 승인본과 같은 조명·외곽선으로 기본 4종·특산 6종을 다시 제작했다. 144×144 캔버스는 유지하고 물건만 그려 등급 테를 붙이지 않았다. `asset_prompts/ART139/source/`의 확정 시트 2장과 `build.py`가 원본이며, 이전 ART82 그림보다 우선한다. 실제 기본·특산 재료 창과 제작 창의 확인본은 `tasks/review-art139.png`에 있다. 10종 RGBA8 GPU 비용은 829,440바이트다.
 
 ## ART107 — 방어전 명령
 
