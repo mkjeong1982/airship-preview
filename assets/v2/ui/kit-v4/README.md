@@ -6,7 +6,7 @@
 
 - `kit-v4.json`의 `states`에서 상태별 PNG 경로와 픽셀 크기를 읽는다. 단위는 DPR 3 기준 **기기 px**다.
 - `contentInsets` 순서는 `[왼쪽, 위, 오른쪽, 아래]`다. 글자·아이콘은 코드에서 이 안에 얹는다.
-- `chip/{normal,gold}`와 `banner/normal`은 `l/m/r`을 이용한다. 양끝은 `endWidth`를 유지하고 가운데만 가로로 늘린다.
+- `chip/{normal,gold,on}`과 `banner/normal`은 `l/m/r`을 이용한다. 양끝은 `endWidth`를 유지하고 가운데만 가로로 늘린다. `chip/on`은 ART137B 그림이며 코드 연결은 별도 작업이다.
 - `panel/normal`은 `tl/t/tr/l/c/r/bl/b/br` 9조각이다. `cornerSize=60`을 고정하고 가운데·직선 테두리만 늘린다.
 - (12/15 사용자 불채택 — 하단 제작·주문·상점은 지금 그림 유지 · 파일 삭제, 원본 커밋 94e50276) ~~하단 제작·주문·상점에는 `nav-main/{normal,on,pressed}.png`(342×252, 논리 114×84)를 쓴다. 기존 `nav`(330×186)는 하단 3단추에 쓰지 않는다. 아이콘·글자는 코드에서 얹는다.
 - `pressedVisualOffsetY=2`는 눌린 상태 그림 안에 이미 반영됐다. 화면에 추가로 2px 이동하지 않는다.
@@ -32,6 +32,10 @@
 ART123E에서 `card`, `cat-btn`, `filter-btn`, `nav`의 **안쪽 작은 테두리**를 모두 제거한 새 그림으로 교체했다. 카드의 부품 그림과 단추, 버튼의 아이콘·글자는 나무 면에 코드가 직접 얹는다. `nav`는 330×186 캔버스에 투명 여백을 둔다. `tasks/review-art123e.png`에서 교체 전후를 비교할 수 있다.
 
 ART123F의 `nav-main`은 현재 게임 하단 버튼의 9조각 알파 윤곽을 그대로 썼다. `normal`·`on`의 윤곽 차이는 0px이며, `pressed`는 같은 그림을 어둡게 하고 아래로 2px 옮겼다. `tasks/review-art123f.png`는 실제 공방 화면 하단 캡처와 새 단추에 같은 아이콘·글자를 얹은 비교다.
+
+## ART137B — 선택 상태 유리
+
+12/19 승인된 `cat-btn/on.png`의 남청·청록 유리 화풍을 필터·탭·3조각 탭·칩·부품 칸·9조각 카드의 on 그림으로 확장했다. 새 그림 원본·재현 방법·실제 화면 확인은 `asset_prompts/ART137B/README.md`와 `tasks/review-art137b.png`를 본다. 글자·아이콘은 그림에 없다. 새 칩·칸·카드의 실제 연결과 회색 코드 판 제거는 코딩 작업이다.
 
 ## card9 · tab3 (PM 12/15 21:5x — 결정론 자르기, 새 그림 0)
 - `card9/{normal,dim}/{tl,t,tr,l,c,r,bl,b,br}.png` = `card/{normal,dim}.png`(1080×297)을 모서리 **36 기기 px**로 9조각 — 원래 크기로 다시 붙이면 원본과 픽셀 같음. 테두리 변(t·b·l·r)·가운데(c)는 늘려서 씀(나무결 늘어남 허용).
