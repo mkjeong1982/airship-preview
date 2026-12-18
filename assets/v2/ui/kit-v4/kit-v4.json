@@ -340,6 +340,120 @@
         1080,
         533
       ]
+    },
+    "slot/on": {
+      "file": "slot/on.png",
+      "size": [
+        240,
+        207
+      ],
+      "bytes": 58234
+    },
+    "chip/on": {
+      "left": {
+        "file": "chip/on/l.png",
+        "size": [
+          40,
+          72
+        ],
+        "bytes": 5368
+      },
+      "middle": {
+        "file": "chip/on/m.png",
+        "size": [
+          171,
+          72
+        ],
+        "bytes": 13795
+      },
+      "right": {
+        "file": "chip/on/r.png",
+        "size": [
+          40,
+          72
+        ],
+        "bytes": 5692
+      },
+      "endWidth": 40,
+      "baseSize": [
+        251,
+        72
+      ]
+    },
+    "card9/on": {
+      "tl": {
+        "file": "card9/on/tl.png",
+        "size": [
+          36,
+          36
+        ],
+        "bytes": 336
+      },
+      "t": {
+        "file": "card9/on/t.png",
+        "size": [
+          1008,
+          36
+        ],
+        "bytes": 8585
+      },
+      "tr": {
+        "file": "card9/on/tr.png",
+        "size": [
+          36,
+          36
+        ],
+        "bytes": 356
+      },
+      "l": {
+        "file": "card9/on/l.png",
+        "size": [
+          36,
+          225
+        ],
+        "bytes": 12398
+      },
+      "c": {
+        "file": "card9/on/c.png",
+        "size": [
+          1008,
+          225
+        ],
+        "bytes": 210786
+      },
+      "r": {
+        "file": "card9/on/r.png",
+        "size": [
+          36,
+          225
+        ],
+        "bytes": 12248
+      },
+      "bl": {
+        "file": "card9/on/bl.png",
+        "size": [
+          36,
+          36
+        ],
+        "bytes": 303
+      },
+      "b": {
+        "file": "card9/on/b.png",
+        "size": [
+          1008,
+          36
+        ],
+        "bytes": 6971
+      },
+      "br": {
+        "file": "card9/on/br.png",
+        "size": [
+          36,
+          36
+        ],
+        "bytes": 311
+      },
+      "cornerSize": 36
     }
   },
   "contentInsets": {
