@@ -368,7 +368,7 @@
           "stationSign": [493, 278],
           "gear-1": [510, 295],
           "ledClock": [262, 385],
-          "gear-2": [392, 767],
+          "gear-2": null,
           "crane-hook": [-37, 1015],
           "lights-night": [
             0,
