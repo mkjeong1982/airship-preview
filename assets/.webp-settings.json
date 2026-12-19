@@ -1103,6 +1103,8 @@
 "v2/ui/tech/node-frame.png": "lossless|src35dda4afc9d1",
 "v2/ui/tech/tech-bg.png": "lossless|src5ec0b0ff19c4",
 "v2/ui/term-gauge-v2/fill-amber.png": "lossless|src3827e2b45fa9",
+"v2/ui/term-gauge-v2/fill-green.png": "lossless|srcbd1ce0edd1e2",
+"v2/ui/term-gauge-v2/fill-red.png": "lossless|srce185c630df52",
 "v2/ui/term-gauge-v2/frame.png": "lossless|srca8748e92b684",
 "v2/ui/term-gauge.png": "lossless|src11e2bb7c8c7e",
 "v2/ui/timer/badge-ad.png": "lossless|src390873e75dc4",
