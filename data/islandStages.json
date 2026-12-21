@@ -271,12 +271,6 @@
             840
           ]
         ],
-        "partsShop": [
-          85,
-          620,
-          350,
-          880
-        ],
         "supplyBoard": [-368, 609],
         "supplyBoardScale": 0.58,
         "terminal": { "at": [-398, 529], "k": 0.76 },
