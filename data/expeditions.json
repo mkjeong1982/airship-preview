@@ -31,7 +31,7 @@
     {
       "id": "canyon",
       "name": "구름 협곡",
-      "unlockLevel": 5,
+      "unlockLevel": 3,
       "kind": "gather",
       "minutes": {
         "scout": 40,
