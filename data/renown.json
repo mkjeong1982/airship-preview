@@ -197,7 +197,7 @@
       {"id": "lv7", "g": "fight", "k": "lv", "n": 7, "mul": 0.8, "crystal": 10, "how": ["levelup", "deliver", "order"]},
       {"id": "steel", "g": "grow", "k": "ev:craft_steel", "n": 1, "mul": 0.15, "how": ["craft"]},
       {"id": "enh1", "g": "grow", "k": "enh", "n": 1, "mul": 0.15, "how": ["enhance", "berth0", "hangar"]},
-      {"id": "turretG2", "g": "grow", "k": "turretG", "n": 11, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]},
+      {"id": "turretG2", "g": "grow", "k": "turretG", "n": 6, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]},
       {"id": "dest1", "g": "grow", "k": "cls:destroyer", "n": 1, "mul": 0.15, "how": ["craftTab_assemble", "craft"]},
       {"id": "mix3", "g": "grow", "k": "defMix", "n": 3, "mul": 0.15, "how": ["raidAuto", "side_raid"]},
       {"id": "lv8", "g": "grow", "k": "lv", "n": 8, "mul": 0.8, "crystal": 15, "how": ["levelup", "deliver", "order"]},
@@ -217,7 +217,7 @@
       {"id": "turret3", "g": "end", "k": "turret", "n": 3, "mul": 0.15, "how": ["turretBuild_2", "turretBase_2"]},
       {"id": "shield2", "g": "end", "k": "shield", "n": 2, "mul": 0.15, "how": ["shieldBuild", "shieldGen"]},
       {"id": "def5", "g": "end", "k": "defN", "n": 5, "mul": 0.15, "how": ["raidAuto", "side_raid"]},
-      {"id": "turretG3", "g": "end", "k": "turretG", "n": 16, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]}
+      {"id": "turretG3", "g": "end", "k": "turretG", "n": 11, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]}
     ]
   }
 }

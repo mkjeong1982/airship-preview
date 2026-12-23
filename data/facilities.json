@@ -457,7 +457,7 @@
           "def": 20,
           "hp": 300,
           "power": 16,
-          "cost": 200,
+          "cost": 120,
           "mats": {
             "wood": 60,
             "metal": 50
@@ -474,12 +474,12 @@
           "def": 23,
           "hp": 340,
           "power": 18,
-          "cost": 220,
+          "cost": 130,
           "mats": {
             "wood": 70,
             "metal": 60
           },
-          "buildSec": 120
+          "buildSec": 60
         },
         {
           "g": 3,
@@ -491,12 +491,12 @@
           "def": 26,
           "hp": 380,
           "power": 20,
-          "cost": 250,
+          "cost": 150,
           "mats": {
             "wood": 80,
             "metal": 60
           },
-          "buildSec": 300
+          "buildSec": 120
         },
         {
           "g": 4,
@@ -508,12 +508,12 @@
           "def": 29,
           "hp": 420,
           "power": 22,
-          "cost": 280,
+          "cost": 170,
           "mats": {
             "wood": 80,
             "metal": 70
           },
-          "buildSec": 600
+          "buildSec": 120
         },
         {
           "g": 5,
@@ -525,12 +525,12 @@
           "def": 31,
           "hp": 460,
           "power": 24,
-          "cost": 310,
+          "cost": 190,
           "mats": {
             "wood": 90,
             "metal": 80
           },
-          "buildSec": 900
+          "buildSec": 180
         },
         {
           "g": 6,
@@ -542,7 +542,7 @@
           "def": 34,
           "hp": 500,
           "power": 26,
-          "cost": 500,
+          "cost": 300,
           "mats": {
             "wood": 150,
             "metal": 120
@@ -559,13 +559,12 @@
           "def": 37,
           "hp": 540,
           "power": 28,
-          "cost": 560,
+          "cost": 340,
           "mats": {
             "wood": 170,
-            "metal": 140,
-            "mana": 30
+            "metal": 140
           },
-          "buildSec": 1200
+          "buildSec": 240
         },
         {
           "g": 8,
@@ -577,13 +576,12 @@
           "def": 39,
           "hp": 580,
           "power": 30,
-          "cost": 630,
+          "cost": 380,
           "mats": {
             "wood": 190,
-            "metal": 160,
-            "mana": 30
+            "metal": 160
           },
-          "buildSec": 1500
+          "buildSec": 240
         },
         {
           "g": 9,
@@ -595,13 +593,12 @@
           "def": 42,
           "hp": 620,
           "power": 32,
-          "cost": 710,
+          "cost": 430,
           "mats": {
             "wood": 210,
-            "metal": 180,
-            "mana": 35
+            "metal": 180
           },
-          "buildSec": 1800
+          "buildSec": 300
         },
         {
           "g": 10,
@@ -613,13 +610,12 @@
           "def": 45,
           "hp": 660,
           "power": 34,
-          "cost": 800,
+          "cost": 480,
           "mats": {
             "wood": 240,
-            "metal": 200,
-            "mana": 40
+            "metal": 200
           },
-          "buildSec": 2100
+          "buildSec": 300
         },
         {
           "g": 11,
@@ -653,7 +649,7 @@
             "metal": 360,
             "mana": 70
           },
-          "buildSec": 2400
+          "buildSec": 360
         },
         {
           "g": 13,
@@ -670,7 +666,7 @@
             "metal": 400,
             "mana": 80
           },
-          "buildSec": 2700
+          "buildSec": 420
         },
         {
           "g": 14,
@@ -687,7 +683,7 @@
             "metal": 450,
             "mana": 90
           },
-          "buildSec": 3000
+          "buildSec": 420
         },
         {
           "g": 15,
@@ -704,7 +700,7 @@
             "metal": 500,
             "mana": 100
           },
-          "buildSec": 3300
+          "buildSec": 420
         },
         {
           "g": 16,
@@ -742,7 +738,7 @@
             "titanium": 4,
             "whaleBone": 1
           },
-          "buildSec": 3600
+          "buildSec": 480
         },
         {
           "g": 18,
@@ -762,7 +758,7 @@
           "rare": {
             "titanium": 3
           },
-          "buildSec": 3900
+          "buildSec": 540
         },
         {
           "g": 19,
@@ -784,7 +780,7 @@
             "skyAlloy": 2,
             "captainTeeth": 1
           },
-          "buildSec": 4200
+          "buildSec": 540
         },
         {
           "g": 20,
@@ -801,7 +797,7 @@
             "metal": 1260,
             "mana": 250
           },
-          "buildSec": 4800
+          "buildSec": 600
         }
       ],
       "fams": [
@@ -831,7 +827,30 @@
         }
       ],
       "_ladder": "(DEF-LADDER 12/23 사용자 \"작은 총알이 나가는 타워에서 나중엔 레이져\" · \"일단은 &단계만\" · 전부 임시) 포탑 = 계열 4(소총 Lv1 → 대포 Lv3 → 에너지포 Lv6 → 레이저 Lv8) × 단계 5 = g 1~20(사다리 순) · 계열 1단계 = 진화(비용 ×1.6 · 앞 계열 5단계보다 셈) · 저장 = g + 계열·단계(f·st — 단계 수를 늘려도 계열·단계로 다시 찾음) · 공사 시간 = buildSec × progression.timeCurve.build(그 단계 레벨) · 수치 = src/dev/defLadder.test.ts 측정(레벨 맞춤 최고 포탑·방어막 승률 70% 안팎) · lines(옛 계열 고르기) 안 씀",
-      "siegeK": [[1, 1], [6, 1.15], [8, 1.6], [9, 1.8], [10, 1.9]], "_siegeK": "(DEF-LADDER · 임시) 섬 공격(siegeAuto) 때 상대 포탑 체력·공격·방어 배율 [단계 레벨부터, 배율] — 사다리는 침공(섬 화면) 기준이라 함대가 큰 공방에선 약함 → 옛 공격 승률(28~38%)에 맞춤 · src/game/attack.test.ts", "oldG": {
+      "siegeK": [
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          1.15
+        ],
+        [
+          8,
+          1.6
+        ],
+        [
+          9,
+          1.8
+        ],
+        [
+          10,
+          1.9
+        ]
+      ],
+      "_siegeK": "(DEF-LADDER · 임시) 섬 공격(siegeAuto) 때 상대 포탑 체력·공격·방어 배율 [단계 레벨부터, 배율] — 사다리는 침공(섬 화면) 기준이라 함대가 큰 공방에선 약함 → 옛 공격 승률(28~38%)에 맞춤 · src/game/attack.test.ts",
+      "oldG": {
         "1": 1,
         "2": 11,
         "3": 16,
@@ -855,8 +874,7 @@
           "cost": 750,
           "mats": {
             "wood": 110,
-            "metal": 110,
-            "mana": 20
+            "metal": 110
           },
           "buildSec": 1800,
           "dome": {
@@ -874,8 +892,7 @@
           "cost": 1500,
           "mats": {
             "wood": 220,
-            "metal": 220,
-            "mana": 45
+            "metal": 220
           },
           "buildSec": 3600,
           "dome": {
