@@ -162,6 +162,7 @@
         "crystal": 5
       }
     ],
+    "_chainDefLv1": "(DEF-LV1-START 12/23) 포탑 최대 3 → 마지막 단계 turret4(포탑 4개) 뺌 — 사슬 끝이라 옛 저장 위치 그대로(그 단계에 있던 저장 = 사슬 끝). turret1 = 시작 포탑으로 이미 끝남(그 단계가 오면 바로 넘어감).",
     "_chain": "(UX3B 12/14) 묶음 = 장르 하나(≤6단계): 기초(Lv1~2) → 순찰 입문(Lv3 — 섬 노선은 치안 30 이상이라 순찰이 먼저: 초록섬 기본 70 × 0.3 = 21) → 노선·터미널(Lv3) → 선원(Lv4) → 방어·침공(Lv5) → 섬 대전·토벌·호위(Lv6) → 강화·새 배(Lv7) → 전술(Lv8) → 꼭대기(Lv9) → 전설(Lv10). 뺀 단계(기능은 그대로): parts3, assemble1, deliver3, brass, replay. 기능 해금 = progression.json gates(그 기능을 가르치는 단계가 지금 목표가 되면 열림 · 레벨은 하한). 옛 저장 위치는 id 로 이전(goals2 migrateChain · CHAIN_V3). k = 조건 종류(ev:카운터 · lv · built · crewN · seatN · crewLv · freighter · routeN · routeMax · renown · patrolN · escortN · armed · enh · newType · morale · cls:<함종> · defN · defMix · turret · turretG · shield), n = 목표 값, mul = 골드(24시간 순수입 × mul, 바닥 minGold × 레벨), crystal = 별조각(lv 단계), how = [어떻게?] 안내 대상(깊은 것 먼저 — 배 만들기 목표는 howPath 단계 경로). 표 md_docs/GOALS2-CHAIN.md(전부 임시).",
     "chain": [
       {"id": "built2", "g": "basic", "k": "built", "n": 2, "mul": 0.15, "how": ["dock", "craft"]},
@@ -216,8 +217,7 @@
       {"id": "turret3", "g": "end", "k": "turret", "n": 3, "mul": 0.15, "how": ["turretBuild_2", "turretBase_2"]},
       {"id": "shield2", "g": "end", "k": "shield", "n": 2, "mul": 0.15, "how": ["shieldBuild", "shieldGen"]},
       {"id": "def5", "g": "end", "k": "defN", "n": 5, "mul": 0.15, "how": ["raidAuto", "side_raid"]},
-      {"id": "turretG3", "g": "end", "k": "turretG", "n": 3, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]},
-      {"id": "turret4", "g": "end", "k": "turret", "n": 4, "mul": 0.15, "how": ["turretBuild_3", "turretBase_3"]}
+      {"id": "turretG3", "g": "end", "k": "turretG", "n": 3, "mul": 0.15, "how": ["turretBuild_0", "turretBase_0"]}
     ]
   }
 }
