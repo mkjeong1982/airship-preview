@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | H03 | `goal-block` | 540×60 | `workshopHud.ts:343` 목표 막힘 줄. 현재 논리 약 180×20에 1/3배. 9-slice 모서리 좌/우 30px·상/하 18px, 가운데만 늘림. |
 | H04 | `bubble-world`, `bubble-world-tail` | 330×90, 42×33 | `speechBubble.ts:23-30`. 말풍선은 최대 논리 110px 폭에 1/3배, 9-slice 좌/우 24px·상/하 18px. 꼬리는 현재 `tailX` 위치에 따로 이동(1/3배). |
-| H05 | `bubble-bell`, `bubble-bell-tail` | 360×120, 42×33 | `bellBlock.ts:38-41`. 판 크기를 현재 `bw×bh`에 맞춰 9-slice 좌/우 36px·상/하 24px, 꼬리 기준은 현재 `ty`. 그림과 글자는 별도 객체. |
+| H05 | `bubble-bell` | 360×120 | `bellBlock.ts`. 판 크기를 현재 `bw×bh`에 맞춰 9-slice 좌/우 36px·상/하 24px. 그림과 글자는 별도 객체. 꼬리(`bubble-bell-tail`)는 UX-BUBBLE-NO-TAIL(12/23)에서 삭제. |
 | H06 | `bubble-client` | 360×120 | `craftView.ts:296-300`. 고객 말 상자 `w×h`, 9-slice 좌/우 36px·상/하 24px. 현재 코드에는 꼬리가 없으므로 추가하지 않는다. |
 | H10 | `scroll-rail`, `scroll-thumb` | 12×96, 12×72 | `uiKit.ts:83-88`. 1/3배로 논리 폭 4px. 높이 가변 9-slice 좌/우 3px·상/하 12px. `scrollThumb()`이 계산한 y/h를 그대로 사용. |
 
