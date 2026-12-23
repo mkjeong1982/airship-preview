@@ -32,6 +32,8 @@
   "features": { "parts": 1, "ads": 3, "facilities": 3, "grades": 4, "stats": 5 },
   "grades": { "common": 1, "fine": 4, "rare": 6 },
   "assembleRatio": 0.4,
+  "_timeCurve": "(BAL-TIME-MID 12/23 임시) 레벨별 시간 배율 — [레벨, 배율] 그 레벨부터. build = 시설 강화 공사(목표 단계의 requiresWorkshop · 하늘섬 레벨업 공사는 이미 대장장이 이상이라 X · 포탑·방어막은 DEF-LADDER가 이 곡선으로) · craft = 부품·무장 제작(해금 레벨 — 조립 시간은 부품 합 × assembleRatio라 같이 늚). 대장장이: 중반 부품 제작은 이미 우리가 김(Lv4~5 60~78분 vs 대장장이 13분) → craft 는 Lv6부터. 표 md_docs/qa/bal-time-mid-1223.md",
+  "timeCurve": { "build": [[1, 1], [4, 1.25], [5, 1.5], [6, 1.75], [7, 2], [8, 2.25], [9, 2.5], [10, 2.75]], "craft": [[1, 1], [6, 1.25], [7, 1.5], [8, 1.75], [9, 2]] },
   "sortie": { "outMs": 700, "backMs": 700 },
   "guides": [
     { "id": "grades", "level": 4, "target": "craft", "text": "황동 입고! 가끔 ★고급도 나와요", "face": "surprise" },
