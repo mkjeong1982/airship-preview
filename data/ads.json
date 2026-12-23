@@ -1,5 +1,5 @@
 {
-  "dailyLimit": 20,
+  "dailyLimit": 25,
   "speedup": { "label": "광고 보고 남은 시간 절반", "remainMul": 0.5, "minRemainingSec": 60, "longSec": 7200, "longCut": 0.45, "longMaxSaveSec": 43200, "longMaxUses": 3, "_note": "BUILD2 대장장이 규칙(작업당 1회, 남은 1분 넘을 때) + (TIME2 임시) 남은 2시간 넘는 작업 = 1회 −45%(최대 12시간) 작업당 3회 — 브리프 안 −25%·6시간은 봇 이득 8.7%라 올림(7시드 중앙값 17.4%)" },
   "resources": { "label": "광고 보고 자원 받기", "minutesOfProduction": 15 },
   "double": { "dailyLimit": 10, "capHours": 2, "gap": { "offerMin": 15, "noMin": 30, "adMin": 10, "minDayPct": 0.03 }, "_gap": "UX-AD2X-COOLDOWN 12/23 임시 — 2배 제안 간격(분): 제안 뒤 offerMin · [닫기](말상자 탭으로 닫음 = 거절) noMin · 광고 보고 받음 adMin · 받은 양(골드 환산) < 하루 수익(시간당 x 24) x minDayPct = 제안 X · 접속 첫 받기 = 최소량만 넘으면 간격 무시", "_cap": "BALANCE2-AD-DOUBLE 임시 — 2배 추가분 상한 = 지금 시간당 수입(골드 환산) x capHours · 패스·광고 제거도 같은 하루 한도·상한(0 = 상한 없음)", "_note": "SHOP1 임시 — 결과 [광고 보고 2배](노선 정산·파견/순찰 귀항·주문 납품·보급 비행선 귀항) 하루 한도, 자원·바로 완성 광고와 따로 셈" },
