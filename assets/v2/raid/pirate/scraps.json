@@ -1,0 +1,130 @@
+{
+  "sheet": "raid/pirate/scraps.png",
+  "width": 560,
+  "height": 240,
+  "frameWidth": 140,
+  "frameHeight": 120,
+  "coordinateUnit": "source pixels, top-left origin",
+  "items": [
+    {
+      "name": "broken-propeller",
+      "x": 0,
+      "y": 0,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "torn-balloon-cloth",
+      "x": 140,
+      "y": 0,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "riveted-hull-plate",
+      "x": 280,
+      "y": 0,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "gears-and-pipes",
+      "x": 420,
+      "y": 0,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "toppled-crate",
+      "x": 0,
+      "y": 120,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "tilted-barrel",
+      "x": 140,
+      "y": 120,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "coin-sack",
+      "x": 280,
+      "y": 120,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    {
+      "name": "broken-lantern-rope",
+      "x": 420,
+      "y": 120,
+      "w": 140,
+      "h": 120,
+      "origin": {
+        "x": 70,
+        "y": 120
+      },
+      "originNormalized": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  ]
+}
