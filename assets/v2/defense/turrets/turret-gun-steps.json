@@ -1,0 +1,157 @@
+{
+  "frameWidth": 216,
+  "frameHeight": 216,
+  "coordinateUnit": "frame pixels, top-left origin",
+  "steps": [
+    {
+      "step": 1,
+      "muzzle": {
+        "x": 177,
+        "y": 35
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 2,
+      "muzzle": {
+        "x": 186,
+        "y": 37
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 3,
+      "muzzle": {
+        "x": 190,
+        "y": 39
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 4,
+      "muzzle": {
+        "x": 199,
+        "y": 39
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 5,
+      "muzzle": {
+        "x": 194,
+        "y": 53
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 6,
+      "muzzle": {
+        "x": 197,
+        "y": 53
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 7,
+      "muzzle": {
+        "x": 200,
+        "y": 56
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 8,
+      "muzzle": {
+        "x": 201,
+        "y": 59
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 9,
+      "muzzle": {
+        "x": 206,
+        "y": 61
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    },
+    {
+      "step": 10,
+      "muzzle": {
+        "x": 206,
+        "y": 64
+      },
+      "origin": {
+        "x": 85,
+        "y": 194.4
+      },
+      "originNormalized": {
+        "x": 0.393519,
+        "y": 0.9
+      }
+    }
+  ]
+}
