@@ -17,11 +17,1139 @@
       },
       "headPivot": {
         "x": 57,
+        "y": 116
+      },
+      "barrelPivot": {
+        "x": 53,
+        "y": 66
+      },
+      "pedestalRegion": {
+        "x": 0,
+        "y": 116,
+        "width": 128,
+        "height": 12
+      },
+      "idleFrames": [
+        0,
+        7
+      ],
+      "fireFrames": [
+        8,
+        15
+      ],
+      "fps": {
+        "idle": 8,
+        "fire": 20
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "phase": "idle",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 1,
+          "phase": "idle",
+          "yawDegrees": 45,
+          "muzzles": [
+            {
+              "x": 55,
+              "y": 67,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 2,
+          "phase": "idle",
+          "yawDegrees": 90,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 67,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 3,
+          "phase": "idle",
+          "yawDegrees": 135,
+          "muzzles": [
+            {
+              "x": 58,
+              "y": 67,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 4,
+          "phase": "idle",
+          "yawDegrees": 180,
+          "muzzles": [
+            {
+              "x": 60,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 5,
+          "phase": "idle",
+          "yawDegrees": 225,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 67,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 6,
+          "phase": "idle",
+          "yawDegrees": 270,
+          "muzzles": [
+            {
+              "x": 57,
+              "y": 67,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 7,
+          "phase": "idle",
+          "yawDegrees": 315,
+          "muzzles": [
+            {
+              "x": 57,
+              "y": 67,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 8,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 9,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 10,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 11,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 12,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 13,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 14,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 66
+          }
+        },
+        {
+          "frame": 15,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 66,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "sheet": "defense/turrets/energy-2.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "origin": {
+        "x": 57,
+        "y": 124
+      },
+      "originNormalized": {
+        "x": 0.4453125,
+        "y": 0.96875
+      },
+      "headPivot": {
+        "x": 57,
+        "y": 115
+      },
+      "barrelPivot": {
+        "x": 52,
+        "y": 59
+      },
+      "pedestalRegion": {
+        "x": 0,
+        "y": 115,
+        "width": 128,
+        "height": 13
+      },
+      "idleFrames": [
+        0,
+        7
+      ],
+      "fireFrames": [
+        8,
+        15
+      ],
+      "fps": {
+        "idle": 8,
+        "fire": 20
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "phase": "idle",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 1,
+          "phase": "idle",
+          "yawDegrees": 45,
+          "muzzles": [
+            {
+              "x": 54,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 2,
+          "phase": "idle",
+          "yawDegrees": 90,
+          "muzzles": [
+            {
+              "x": 57,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 3,
+          "phase": "idle",
+          "yawDegrees": 135,
+          "muzzles": [
+            {
+              "x": 61,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 4,
+          "phase": "idle",
+          "yawDegrees": 180,
+          "muzzles": [
+            {
+              "x": 59,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 5,
+          "phase": "idle",
+          "yawDegrees": 225,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 6,
+          "phase": "idle",
+          "yawDegrees": 270,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 7,
+          "phase": "idle",
+          "yawDegrees": 315,
+          "muzzles": [
+            {
+              "x": 58,
+              "y": 60,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 8,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 9,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 10,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 11,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 12,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 13,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 14,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 59
+          }
+        },
+        {
+          "frame": 15,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 59,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "sheet": "defense/turrets/energy-3.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "origin": {
+        "x": 57,
+        "y": 124
+      },
+      "originNormalized": {
+        "x": 0.4453125,
+        "y": 0.96875
+      },
+      "headPivot": {
+        "x": 57,
+        "y": 114
+      },
+      "barrelPivot": {
+        "x": 52,
+        "y": 51
+      },
+      "pedestalRegion": {
+        "x": 0,
+        "y": 114,
+        "width": 128,
+        "height": 14
+      },
+      "idleFrames": [
+        0,
+        7
+      ],
+      "fireFrames": [
+        8,
+        15
+      ],
+      "fps": {
+        "idle": 8,
+        "fire": 20
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "phase": "idle",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 1,
+          "phase": "idle",
+          "yawDegrees": 45,
+          "muzzles": [
+            {
+              "x": 54,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 2,
+          "phase": "idle",
+          "yawDegrees": 90,
+          "muzzles": [
+            {
+              "x": 58,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 3,
+          "phase": "idle",
+          "yawDegrees": 135,
+          "muzzles": [
+            {
+              "x": 60,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 4,
+          "phase": "idle",
+          "yawDegrees": 180,
+          "muzzles": [
+            {
+              "x": 59,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 5,
+          "phase": "idle",
+          "yawDegrees": 225,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 50,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 6,
+          "phase": "idle",
+          "yawDegrees": 270,
+          "muzzles": [
+            {
+              "x": 57,
+              "y": 50,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 7,
+          "phase": "idle",
+          "yawDegrees": 315,
+          "muzzles": [
+            {
+              "x": 57,
+              "y": 50,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 8,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 9,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 10,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 11,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 12,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 13,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 14,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 51
+          }
+        },
+        {
+          "frame": 15,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 52,
+              "y": 51,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "sheet": "defense/turrets/energy-4.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "origin": {
+        "x": 57,
+        "y": 124
+      },
+      "originNormalized": {
+        "x": 0.4453125,
+        "y": 0.96875
+      },
+      "headPivot": {
+        "x": 57,
+        "y": 113
+      },
+      "barrelPivot": {
+        "x": 53,
+        "y": 42
+      },
+      "pedestalRegion": {
+        "x": 0,
+        "y": 113,
+        "width": 128,
+        "height": 15
+      },
+      "idleFrames": [
+        0,
+        7
+      ],
+      "fireFrames": [
+        8,
+        15
+      ],
+      "fps": {
+        "idle": 8,
+        "fire": 20
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "phase": "idle",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 1,
+          "phase": "idle",
+          "yawDegrees": 45,
+          "muzzles": [
+            {
+              "x": 54,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 2,
+          "phase": "idle",
+          "yawDegrees": 90,
+          "muzzles": [
+            {
+              "x": 57,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 3,
+          "phase": "idle",
+          "yawDegrees": 135,
+          "muzzles": [
+            {
+              "x": 59,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 4,
+          "phase": "idle",
+          "yawDegrees": 180,
+          "muzzles": [
+            {
+              "x": 61,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 5,
+          "phase": "idle",
+          "yawDegrees": 225,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 6,
+          "phase": "idle",
+          "yawDegrees": 270,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 7,
+          "phase": "idle",
+          "yawDegrees": 315,
+          "muzzles": [
+            {
+              "x": 56,
+              "y": 43,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        },
+        {
+          "frame": 8,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 9,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 10,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 11,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 12,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [
+            0
+          ],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 13,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 14,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
+          "frame": 15,
+          "phase": "fire",
+          "yawDegrees": 0,
+          "muzzles": [
+            {
+              "x": 53,
+              "y": 42,
+              "visible": true
+            }
+          ],
+          "flashMuzzles": []
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "sheet": "defense/turrets/energy-5.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "origin": {
+        "x": 57,
+        "y": 124
+      },
+      "originNormalized": {
+        "x": 0.4453125,
+        "y": 0.96875
+      },
+      "headPivot": {
+        "x": 57,
         "y": 112
       },
       "barrelPivot": {
-        "x": 78,
-        "y": 81
+        "x": 52,
+        "y": 35
       },
       "pedestalRegion": {
         "x": 0,
@@ -48,8 +1176,8 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 111,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
@@ -61,8 +1189,8 @@
           "yawDegrees": 45,
           "muzzles": [
             {
-              "x": 87,
-              "y": 81,
+              "x": 53,
+              "y": 35,
               "visible": true
             }
           ],
@@ -75,7 +1203,7 @@
           "muzzles": [
             {
               "x": 57,
-              "y": 81,
+              "y": 36,
               "visible": true
             }
           ],
@@ -87,8 +1215,8 @@
           "yawDegrees": 135,
           "muzzles": [
             {
-              "x": 27,
-              "y": 81,
+              "x": 59,
+              "y": 36,
               "visible": true
             }
           ],
@@ -100,8 +1228,8 @@
           "yawDegrees": 180,
           "muzzles": [
             {
-              "x": 3,
-              "y": 81,
+              "x": 60,
+              "y": 36,
               "visible": true
             }
           ],
@@ -113,9 +1241,9 @@
           "yawDegrees": 225,
           "muzzles": [
             {
-              "x": 57,
-              "y": 81,
-              "visible": false
+              "x": 54,
+              "y": 36,
+              "visible": true
             }
           ],
           "flashMuzzles": []
@@ -127,8 +1255,8 @@
           "muzzles": [
             {
               "x": 57,
-              "y": 81,
-              "visible": false
+              "y": 36,
+              "visible": true
             }
           ],
           "flashMuzzles": []
@@ -139,9 +1267,9 @@
           "yawDegrees": 315,
           "muzzles": [
             {
-              "x": 57,
-              "y": 81,
-              "visible": false
+              "x": 58,
+              "y": 36,
+              "visible": true
             }
           ],
           "flashMuzzles": []
@@ -152,12 +1280,16 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 111,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
-          "flashMuzzles": []
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 9,
@@ -165,12 +1297,16 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 111,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
-          "flashMuzzles": []
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 10,
@@ -178,12 +1314,16 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 111,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
-          "flashMuzzles": []
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 11,
@@ -191,14 +1331,18 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 108,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
           "flashMuzzles": [
             0
-          ]
+          ],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 12,
@@ -206,14 +1350,18 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 105,
-              "y": 82,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
           "flashMuzzles": [
             0
-          ]
+          ],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 13,
@@ -221,12 +1369,16 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 109,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
-          "flashMuzzles": []
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 14,
@@ -234,12 +1386,16 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 112,
-              "y": 81,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
-          "flashMuzzles": []
+          "flashMuzzles": [],
+          "effectCenter": {
+            "x": 52,
+            "y": 35
+          }
         },
         {
           "frame": 15,
@@ -247,1024 +1403,8 @@
           "yawDegrees": 0,
           "muzzles": [
             {
-              "x": 111,
-              "y": 81,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        }
-      ]
-    },
-    {
-      "step": 2,
-      "sheet": "defense/turrets/energy-2.png",
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "origin": {
-        "x": 57,
-        "y": 124
-      },
-      "originNormalized": {
-        "x": 0.4453125,
-        "y": 0.96875
-      },
-      "headPivot": {
-        "x": 57,
-        "y": 108
-      },
-      "barrelPivot": {
-        "x": 75,
-        "y": 80
-      },
-      "pedestalRegion": {
-        "x": 0,
-        "y": 108,
-        "width": 128,
-        "height": 20
-      },
-      "idleFrames": [
-        0,
-        7
-      ],
-      "fireFrames": [
-        8,
-        15
-      ],
-      "fps": {
-        "idle": 8,
-        "fire": 20
-      },
-      "frames": [
-        {
-          "frame": 0,
-          "phase": "idle",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 1,
-          "phase": "idle",
-          "yawDegrees": 45,
-          "muzzles": [
-            {
-              "x": 90,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 2,
-          "phase": "idle",
-          "yawDegrees": 90,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 3,
-          "phase": "idle",
-          "yawDegrees": 135,
-          "muzzles": [
-            {
-              "x": 24,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 4,
-          "phase": "idle",
-          "yawDegrees": 180,
-          "muzzles": [
-            {
-              "x": -3,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 5,
-          "phase": "idle",
-          "yawDegrees": 225,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 80,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 6,
-          "phase": "idle",
-          "yawDegrees": 270,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 80,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 7,
-          "phase": "idle",
-          "yawDegrees": 315,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 80,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 8,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 9,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 10,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 11,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 12,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 111,
-              "y": 81,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 13,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 115,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 14,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 118,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 15,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 80,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        }
-      ]
-    },
-    {
-      "step": 3,
-      "sheet": "defense/turrets/energy-3.png",
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "origin": {
-        "x": 57,
-        "y": 124
-      },
-      "originNormalized": {
-        "x": 0.4453125,
-        "y": 0.96875
-      },
-      "headPivot": {
-        "x": 57,
-        "y": 108
-      },
-      "barrelPivot": {
-        "x": 70,
-        "y": 72
-      },
-      "pedestalRegion": {
-        "x": 0,
-        "y": 108,
-        "width": 128,
-        "height": 20
-      },
-      "idleFrames": [
-        0,
-        7
-      ],
-      "fireFrames": [
-        8,
-        15
-      ],
-      "fps": {
-        "idle": 8,
-        "fire": 20
-      },
-      "frames": [
-        {
-          "frame": 0,
-          "phase": "idle",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 1,
-          "phase": "idle",
-          "yawDegrees": 45,
-          "muzzles": [
-            {
-              "x": 88,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 2,
-          "phase": "idle",
-          "yawDegrees": 90,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 3,
-          "phase": "idle",
-          "yawDegrees": 135,
-          "muzzles": [
-            {
-              "x": 26,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 4,
-          "phase": "idle",
-          "yawDegrees": 180,
-          "muzzles": [
-            {
-              "x": 0,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 5,
-          "phase": "idle",
-          "yawDegrees": 225,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 72,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 6,
-          "phase": "idle",
-          "yawDegrees": 270,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 72,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 7,
-          "phase": "idle",
-          "yawDegrees": 315,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 72,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 8,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 9,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 10,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 11,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 111,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 12,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 108,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 13,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 112,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 14,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 115,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 15,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 72,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        }
-      ]
-    },
-    {
-      "step": 4,
-      "sheet": "defense/turrets/energy-4.png",
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "origin": {
-        "x": 57,
-        "y": 124
-      },
-      "originNormalized": {
-        "x": 0.4453125,
-        "y": 0.96875
-      },
-      "headPivot": {
-        "x": 57,
-        "y": 107
-      },
-      "barrelPivot": {
-        "x": 69,
-        "y": 73
-      },
-      "pedestalRegion": {
-        "x": 0,
-        "y": 107,
-        "width": 128,
-        "height": 21
-      },
-      "idleFrames": [
-        0,
-        7
-      ],
-      "fireFrames": [
-        8,
-        15
-      ],
-      "fps": {
-        "idle": 8,
-        "fire": 20
-      },
-      "frames": [
-        {
-          "frame": 0,
-          "phase": "idle",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 120,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 1,
-          "phase": "idle",
-          "yawDegrees": 45,
-          "muzzles": [
-            {
-              "x": 92,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 2,
-          "phase": "idle",
-          "yawDegrees": 90,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 3,
-          "phase": "idle",
-          "yawDegrees": 135,
-          "muzzles": [
-            {
-              "x": 22,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 4,
-          "phase": "idle",
-          "yawDegrees": 180,
-          "muzzles": [
-            {
-              "x": -6,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 5,
-          "phase": "idle",
-          "yawDegrees": 225,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 73,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 6,
-          "phase": "idle",
-          "yawDegrees": 270,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 73,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 7,
-          "phase": "idle",
-          "yawDegrees": 315,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 73,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 8,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 120,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 9,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 120,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 10,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 120,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 11,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 12,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 114,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 13,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 118,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 14,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 121,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 15,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 120,
-              "y": 73,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        }
-      ]
-    },
-    {
-      "step": 5,
-      "sheet": "defense/turrets/energy-5.png",
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "origin": {
-        "x": 57,
-        "y": 124
-      },
-      "originNormalized": {
-        "x": 0.4453125,
-        "y": 0.96875
-      },
-      "headPivot": {
-        "x": 57,
-        "y": 107
-      },
-      "barrelPivot": {
-        "x": 75,
-        "y": 74
-      },
-      "pedestalRegion": {
-        "x": 0,
-        "y": 107,
-        "width": 128,
-        "height": 21
-      },
-      "idleFrames": [
-        0,
-        7
-      ],
-      "fireFrames": [
-        8,
-        15
-      ],
-      "fps": {
-        "idle": 8,
-        "fire": 20
-      },
-      "frames": [
-        {
-          "frame": 0,
-          "phase": "idle",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 119,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 1,
-          "phase": "idle",
-          "yawDegrees": 45,
-          "muzzles": [
-            {
-              "x": 91,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 2,
-          "phase": "idle",
-          "yawDegrees": 90,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 3,
-          "phase": "idle",
-          "yawDegrees": 135,
-          "muzzles": [
-            {
-              "x": 23,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 4,
-          "phase": "idle",
-          "yawDegrees": 180,
-          "muzzles": [
-            {
-              "x": -5,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 5,
-          "phase": "idle",
-          "yawDegrees": 225,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 74,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 6,
-          "phase": "idle",
-          "yawDegrees": 270,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 74,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 7,
-          "phase": "idle",
-          "yawDegrees": 315,
-          "muzzles": [
-            {
-              "x": 57,
-              "y": 74,
-              "visible": false
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 8,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 119,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 9,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 119,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 10,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 119,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 11,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 116,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 12,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 113,
-              "y": 75,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": [
-            0
-          ]
-        },
-        {
-          "frame": 13,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 117,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 14,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 120,
-              "y": 74,
-              "visible": true
-            }
-          ],
-          "flashMuzzles": []
-        },
-        {
-          "frame": 15,
-          "phase": "fire",
-          "yawDegrees": 0,
-          "muzzles": [
-            {
-              "x": 119,
-              "y": 74,
+              "x": 52,
+              "y": 35,
               "visible": true
             }
           ],
