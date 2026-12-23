@@ -36,7 +36,7 @@
         "lv": 5,
         "fameToNext": 160,
         "buildSec": 20400,
-        "buildGold": 2000,
+        "buildGold": 9000,
         "buildMats": {
           "wood": 1260,
           "metal": 990
@@ -46,7 +46,7 @@
         "lv": 6,
         "fameToNext": 120,
         "buildSec": 37800,
-        "buildGold": 2800,
+        "buildGold": 12000,
         "buildMats": {
           "wood": 1260,
           "metal": 990,
@@ -57,7 +57,7 @@
         "lv": 7,
         "fameToNext": 200,
         "buildSec": 75600,
-        "buildGold": 4500,
+        "buildGold": 17000,
         "buildMats": {
           "wood": 1620,
           "metal": 1260,
@@ -68,7 +68,7 @@
         "lv": 8,
         "fameToNext": 300,
         "buildSec": 108000,
-        "buildGold": 6500,
+        "buildGold": 21000,
         "buildMats": {
           "wood": 1980,
           "metal": 1620,
@@ -79,7 +79,7 @@
         "lv": 9,
         "fameToNext": 450,
         "buildSec": 172800,
-        "buildGold": 9500,
+        "buildGold": 28500,
         "buildMats": {
           "wood": 2280,
           "metal": 1860,
@@ -508,7 +508,7 @@
           "def": 29,
           "hp": 420,
           "power": 22,
-          "cost": 170,
+          "cost": 260,
           "mats": {
             "wood": 80,
             "metal": 70
@@ -525,7 +525,7 @@
           "def": 31,
           "hp": 460,
           "power": 24,
-          "cost": 190,
+          "cost": 280,
           "mats": {
             "wood": 90,
             "metal": 80
@@ -542,7 +542,7 @@
           "def": 34,
           "hp": 500,
           "power": 26,
-          "cost": 300,
+          "cost": 450,
           "mats": {
             "wood": 150,
             "metal": 120
@@ -559,7 +559,7 @@
           "def": 37,
           "hp": 540,
           "power": 28,
-          "cost": 340,
+          "cost": 510,
           "mats": {
             "wood": 170,
             "metal": 140
@@ -576,7 +576,7 @@
           "def": 39,
           "hp": 580,
           "power": 30,
-          "cost": 380,
+          "cost": 570,
           "mats": {
             "wood": 190,
             "metal": 160
@@ -593,7 +593,7 @@
           "def": 42,
           "hp": 620,
           "power": 32,
-          "cost": 430,
+          "cost": 640,
           "mats": {
             "wood": 210,
             "metal": 180
@@ -610,7 +610,7 @@
           "def": 45,
           "hp": 660,
           "power": 34,
-          "cost": 480,
+          "cost": 720,
           "mats": {
             "wood": 240,
             "metal": 200
@@ -627,7 +627,7 @@
           "def": 48,
           "hp": 700,
           "power": 36,
-          "cost": 1280,
+          "cost": 1920,
           "mats": {
             "metal": 320,
             "mana": 65
@@ -644,7 +644,7 @@
           "def": 50,
           "hp": 740,
           "power": 38,
-          "cost": 1430,
+          "cost": 2140,
           "mats": {
             "metal": 360,
             "mana": 70
@@ -661,7 +661,7 @@
           "def": 53,
           "hp": 780,
           "power": 41,
-          "cost": 1600,
+          "cost": 2400,
           "mats": {
             "metal": 400,
             "mana": 80
@@ -678,7 +678,7 @@
           "def": 56,
           "hp": 820,
           "power": 43,
-          "cost": 1790,
+          "cost": 2680,
           "mats": {
             "metal": 450,
             "mana": 90
@@ -695,7 +695,7 @@
           "def": 58,
           "hp": 860,
           "power": 45,
-          "cost": 2000,
+          "cost": 3000,
           "mats": {
             "metal": 500,
             "mana": 100
@@ -712,7 +712,7 @@
           "def": 61,
           "hp": 900,
           "power": 47,
-          "cost": 3200,
+          "cost": 4800,
           "mats": {
             "metal": 800,
             "mana": 160
@@ -729,7 +729,7 @@
           "def": 64,
           "hp": 940,
           "power": 49,
-          "cost": 3580,
+          "cost": 5370,
           "mats": {
             "metal": 900,
             "mana": 180
@@ -750,7 +750,7 @@
           "def": 67,
           "hp": 980,
           "power": 51,
-          "cost": 4010,
+          "cost": 6020,
           "mats": {
             "metal": 1000,
             "mana": 200
@@ -770,7 +770,7 @@
           "def": 69,
           "hp": 1020,
           "power": 53,
-          "cost": 4490,
+          "cost": 6740,
           "mats": {
             "metal": 1120,
             "mana": 225
@@ -792,7 +792,7 @@
           "def": 71,
           "hp": 1050,
           "power": 55,
-          "cost": 5030,
+          "cost": 7540,
           "mats": {
             "metal": 1260,
             "mana": 250
@@ -889,7 +889,7 @@
           "requiresWorkshop": 4,
           "cap": 250,
           "power": 41,
-          "cost": 1500,
+          "cost": 2250,
           "mats": {
             "wood": 220,
             "metal": 220
@@ -907,7 +907,7 @@
           "requiresWorkshop": 6,
           "cap": 600,
           "power": 64,
-          "cost": 2500,
+          "cost": 3750,
           "mats": {
             "metal": 380,
             "mana": 75
@@ -925,7 +925,7 @@
           "requiresWorkshop": 7,
           "cap": 1100,
           "power": 86,
-          "cost": 3500,
+          "cost": 5250,
           "mats": {
             "metal": 520,
             "mana": 105
@@ -946,7 +946,7 @@
           "requiresWorkshop": 9,
           "cap": 1800,
           "power": 110,
-          "cost": 4500,
+          "cost": 6750,
           "mats": {
             "metal": 680,
             "mana": 135
@@ -968,7 +968,7 @@
           "requiresWorkshop": 10,
           "cap": 2800,
           "power": 138,
-          "cost": 6000,
+          "cost": 9000,
           "mats": {
             "metal": 900,
             "mana": 180
