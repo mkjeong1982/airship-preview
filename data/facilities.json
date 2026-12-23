@@ -449,109 +449,396 @@
       "grades": [
         {
           "g": 1,
-          "name": "나무 포탑",
+          "fam": "gun",
+          "st": 1,
+          "name": "소총 1단계",
           "lv": 1,
-          "atk": 60,
-          "def": 40,
-          "hp": 600,
-          "power": 31,
-          "cost": 800,
+          "atk": 30,
+          "def": 20,
+          "hp": 300,
+          "power": 16,
+          "cost": 200,
           "mats": {
-            "wood": 300,
-            "metal": 200
+            "wood": 60,
+            "metal": 50
+          },
+          "buildSec": 0
+        },
+        {
+          "g": 2,
+          "fam": "gun",
+          "st": 2,
+          "name": "소총 2단계",
+          "lv": 1,
+          "atk": 34,
+          "def": 23,
+          "hp": 340,
+          "power": 18,
+          "cost": 220,
+          "mats": {
+            "wood": 70,
+            "metal": 60
+          },
+          "buildSec": 120
+        },
+        {
+          "g": 3,
+          "fam": "gun",
+          "st": 3,
+          "name": "소총 3단계",
+          "lv": 2,
+          "atk": 38,
+          "def": 26,
+          "hp": 380,
+          "power": 20,
+          "cost": 250,
+          "mats": {
+            "wood": 80,
+            "metal": 60
+          },
+          "buildSec": 300
+        },
+        {
+          "g": 4,
+          "fam": "gun",
+          "st": 4,
+          "name": "소총 4단계",
+          "lv": 2,
+          "atk": 42,
+          "def": 29,
+          "hp": 420,
+          "power": 22,
+          "cost": 280,
+          "mats": {
+            "wood": 80,
+            "metal": 70
+          },
+          "buildSec": 600
+        },
+        {
+          "g": 5,
+          "fam": "gun",
+          "st": 5,
+          "name": "소총 5단계",
+          "lv": 3,
+          "atk": 46,
+          "def": 31,
+          "hp": 460,
+          "power": 24,
+          "cost": 310,
+          "mats": {
+            "wood": 90,
+            "metal": 80
+          },
+          "buildSec": 900
+        },
+        {
+          "g": 6,
+          "fam": "cannon",
+          "st": 1,
+          "name": "대포 1단계",
+          "lv": 3,
+          "atk": 50,
+          "def": 34,
+          "hp": 500,
+          "power": 26,
+          "cost": 500,
+          "mats": {
+            "wood": 150,
+            "metal": 120
           },
           "buildSec": 1800
         },
         {
-          "g": 2,
-          "name": "황동 포탑",
-          "lv": 6,
-          "atk": 120,
-          "def": 85,
-          "hp": 1150,
-          "power": 80,
-          "cost": 2000,
+          "g": 7,
+          "fam": "cannon",
+          "st": 2,
+          "name": "대포 2단계",
+          "lv": 4,
+          "atk": 54,
+          "def": 37,
+          "hp": 540,
+          "power": 28,
+          "cost": 560,
           "mats": {
-            "wood": 400,
-            "metal": 500,
+            "wood": 170,
+            "metal": 140,
+            "mana": 30
+          },
+          "buildSec": 1200
+        },
+        {
+          "g": 8,
+          "fam": "cannon",
+          "st": 3,
+          "name": "대포 3단계",
+          "lv": 4,
+          "atk": 58,
+          "def": 39,
+          "hp": 580,
+          "power": 30,
+          "cost": 630,
+          "mats": {
+            "wood": 190,
+            "metal": 160,
+            "mana": 30
+          },
+          "buildSec": 1500
+        },
+        {
+          "g": 9,
+          "fam": "cannon",
+          "st": 4,
+          "name": "대포 4단계",
+          "lv": 5,
+          "atk": 62,
+          "def": 42,
+          "hp": 620,
+          "power": 32,
+          "cost": 710,
+          "mats": {
+            "wood": 210,
+            "metal": 180,
+            "mana": 35
+          },
+          "buildSec": 1800
+        },
+        {
+          "g": 10,
+          "fam": "cannon",
+          "st": 5,
+          "name": "대포 5단계",
+          "lv": 5,
+          "atk": 66,
+          "def": 45,
+          "hp": 660,
+          "power": 34,
+          "cost": 800,
+          "mats": {
+            "wood": 240,
+            "metal": 200,
+            "mana": 40
+          },
+          "buildSec": 2100
+        },
+        {
+          "g": 11,
+          "fam": "energy",
+          "st": 1,
+          "name": "에너지포 1단계",
+          "lv": 6,
+          "atk": 70,
+          "def": 48,
+          "hp": 700,
+          "power": 36,
+          "cost": 1280,
+          "mats": {
+            "metal": 320,
+            "mana": 65
+          },
+          "buildSec": 3000
+        },
+        {
+          "g": 12,
+          "fam": "energy",
+          "st": 2,
+          "name": "에너지포 2단계",
+          "lv": 6,
+          "atk": 74,
+          "def": 50,
+          "hp": 740,
+          "power": 38,
+          "cost": 1430,
+          "mats": {
+            "metal": 360,
+            "mana": 70
+          },
+          "buildSec": 2400
+        },
+        {
+          "g": 13,
+          "fam": "energy",
+          "st": 3,
+          "name": "에너지포 3단계",
+          "lv": 7,
+          "atk": 78,
+          "def": 53,
+          "hp": 780,
+          "power": 41,
+          "cost": 1600,
+          "mats": {
+            "metal": 400,
             "mana": 80
           },
-          "buildSec": 7200
+          "buildSec": 2700
         },
         {
-          "g": 3,
-          "name": "강철 포탑",
+          "g": 14,
+          "fam": "energy",
+          "st": 4,
+          "name": "에너지포 4단계",
+          "lv": 7,
+          "atk": 82,
+          "def": 56,
+          "hp": 820,
+          "power": 43,
+          "cost": 1790,
+          "mats": {
+            "metal": 450,
+            "mana": 90
+          },
+          "buildSec": 3000
+        },
+        {
+          "g": 15,
+          "fam": "energy",
+          "st": 5,
+          "name": "에너지포 5단계",
+          "lv": 7,
+          "atk": 86,
+          "def": 58,
+          "hp": 860,
+          "power": 45,
+          "cost": 2000,
+          "mats": {
+            "metal": 500,
+            "mana": 100
+          },
+          "buildSec": 3300
+        },
+        {
+          "g": 16,
+          "fam": "laser",
+          "st": 1,
+          "name": "레이저 1단계",
           "lv": 8,
-          "atk": 230,
-          "def": 170,
-          "hp": 2200,
-          "power": 98,
-          "cost": 4000,
+          "atk": 90,
+          "def": 61,
+          "hp": 900,
+          "power": 47,
+          "cost": 3200,
+          "mats": {
+            "metal": 800,
+            "mana": 160
+          },
+          "buildSec": 4200
+        },
+        {
+          "g": 17,
+          "fam": "laser",
+          "st": 2,
+          "name": "레이저 2단계",
+          "lv": 8,
+          "atk": 94,
+          "def": 64,
+          "hp": 940,
+          "power": 49,
+          "cost": 3580,
           "mats": {
             "metal": 900,
-            "mana": 200
-          },
-          "buildSec": 21600
-        },
-        {
-          "g": 4,
-          "name": "티타늄 포탑",
-          "lv": 9,
-          "atk": 280,
-          "def": 205,
-          "hp": 2650,
-          "power": 125,
-          "cost": 6000,
-          "mats": {
-            "metal": 1100,
-            "mana": 260
+            "mana": 180
           },
           "rare": {
             "titanium": 4,
             "whaleBone": 1
           },
-          "buildSec": 28800
+          "buildSec": 3600
         },
         {
-          "g": 5,
-          "name": "하늘 합금 포탑",
-          "lv": 10,
-          "atk": 330,
-          "def": 240,
-          "hp": 3100,
-          "power": 153,
-          "cost": 8000,
+          "g": 18,
+          "fam": "laser",
+          "st": 3,
+          "name": "레이저 3단계",
+          "lv": 9,
+          "atk": 98,
+          "def": 67,
+          "hp": 980,
+          "power": 51,
+          "cost": 4010,
           "mats": {
-            "metal": 1300,
-            "mana": 320
+            "metal": 1000,
+            "mana": 200
           },
           "rare": {
-            "skyAlloy": 3,
             "titanium": 3
           },
-          "buildSec": 36000
+          "buildSec": 3900
         },
         {
-          "g": 6,
-          "name": "별철 포탑",
-          "lv": 10,
-          "atk": 390,
-          "def": 285,
-          "hp": 3700,
-          "power": 205,
-          "cost": 11000,
+          "g": 19,
+          "fam": "laser",
+          "st": 4,
+          "name": "레이저 4단계",
+          "lv": 9,
+          "atk": 102,
+          "def": 69,
+          "hp": 1020,
+          "power": 53,
+          "cost": 4490,
           "mats": {
-            "metal": 1600,
-            "mana": 400
+            "metal": 1120,
+            "mana": 225
           },
           "rare": {
             "starIron": 1,
             "skyAlloy": 2,
             "captainTeeth": 1
           },
-          "buildSec": 43200
+          "buildSec": 4200
+        },
+        {
+          "g": 20,
+          "fam": "laser",
+          "st": 5,
+          "name": "레이저 5단계",
+          "lv": 10,
+          "atk": 105,
+          "def": 71,
+          "hp": 1050,
+          "power": 55,
+          "cost": 5030,
+          "mats": {
+            "metal": 1260,
+            "mana": 250
+          },
+          "buildSec": 4800
         }
-      ]
+      ],
+      "fams": [
+        {
+          "id": "gun",
+          "name": "소총",
+          "lv": 1,
+          "shot": "작은 총알을 빠르게 쏴요"
+        },
+        {
+          "id": "cannon",
+          "name": "대포",
+          "lv": 3,
+          "shot": "대포알을 쾅쾅 쏴요"
+        },
+        {
+          "id": "energy",
+          "name": "에너지포",
+          "lv": 6,
+          "shot": "빛 탄을 날려요"
+        },
+        {
+          "id": "laser",
+          "name": "레이저",
+          "lv": 8,
+          "shot": "레이저로 꿰뚫어요"
+        }
+      ],
+      "_ladder": "(DEF-LADDER 12/23 사용자 \"작은 총알이 나가는 타워에서 나중엔 레이져\" · \"일단은 &단계만\" · 전부 임시) 포탑 = 계열 4(소총 Lv1 → 대포 Lv3 → 에너지포 Lv6 → 레이저 Lv8) × 단계 5 = g 1~20(사다리 순) · 계열 1단계 = 진화(비용 ×1.6 · 앞 계열 5단계보다 셈) · 저장 = g + 계열·단계(f·st — 단계 수를 늘려도 계열·단계로 다시 찾음) · 공사 시간 = buildSec × progression.timeCurve.build(그 단계 레벨) · 수치 = src/dev/defLadder.test.ts 측정(레벨 맞춤 최고 포탑·방어막 승률 70% 안팎) · lines(옛 계열 고르기) 안 씀",
+      "siegeK": [[1, 1], [6, 1.15], [8, 1.6], [9, 1.8], [10, 1.9]], "_siegeK": "(DEF-LADDER · 임시) 섬 공격(siegeAuto) 때 상대 포탑 체력·공격·방어 배율 [단계 레벨부터, 배율] — 사다리는 침공(섬 화면) 기준이라 함대가 큰 공방에선 약함 → 옛 공격 승률(28~38%)에 맞춤 · src/game/attack.test.ts", "oldG": {
+        "1": 1,
+        "2": 11,
+        "3": 16,
+        "4": 18,
+        "5": 19,
+        "6": 20
+      }
     },
     "shield": {
       "name": "방어막 발전기",
@@ -561,89 +848,127 @@
       "levels": [
         {
           "lv": 1,
+          "name": "얇은 막",
           "requiresWorkshop": 2,
-          "cap": 800,
-          "power": 50,
-          "cost": 2500,
+          "cap": 60,
+          "power": 20,
+          "cost": 750,
           "mats": {
-            "wood": 400,
-            "metal": 400,
-            "mana": 100
+            "wood": 110,
+            "metal": 110,
+            "mana": 20
           },
-          "buildSec": 7200
+          "buildSec": 1800,
+          "dome": {
+            "tint": "#BFE8FF",
+            "alpha": 0.55,
+            "flicker": 1
+          }
         },
         {
           "lv": 2,
-          "requiresWorkshop": 8,
-          "cap": 2500,
-          "power": 90,
-          "cost": 4500,
+          "name": "천 방어막",
+          "requiresWorkshop": 4,
+          "cap": 250,
+          "power": 41,
+          "cost": 1500,
           "mats": {
-            "metal": 800,
-            "mana": 220
+            "wood": 220,
+            "metal": 220,
+            "mana": 45
           },
-          "buildSec": 21600
+          "buildSec": 3600,
+          "dome": {
+            "tint": "#D8F2FF",
+            "alpha": 0.6,
+            "flicker": 0.7
+          }
         },
         {
           "lv": 3,
-          "requiresWorkshop": 9,
-          "cap": 4000,
-          "power": 130,
-          "cost": 6500,
+          "name": "황동 그물막",
+          "requiresWorkshop": 6,
+          "cap": 600,
+          "power": 64,
+          "cost": 2500,
           "mats": {
-            "metal": 1000,
-            "mana": 280
+            "metal": 380,
+            "mana": 75
           },
-          "buildSec": 28800
+          "buildSec": 5400,
+          "dome": {
+            "tint": "#FFD98A",
+            "alpha": 0.65,
+            "flicker": 0.5
+          }
         },
         {
           "lv": 4,
-          "requiresWorkshop": 9,
-          "cap": 5500,
-          "power": 175,
-          "cost": 7500,
+          "name": "강철 결정막",
+          "requiresWorkshop": 7,
+          "cap": 1100,
+          "power": 86,
+          "cost": 3500,
           "mats": {
-            "metal": 1100,
-            "mana": 300
+            "metal": 520,
+            "mana": 105
           },
           "rare": {
             "titanium": 4
           },
-          "buildSec": 32400
+          "buildSec": 7200,
+          "dome": {
+            "tint": "#BFD6E8",
+            "alpha": 0.72,
+            "flicker": 0.3
+          }
         },
         {
           "lv": 5,
-          "requiresWorkshop": 10,
-          "cap": 7000,
-          "power": 215,
-          "cost": 9000,
+          "name": "하늘 결정막",
+          "requiresWorkshop": 9,
+          "cap": 1800,
+          "power": 110,
+          "cost": 4500,
           "mats": {
-            "metal": 1300,
-            "mana": 340
+            "metal": 680,
+            "mana": 135
           },
           "rare": {
             "skyAlloy": 3,
             "titanium": 2
           },
-          "buildSec": 36000
+          "buildSec": 9000,
+          "dome": {
+            "tint": "#9FE8FF",
+            "alpha": 0.8,
+            "flicker": 0.15
+          }
         },
         {
           "lv": 6,
+          "name": "나노 방어막",
           "requiresWorkshop": 10,
-          "cap": 9000,
-          "power": 255,
-          "cost": 12000,
+          "cap": 2800,
+          "power": 138,
+          "cost": 6000,
           "mats": {
-            "metal": 1600,
-            "mana": 420
+            "metal": 900,
+            "mana": 180
           },
           "rare": {
             "starIron": 1,
             "skyAlloy": 2
           },
-          "buildSec": 43200
+          "buildSec": 10800,
+          "dome": {
+            "tint": "#5FF2E0",
+            "alpha": 0.9,
+            "flicker": 0
+          }
         }
-      ]
+      ],
+      "_names": "(DEF-LADDER 12/23 임시) 단계 이름 얇은 막 → 천 방어막 → 황동 그물막 → 강철 결정막 → 하늘 결정막 → 나노 방어막 · dome = 전투 때 돔 틴트·투명도·깜빡임(fx/shield.png 하나) · 1단계 = 아주 약함(첫 침공 포격 1~2발)"
     }
   }
 }
