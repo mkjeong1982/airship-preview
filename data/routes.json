@@ -129,7 +129,7 @@
   "repair": {
     "matRate": 0.3,
     "secPerPt": 6,
-    "maxSec": 600, "autoAt": 0
+    "maxSec": 600, "homeSec": 30
   },
   "berths": [
     {
