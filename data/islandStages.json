@@ -14,7 +14,7 @@
       "interior": null,
       "approved": true,
       "bell": "섬 문을 활짝 열었어요~",
-      "layout": { "dockClaw": [890, 522, 200], "orderBoard": [870, 965], "stationSignK": 0.7, "turrets": [[985, 1175]], "turretSky": [[-135, 373]], "shieldGen": [560, 985], "_defLv1": "(DEF-LV1-START 12/23 임시) 시작 포탑 1자리 = 터미널 섬 왼쪽 위 하늘(turretSky — 계산 자리는 최소 배율 화면 밖) · 방어막 발전기 Lv2 = 가운데 돌무더기 터 앞(데크 왼쪽 = 주점 · 오른쪽 = 제작대·주문판으로 빈 데크 없음)",
+      "layout": { "dockClaw": [890, 522, 200], "orderBoard": [870, 965], "stationSignK": 0.7, "turrets": [[985, 1175]], "shieldGen": [560, 985], "_defLv1": "(DEF-LV1-START 12/23 임시) 시작 포탑 1자리 = 터미널 왼쪽 지붕 높이 하늘(FIX-SHIELD-GEN-SHADOW-TOP-B 12/26 — turretSpots 계산 · 옛 turretSky 뺌) · 방어막 발전기 Lv2 = 가운데 돌무더기 터 앞(데크 왼쪽 = 주점 · 오른쪽 = 제작대·주문판으로 빈 데크 없음)",
         "chimneys": [[379, 334, 1]],
         "benches": [[760, 1025]],
         "_benches": "(FIX-FACTORY-PLACE) 부품 공장 = 한 건물(바닥 가운데) — 칸 수는 시간 줄 수 · 그림 단계(ART85)",
