@@ -476,5 +476,134 @@
         "cls": "multi"
       }
     }
-  }
+  },
+  "_legends": "(CREW-LEGEND-ROSTER 12/26 사용자 \"레어 캐릭은 더 유니크하고 가치있어 보이는 외모와 복장으로\" · \"돌려 쓰는 그래픽은 안되고 고정이름으로\") 전설(S) 지원자 = 이 명단에서(데리고 있지 않고 주점 목록에도 없는 사람) · 고정 이름·칭호 · 전용 초상 face(없으면 같은 직업·성별 풀 얼굴) · 14명 다 있으면 S 굴림 = A. 이름·칭호 임시.",
+  "legends": [
+    {
+      "id": "cap-m",
+      "job": "captain",
+      "sex": "M",
+      "age": 50,
+      "name": "우레",
+      "title": "천둥 선장",
+      "face": "chars/v2/crew/legend/cap-m.png"
+    },
+    {
+      "id": "cap-f",
+      "job": "captain",
+      "sex": "F",
+      "age": 30,
+      "name": "미리내",
+      "title": "은하 제독",
+      "face": "chars/v2/crew/legend/cap-f.png"
+    },
+    {
+      "id": "eng-m",
+      "job": "engineer",
+      "sex": "M",
+      "age": 60,
+      "name": "무쇠",
+      "title": "강철손",
+      "face": "chars/v2/crew/legend/eng-m.png"
+    },
+    {
+      "id": "eng-f",
+      "job": "engineer",
+      "sex": "F",
+      "age": 20,
+      "name": "다홍",
+      "title": "불꽃 기관장",
+      "face": "chars/v2/crew/legend/eng-f.png"
+    },
+    {
+      "id": "exp-m",
+      "job": "explorer",
+      "sex": "M",
+      "age": 30,
+      "name": "너울",
+      "title": "끝없는 지도",
+      "face": "chars/v2/crew/legend/exp-m.png"
+    },
+    {
+      "id": "exp-f",
+      "job": "explorer",
+      "sex": "F",
+      "age": 20,
+      "name": "산들",
+      "title": "바람길 탐험가",
+      "face": "chars/v2/crew/legend/exp-f.png"
+    },
+    {
+      "id": "gun-m",
+      "job": "gunner",
+      "sex": "M",
+      "age": 40,
+      "name": "벼락",
+      "title": "백발백중",
+      "face": "chars/v2/crew/legend/gun-m.png"
+    },
+    {
+      "id": "gun-f",
+      "job": "gunner",
+      "sex": "F",
+      "age": 30,
+      "name": "하랑",
+      "title": "붉은 포화",
+      "face": "chars/v2/crew/legend/gun-f.png"
+    },
+    {
+      "id": "mec-m",
+      "job": "mechanic",
+      "sex": "M",
+      "age": 20,
+      "name": "뚝딱",
+      "title": "만능 렌치",
+      "face": "chars/v2/crew/legend/mec-m.png"
+    },
+    {
+      "id": "mec-f",
+      "job": "mechanic",
+      "sex": "F",
+      "age": 40,
+      "name": "여울",
+      "title": "태엽 마녀",
+      "face": "chars/v2/crew/legend/mec-f.png"
+    },
+    {
+      "id": "nav-m",
+      "job": "navigator",
+      "sex": "M",
+      "age": 70,
+      "name": "한울",
+      "title": "별을 읽는",
+      "face": "chars/v2/crew/legend/nav-m.png"
+    },
+    {
+      "id": "nav-f",
+      "job": "navigator",
+      "sex": "F",
+      "age": 20,
+      "name": "윤슬",
+      "title": "오로라 항해사",
+      "face": "chars/v2/crew/legend/nav-f.png"
+    },
+    {
+      "id": "app-m",
+      "job": "apprentice",
+      "sex": "M",
+      "age": 10,
+      "name": "반디",
+      "title": "꼬마 천재",
+      "face": "chars/v2/crew/legend/app-m.png"
+    },
+    {
+      "id": "app-f",
+      "job": "apprentice",
+      "sex": "F",
+      "age": 10,
+      "name": "아리",
+      "title": "하늘 소녀",
+      "face": "chars/v2/crew/legend/app-f.png"
+    }
+  ]
 }
