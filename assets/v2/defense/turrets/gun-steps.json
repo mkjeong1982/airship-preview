@@ -708,7 +708,7 @@
         {
           "frame": 4,
           "phase": "idle",
-          "yawDegrees": 180,
+          "yawDegrees": 270,
           "muzzles": [
             {
               "x": 57,
@@ -744,17 +744,17 @@
         {
           "frame": 6,
           "phase": "idle",
-          "yawDegrees": 270,
+          "yawDegrees": 180,
           "muzzles": [
             {
-              "x": 57,
+              "x": 5,
               "y": 59,
-              "visible": false
+              "visible": true
             },
             {
-              "x": 57,
+              "x": 6,
               "y": 68,
-              "visible": false
+              "visible": true
             }
           ],
           "flashMuzzles": []
@@ -1141,7 +1141,7 @@
         {
           "frame": 4,
           "phase": "idle",
-          "yawDegrees": 180,
+          "yawDegrees": 270,
           "muzzles": [
             {
               "x": 57,
@@ -1197,27 +1197,27 @@
         {
           "frame": 6,
           "phase": "idle",
-          "yawDegrees": 270,
+          "yawDegrees": 180,
           "muzzles": [
             {
-              "x": 57,
-              "y": 60,
-              "visible": false
+              "x": 6,
+              "y": 59,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 65,
-              "visible": false
+              "x": 6,
+              "y": 64,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 71,
-              "visible": false
+              "x": 6,
+              "y": 70,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 77,
-              "visible": false
+              "x": 6,
+              "y": 76,
+              "visible": true
             }
           ],
           "flashMuzzles": []
@@ -1790,7 +1790,7 @@
         {
           "frame": 4,
           "phase": "idle",
-          "yawDegrees": 180,
+          "yawDegrees": 270,
           "muzzles": [
             {
               "x": 57,
@@ -1866,37 +1866,37 @@
         {
           "frame": 6,
           "phase": "idle",
-          "yawDegrees": 270,
+          "yawDegrees": 180,
           "muzzles": [
             {
-              "x": 57,
-              "y": 54,
-              "visible": false
+              "x": 9,
+              "y": 55,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 58,
-              "visible": false
+              "x": 9,
+              "y": 59,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 62,
-              "visible": false
+              "x": 9,
+              "y": 63,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 67,
-              "visible": false
+              "x": 9,
+              "y": 68,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 71,
-              "visible": false
+              "x": 9,
+              "y": 72,
+              "visible": true
             },
             {
-              "x": 57,
-              "y": 75,
-              "visible": false
+              "x": 9,
+              "y": 76,
+              "visible": true
             }
           ],
           "flashMuzzles": []
