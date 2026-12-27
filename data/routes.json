@@ -96,7 +96,7 @@
     "shipFare": {
       "liner": 1.35
     },
-    "_demand": "(ROUTE-DEMAND · B · C · D 12/22 사용자 기조 · 전부 임시) 노선 = 배·선원 + 섬별 수요(고정 칸 X). 요소마다 0~1 지표 → 포화 곡선 g(x) = x(1+h)/(x+h)(우리 쪽 h = sat 0.5 강하게 · 상대 섬 h = satT 2 거의 선형 — 섬 성격 차이 유지) → 가중 기하평균(약한 고리). 우리 쪽 = 발전도(바닥 0.2 + 섬 단계 0.4 + 시설 레벨 합 0.4) · 인구(인구 ÷ (인구 + 60) — 약하게) · 활기(활성도). 상대 섬 = 발전도 · 수송 수요(화물) · 관광 매력(관광 = 0.7 × tour + 0.3 × service) · 인구(약하게) · 항로 치안(관광이 더 민감) — islandInfo.json. 화물 = baseCargo × 우리 × 상대(화물 가중) · 관광 = basePax × 우리^paxElastic(C: 발전할수록 여행 더 늚) × 상대(관광 가중). 적재율 = 수요 ÷ 같은 임무 배들 처리량 합(상한 1) — 운항비는 그대로라 넘치면 손해. refSeat = 배 없을 때 한 척 처리량(편도 20분 기준) · barShips = 막대 꽉 참 척 수.", "demand": { "baseCargo": 520, "basePax": 1550, "sat": 0.5, "satT": 2, "homeDevFloor": 0.2, "homeDevStage": 0.4, "facFrom": 4, "facSpan": 30, "homePopHalf": 60, "popRef": 3400, "popHalf": 2000, "tourAttract": 0.7, "paxElastic": 1.3, "w": { "homeDev": 1, "homePop": 0.3, "homeAct": 0.2, "cargo": { "dev": 0.4, "trade": 0.7, "pop": 0.15, "sec": 0.3 }, "pax": { "dev": 0.3, "tour": 1, "pop": 0.15, "sec": 0.8 } }, "refSeat": 60, "barShips": 6, "berthFee": 0 }, "_berthFee": "(ROUTE-MULTI · 임시) 한 노선 둘째 배부터 배마다 하루 정박비(골드) — (ROUTE-DEMAND) 0 = 수요 적재율이 대신.", "_ship4": "(SHIP4) shipFare = 배 종류 운임 배율(여객선 — 본토는 mainShipMul 과 곱해 정찰정 × 1.4 이하 유지). 전부 임시."
+    "_demand": "(ROUTE-DEMAND · B · C · D 12/22 사용자 기조 · 전부 임시) 노선 = 배·선원 + 섬별 수요(고정 칸 X). 요소마다 0~1 지표 → 포화 곡선 g(x) = x(1+h)/(x+h)(우리 쪽 h = sat 0.5 강하게 · 상대 섬 h = satT 2 거의 선형 — 섬 성격 차이 유지) → 가중 기하평균(약한 고리). 우리 쪽 = 발전도(바닥 0.2 + 섬 단계 0.4 + 시설 레벨 합 0.4) · 인구(인구 ÷ (인구 + 60) — 약하게) · 활기(활성도). 상대 섬 = 발전도 · 수송 수요(화물) · 관광 매력(관광 = 0.7 × tour + 0.3 × service) · 인구(약하게) · 항로 치안(관광이 더 민감) — islandInfo.json. 화물 = baseCargo × 우리 × 상대(화물 가중) · 관광 = basePax × 우리^paxElastic(C: 발전할수록 여행 더 늚) × 상대(관광 가중). 적재율 = 수요 ÷ 같은 임무 배들 처리량 합(상한 1) — 운항비는 그대로라 넘치면 손해. refSeat = 배 없을 때 한 척 처리량(편도 20분 기준) · barShips = 막대 꽉 참 척 수.", "demand": { "baseCargo": 520, "basePax": 1550, "sat": 0.5, "satT": 2, "homeDevFloor": 0.2, "homeDevStage": 0.4, "facFrom": 4, "facSpan": 30, "homePopHalf": 60, "popRef": 3400, "popHalf": 2000, "tourAttract": 0.7, "paxElastic": 1.3, "w": { "homeDev": 1, "homePop": 0.3, "homeAct": 0.2, "cargo": { "dev": 0.4, "trade": 0.7, "pop": 0.15, "sec": 0.3 }, "pax": { "dev": 0.3, "tour": 1, "pop": 0.15, "sec": 0.8 } }, "refSeat": 60, "barShips": 6, "berthFee": 200 }, "_berthFee": "(ROUTE-MULTI · 임시) 한 노선 둘째 배부터 배마다 하루 정박비(골드) — (ROUTE-DEMAND) 0 = 수요 적재율이 대신 · (ROUTE-ECON-STRATEGY 12/27 임시) 200: 운항비가 운임의 ~13%라 4척/알맞은 1척도 흑자였음 → 수요보다 많이 넣으면 적자.", "_ship4": "(SHIP4) shipFare = 배 종류 운임 배율(여객선 — 본토는 mainShipMul 과 곱해 정찰정 × 1.4 이하 유지). 전부 임시."
   },
   "opPerMin": 0.8,
   "opSize": {
@@ -227,6 +227,8 @@
     "loseHit": 30,
     "rewardPerMin": 3
   },
+  "_econStrategy": "(ROUTE-ECON-STRATEGY A 12/27 · 전부 임시) wx = 도착할 때 날씨 심각도(1 강풍·비·눈 · 2 폭풍)별 손님 운임 −·화물 운임 −·운항비 + (전 지역 공통 — 지역별 날씨 = 나중). trend = 섬 수요 추세: slotDays 칸마다 시드로 수요 배율 목표(levels, 뽑을 확률 p)를 정하고 칸 사이 직선 — 오르는 칸 ▲ · 내리는 칸 ▼ · 차이 flat 이하 —. fromLv 미만 = 추세 없음(초반 쉽게).",
+  "econStrategy": { "wx": { "pax": [0.2, 0.4], "cargo": [0.1, 0.2], "op": [0.1, 0.2] }, "trend": { "slotDays": 3, "levels": [0.65, 1, 1.25], "p": [0.3, 0.4, 0.3], "fromLv": 4, "flat": 0.05 } },
   "islandFlow": {
     "_doc": "(ROUTE1C · LD4 §11.1B) 섬 치안 = 기본값(patrol.islandSec) + 흐름(하루마다 시드 값 ±amp, 사이는 직선) + 섬 사건(slotDays 마다 p 확률, 2~3일 — pirate −10 / festival +5) + 항로 안정 효과(우리 항로 치안 ≥ stableSec 이면 하루 +perDay, < unstableSec 이면 −perDay, 기본값 ±driftMax). 전부 임시.",
     "amp": 8,
