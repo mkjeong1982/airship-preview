@@ -228,7 +228,12 @@
     "rewardPerMin": 3
   },
   "_econStrategy": "(ROUTE-ECON-STRATEGY A 12/27 · 전부 임시) wx = 도착할 때 날씨 심각도(1 강풍·비·눈 · 2 폭풍)별 손님 운임 −·화물 운임 −·운항비 + (전 지역 공통 — 지역별 날씨 = 나중). trend = 섬 수요 추세: slotDays 칸마다 시드로 수요 배율 목표(levels, 뽑을 확률 p)를 정하고 칸 사이 직선 — 오르는 칸 ▲ · 내리는 칸 ▼ · 차이 flat 이하 —. fromLv 미만 = 추세 없음(초반 쉽게).",
-  "econStrategy": { "wx": { "pax": [0.2, 0.4], "cargo": [0.1, 0.2], "op": [0.1, 0.2] }, "trend": { "slotDays": 3, "levels": [0.65, 1, 1.25], "p": [0.3, 0.4, 0.3], "fromLv": 4, "flat": 0.05 } },
+  "econStrategy": { "wx": { "pax": [0.2, 0.4], "cargo": [0.1, 0.2], "op": [0.1, 0.2] }, "trend": { "slotDays": 3, "levels": [0.65, 1, 1.25], "p": [0.3, 0.4, 0.3], "fromLv": 4, "flat": 0.05 },
+    "front": { "_doc": "(SEASON-WEATHER 임시) 노선 대상 섬 국면(weather.json fronts) → 운임(손님 pax · 화물 cargo)·운항비(op) 증감. 나쁜 쪽(운임 − · 운항비 +)은 비행선 내성(shipRes, 최대 maxRes) × resK 만큼 덜함. 섬 레벨 < earlyLv 면 나쁜 쪽 × earlyK(첫 노선 순하게 — 추세 fromLv 와 같은 호흡). 짧은 날씨(spellAt)는 연출·지연·사고만.",
+      "clear": { "pax": 0.2, "cargo": 0.1, "op": -0.05 }, "rain": { "pax": -0.1, "cargo": -0.05, "op": 0.05 }, "wind": { "pax": -0.05, "cargo": -0.1, "op": 0.1 }, "fog": { "pax": -0.15, "cargo": 0, "op": 0.05 }, "snow": { "pax": -0.1, "cargo": -0.1, "op": 0.1 }, "storm": { "pax": -0.4, "cargo": -0.25, "op": 0.2 },
+      "resK": 0.15, "maxRes": 4, "earlyLv": 4, "earlyK": 0.1 },
+    "season": { "_doc": "(SEASON-WEATHER-B 임시) 계절 수요 배율(전 섬 공통 · 손님 pax · 화물 cargo): 봄 관광 조금 + · 여름 성수기 + · 가을 화물 수확 + · 겨울 관광 비수기 −. 섬 레벨 < front.earlyLv 면 − 쪽 × earlyK.",
+      "spring": { "pax": 0.05, "cargo": 0 }, "summer": { "pax": 0.1, "cargo": 0 }, "autumn": { "pax": 0, "cargo": 0.1 }, "winter": { "pax": -0.1, "cargo": 0 } } },
   "islandFlow": {
     "_doc": "(ROUTE1C · LD4 §11.1B) 섬 치안 = 기본값(patrol.islandSec) + 흐름(하루마다 시드 값 ±amp, 사이는 직선) + 섬 사건(slotDays 마다 p 확률, 2~3일 — pirate −10 / festival +5) + 항로 안정 효과(우리 항로 치안 ≥ stableSec 이면 하루 +perDay, < unstableSec 이면 −perDay, 기본값 ±driftMax). 전부 임시.",
     "amp": 8,
