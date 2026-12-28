@@ -9,6 +9,8 @@
     "lift_wood"
   ],
   "firstBlueprint": "scout",
+  "_firstRoute": "(UX-TUT-ROUTE-FIRST 12/28 임시) 튜토리얼 첫 출항 = 이 노선 정기 편성(섬 레벨 전이라도 열림 · 튜토리얼 동안 첫 운항 = 사고·해적 없음).",
+  "firstRoute": "green",
   "_crewGold": "(UX-TUT-PUB-HIRE 12/28 임시) 첫 비행선 완성 → 선원 단계 들어갈 때 지급. 시작 골드 0 · 그 시점 골드 0(봇 실측) · 필요 = crewMin 1 × 최저 고용비 80 → 90(여유 +12.5%). 고용 뒤 10 남음.",
   "crewGold": 90,
   "awayMinSec": 60,
@@ -110,11 +112,11 @@
     "deliver": [
       {
         "key": "tutDeliver1",
-        "face": "point"
+        "face": "cheer"
       },
       {
         "key": "tutDeliver2",
-        "face": "smile"
+        "face": "point"
       }
     ],
     "levelup": [
@@ -166,10 +168,6 @@
     "crewAway": [
       {
         "key": "tutCrewAway1",
-        "face": "surprise"
-      },
-      {
-        "key": "tutCrewAway2",
         "face": "smile"
       }
     ],

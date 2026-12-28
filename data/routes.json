@@ -12,7 +12,9 @@
       "id": "green",
       "name": "초록 항로",
       "island": "green",
-      "oneWayMin": 20
+      "oneWayMin": 20,
+      "_minSec": "(UX-TUT-ROUTE-FIRST 12/28 임시) 첫 노선 = 순찰 없이도 열림(초록 치안 기본 18.8 — 옛 공통 30 이면 순찰 Lv3 전까지 잠김). 해적 확률은 치안 그대로.",
+      "minSec": 15
     },
     {
       "id": "canyon",

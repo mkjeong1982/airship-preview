@@ -1,6 +1,8 @@
 {
-  "tutorialOrder": "o_first_scout",
+  "_tutorialOrder": "(UX-TUT-ROUTE-FIRST 12/28 임시) 튜토리얼 납품 = 부품 주문(첫 비행선은 정기 노선에 남음 — 옛 o_first_scout = 첫 비행선이 손님에게 빠짐 · 옛 저장용으로 남김).",
+  "tutorialOrder": "o_first_part",
   "orders": [
+    { "id": "o_first_part", "kind": "normal", "clients": ["adel"], "want": { "type": "part", "part": "hull_wood", "count": 1 }, "reward": { "gold": 80, "fame": 10 }, "unlockLevel": 1, "tutorialOnly": true },
     { "id": "o_first_scout", "kind": "normal", "clients": ["adel"], "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 80, "fame": 10 }, "unlockLevel": 1, "tutorialOnly": true },
     { "id": "o_scout", "kind": "normal", "clients": ["adel", "oak", "fixer"], "want": { "type": "ship", "blueprint": "scout", "count": 1 }, "reward": { "gold": 90, "fame": 4 }, "unlockLevel": 2 },
     { "id": "o_hull_wood", "kind": "normal", "clients": ["fixer", "oak"], "want": { "type": "part", "part": "hull_wood", "count": 2 }, "reward": { "gold": 45, "fame": 2 }, "unlockLevel": 3 },
