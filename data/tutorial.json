@@ -9,6 +9,8 @@
     "lift_wood"
   ],
   "firstBlueprint": "scout",
+  "_crewGold": "(UX-TUT-PUB-HIRE 12/28 임시) 첫 비행선 완성 → 선원 단계 들어갈 때 지급. 시작 골드 0 · 그 시점 골드 0(봇 실측) · 필요 = crewMin 1 × 최저 고용비 80 → 90(여유 +12.5%). 고용 뒤 10 남음.",
+  "crewGold": 90,
   "awayMinSec": 60,
   "logKeep": 200,
   "mentor": {

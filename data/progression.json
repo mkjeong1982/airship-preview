@@ -43,7 +43,7 @@
     { "id": "followGoal", "level": 2, "target": "goal", "text": "이제 위 목표를 따라가요!", "face": "point" },
     { "id": "hangar", "level": 2, "target": "hangar", "text": "만든 비행선은 격납고에 들어가요!", "face": "smile" },
     { "id": "hangar2", "level": 2, "target": "hangar", "text": "비행선 누르면 팔거나 임무 맡겨요~", "face": "point" },
-    { "id": "crew", "level": 4, "target": "hangar", "text": "선원 모집이 열렸어요!", "face": "cheer", "doneWhen": "crew" },
+    { "id": "crew", "level": 4, "target": "hangar", "text": "선원 고용이 열렸어요!", "face": "cheer", "doneWhen": "crew" },
     { "id": "hunt", "level": 6, "target": "hangar", "text": "화산섬 토벌엔 포수를 꼭 태워요~", "face": "whisper" }
   ]
 }
