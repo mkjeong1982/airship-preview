@@ -176,7 +176,7 @@
       {"id": "route1", "g": "route", "k": "routeN", "n": 1, "mul": 0.15, "how": ["addGo", "assign_green", "assign_canyon", "map_routes", "side_map"]},
       {"id": "arrive3", "g": "route", "k": "ev:route_arrive", "n": 3, "mul": 0.15, "how": ["side_map"]},
       {"id": "upgrade1", "g": "route", "k": "ev:upgrade", "n": 1, "mul": 0.15, "how": ["facgo", "upgrade", "facTag", "facility", "facility1"]},
-      {"id": "econ", "g": "route", "k": "ev:seen_econ", "n": 1, "mul": 0.15, "how": ["goldpanel"]},
+      {"id": "econ", "g": "route", "k": "ev:seen_econ", "n": 1, "mul": 0.15, "how": ["ledger", "goldpanel"]},
       {"id": "lv4", "g": "route", "k": "lv", "n": 4, "mul": 0.6, "crystal": 5, "how": ["levelup", "deliver", "order"]},
       {"id": "hire", "g": "crew", "k": "crewN", "n": 5, "mul": 0.15, "how": ["hire_0", "pubTap", "town_pub"]},
       {"id": "seat2", "g": "crew", "k": "seatN", "n": 2, "mul": 0.15, "how": ["shipCrewEdit", "sdTab_crew", "berth0", "hangar"]},
