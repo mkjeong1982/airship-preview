@@ -1,7 +1,9 @@
 {
+  "_range": "(DEF-PLACE-RANGE 12/28 사용자 \"비행정들도 타입 성능에 따라 사거리 범위 설정 필요 방어타워보다 긴건 일단은 없어야 할 듯\" · 임시) range = 사거리(섬 px · 포탑과 같은 단위): 화물선 220 · 정찰선 280 · 전투형 340(브리프 값) · 무장 계열로 ±20(weapons rangeAdd). 모든 값 < 가장 짧은 포탑 사거리(데이터 검사 테스트).",
   "blueprints": [
     {
       "id": "scout",
+      "range": 280,
       "name": "정찰정",
       "slots": [
         "hull",
@@ -29,6 +31,7 @@
     },
     {
       "id": "courier",
+      "range": 280,
       "name": "쾌속정",
       "size": "S",
       "sizeK": 1,
@@ -64,6 +67,7 @@
     },
     {
       "id": "gunboat",
+      "range": 340,
       "name": "공격함",
       "size": "S/M",
       "sizeK": 1.125,
@@ -100,6 +104,7 @@
     },
     {
       "id": "guard",
+      "range": 340,
       "name": "호위함",
       "size": "M",
       "sizeK": 1.25,
@@ -137,6 +142,7 @@
     },
     {
       "id": "destroyer",
+      "range": 340,
       "name": "구축함",
       "size": "S/M",
       "sizeK": 1.05,
@@ -174,6 +180,7 @@
     },
     {
       "id": "freighter",
+      "range": 220,
       "name": "수송선",
       "slots": [
         "hull",
@@ -202,6 +209,7 @@
     },
     {
       "id": "orchardBarge",
+      "range": 220,
       "name": "과수 화물선",
       "size": "M",
       "sizeK": 1.25,
@@ -238,6 +246,7 @@
     },
     {
       "id": "liner",
+      "range": 220,
       "name": "여객선",
       "size": "M/L",
       "sizeK": 1.375,
@@ -275,6 +284,7 @@
     },
     {
       "id": "miner",
+      "range": 220,
       "name": "채굴선",
       "size": "L",
       "sizeK": 1.5,
@@ -312,6 +322,7 @@
     },
     {
       "id": "frigate",
+      "range": 340,
       "name": "대형 호위함",
       "size": "L",
       "sizeK": 1.5,
@@ -351,6 +362,7 @@
     },
     {
       "id": "manaship",
+      "range": 340,
       "name": "마력 비행선",
       "size": "XL",
       "sizeK": 1.8,

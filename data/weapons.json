@@ -8,6 +8,8 @@
   "armSlots": { "gunboat": 3, "guard": 2, "destroyer": 2, "frigate": 3, "scout": 2, "courier": 2, "miner": 2, "manaship": 2, "freighter": 1, "orchardBarge": 1, "liner": 1, "junker": 1 },
   "_lines": "(WEAPON-INFO 12/11 · 임시) desc = 설명 창 한 줄(PM 표) · tip·bestFor = 조언 — 근거 combat.raid.wpnK(공격함 = 대포·로켓 · 호위함 = 장갑판·대공 · 구축함 = 작살포·어뢰). PM 표 로켓 \"뒷줄 구축함\"·작살포 \"호위함\" 은 wpnK 와 어긋나 공격함·구축함으로 고침. 장갑판 수송선 = 가벼운 무장(나무·황동)만.",
   "_mount": "(DEFENSE1 · LD13 §2, 임시) mount = 다는 곳: ship(비행선) · turret(섬 방어 포탑 계열 — facilities.defense.turret.lines 배율). 없으면 ship.",
+  "_rangeAdd": "(DEF-PLACE-RANGE · 임시) 무장 계열 → 비행선 사거리 보정(섬 px) · 여러 개면 합을 ±20 안으로.",
+  "rangeAdd": { "rocket": 20, "torpedo": 20, "harpoon": -10, "cannon": 0, "flak": -20, "plate": 0 },
   "lines": [
     {"id": "cannon", "mount": ["ship", "turret"], "name": "대포", "desc": "가까이서 쾅! 한 방이 묵직해요", "tip": "앞줄 공격함에 딱이에요", "bestFor": ["gunboat"]},
     {"id": "rocket", "mount": ["ship", "turret"], "name": "로켓 다발", "desc": "멀리서 두 척을 한꺼번에!", "tip": "공격함 뒷줄에서 쏘면 딱이에요", "bestFor": ["gunboat"]},
