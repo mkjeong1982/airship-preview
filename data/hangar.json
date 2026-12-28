@@ -69,7 +69,6 @@
       "stage": 3,
       "n": 5,
       "inside": [
-        "pennant",
         "steam-pipe"
       ],
       "outside": [
@@ -230,12 +229,6 @@
       "at": "top",
       "x": 175,
       "y": 85
-    },
-    "pennant": {
-      "name": "깃발",
-      "at": "top",
-      "x": 805,
-      "y": 65
     },
     "steam-pipe": {
       "name": "증기관",
