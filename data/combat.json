@@ -3,6 +3,8 @@
   "durSec": 45,
   "tickMs": 100,
   "fireSec": 2,
+  "_approach": "(DEF-PLACE-RANGE ③ 임시) 항로 전투 거리: 양쪽 최대 사거리 + pad 에서 시작 · spd(섬 px/초)로 다가감 · 살아 있는 모두가 사거리에 들 때 멈춤 · 각자 자기 사거리 안일 때만 쏨 · 없으면 옛 규칙",
+  "approach": { "spd": 40, "pad": 80 },
   "defMul": 0.5,
   "minDmg": 1,
   "hpBase": 60,
