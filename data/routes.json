@@ -255,6 +255,18 @@
     "perDay": 1,
     "driftMax": 15
   },
+  "_trade": "(FEAT-ISLE-PART-TRADE 사용자 12/29 · 전부 임시) 섬 부품 요청(주문 칸) · 섬 시장(부품 사기) · 섬끼리 비행선 사고팔기 — 실어 나르기 = 그 섬 노선(다음 왕복) 또는 쉬는 비행선(왕복). 보상·산 것 = 터미널 더미(직접 탭). 코드 = src/game/isleTrade.ts.",
+  "trade": {
+    "slotH": 6, "expireH": 12, "maxOpen": 3, "countMax": 2, "reqGoldK": 1.1, "reqFriend": 2, "friendDayMax": 6,
+    "marketK": 1.6, "marketStock": 3, "discPer10": 0.02, "discMax": 0.12,
+    "shipSell": { "friend": 30, "k": 0.9, "friendUp": 3 },
+    "shipBuy": { "friend": 50, "k": 1.6, "everyDays": 3 },
+    "isles": {
+      "green": { "sell": ["hull", "lift"], "ships": ["freighter", "courier", "scout"] },
+      "canyon": { "sell": ["engine", "hull", "lift"], "ships": ["courier", "freighter", "gunboat"] },
+      "volcano": { "sell": ["engine", "hull"], "ships": ["gunboat", "guard", "destroyer"] }
+    }
+  },
   "requests": {
     "_doc": "(REQUEST1 · LD4 §12) 다른 섬의 순찰 위탁 요청 — 전부 임시. slotH 시간마다 p 확률로 새 요청(놀고 있는 배 중 기준 전투력 이상이 있을 때만, 동시 maxOpen, expireH 지나면 사라짐) → 하루 약 1~2건. 기준 전투력 = 두 섬 권장 중 큰 값 × powerK. 기간 durH 중 하나. 위탁 중 배·선원은 우리 쪽 사용 불가. 결과 = 기간 동안 조우 encPerH/시간, 승률 = 순찰 공식(전투력 비), 패배 = 상태 −loseHit · groundP 확률 좌초(실패), 마모 = 시간당 wearPerH. 보상 = 기간 × goldPerH × 배 단계 tierMul · 명성 famePerH · 우호도 +friendWin, 실패 = 보상 failMul · 우호도 −friendFail. 우호도 효과 = 우호도 / 100 × (수급 yield · 노선 정산 settle · 섬 치안 sec). 엔지니어 기술 지원 = 우호도 techAt 마다 한 단계(그 섬 특산이 드는 부품 제작 시간 −techCut).",
     "unlockLevel": 5,
