@@ -256,6 +256,8 @@
     "driftMax": 15
   },
   "_trade": "(FEAT-ISLE-PART-TRADE 사용자 12/29 · 전부 임시) 섬 부품 요청(주문 칸) · 섬 시장(부품 사기) · 섬끼리 비행선 사고팔기 — 실어 나르기 = 그 섬 노선(다음 왕복) 또는 쉬는 비행선(왕복). 보상·산 것 = 터미널 더미(직접 탭). 코드 = src/game/isleTrade.ts.",
+  "_isleRaid": "(FEAT-ISLE-RAID 사용자 12/29 \"섬에 침공도 가능하게 … 우호도 최악 … 사령관이나 벨이 자문 … 확인 후 침공\" · 전부 임시) hostileH = 적대 시간 · waitD = 같은 섬 재침공 대기(일) · fareK = 적대 중 그 섬 노선 운임 배율 · secPen = 적대 중 그 섬 치안 − · rumor = 이웃 섬 우호도 −(섬마다 하루 1번) · revengeP = 보복 침공 확률(적대 중 1회) · revengeH = 침공 뒤 보복 시각 범위(시간) · powK = 섬 방어 전투력 = 내 출격 전투력 × (치안 0 → [0] · 100 → [1]) · lootK = 비축 = 하루 수입 × lootK · revengePow = 보복 수비대 세기 배율(보통 침공 대비).",
+  "isleRaid": { "hostileH": 72, "waitD": 3, "fareK": 0.5, "secPen": 20, "rumor": 5, "revengeP": 0.6, "revengeH": [4, 24], "powK": [0.55, 0.95], "lootK": 0.35, "revengePow": 0.9 },
   "trade": {
     "slotH": 6, "expireH": 12, "maxOpen": 3, "countMax": 2, "reqGoldK": 1.1, "reqFriend": 2, "friendDayMax": 6,
     "marketK": 1.6, "marketStock": 3, "discPer10": 0.02, "discMax": 0.12,
