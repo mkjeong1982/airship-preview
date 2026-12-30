@@ -30,3 +30,32 @@ for network transfer, while decoded GPU memory follows these dimensions.
 
 `asset_prompts/ART52/world-pins-360.png` is the annotated 360px-wide
 verification image. Pin numbers in that proof are annotations only.
+
+## Split map artwork
+
+`world-bg.png` is the sky and parchment chart with all eight islands removed.
+The map island PNGs below contain the original `world.png` pixels with
+transparent exterior. The older `isle-mainland.png`, `isle-fog*.png`, and
+`isle-home-s*.png` files are rectangular card art, not map island cutouts.
+To reproduce their original positions exactly, place each image's top-left at
+the crop origin shown here; the pin center is a gameplay coordinate and is
+not necessarily the center of its tight crop.
+
+| File | Pin center x,y | Crop origin x,y | Canvas px | RGBA8 GPU bytes |
+| --- | ---: | ---: | ---: | ---: |
+| `world-bg.png` | — | 0,0 | 1050×1850 | 7,770,000 |
+| `map-mainland.png` | 522,317 | 121,12 | 713×534 | 1,522,968 |
+| `map-fogNE.png` | 913,431 | 764,333 | 258×236 | 243,552 |
+| `map-green.png` | 258,710 | 15,501 | 478×388 | 741,856 |
+| `map-canyon.png` | 789,761 | 514,565 | 529×394 | 833,704 |
+| `map-volcano.png` | 272,1109 | 42,888 | 456×384 | 700,416 |
+| `map-fogE.png` | 864,1160 | 699,1005 | 290×308 | 357,280 |
+| `map-home.png` | 567,1530 | 360,1299 | 454×401 | 728,216 |
+| `map-fogSW.png` | 162,1525 | 49,1380 | 234×229 | 214,344 |
+
+The background and all eight map islands total **13,112,336 decoded RGBA8
+bytes** when the map window displays every island. `fog.png` adds 204,000
+bytes if loaded at the same time, for 13,316,336 bytes total. Load the map
+pieces only with the map view and release them when it closes. The build
+pipeline generates lossless `.webp` siblings for transfer; decoded GPU sizes
+follow the canvas dimensions above.
