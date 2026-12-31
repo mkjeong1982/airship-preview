@@ -163,11 +163,12 @@
       }
     ],
     "_chainDefLv1": "(DEF-LV1-START 12/23) 포탑 최대 3 → 마지막 단계 turret4(포탑 4개) 뺌 — 사슬 끝이라 옛 저장 위치 그대로(그 단계에 있던 저장 = 사슬 끝). turret1 = 시작 포탑으로 이미 끝남(그 단계가 오면 바로 넘어감).",
+    "_chainFirst15": "(UX-FIRST15-FIX 12/31 PM · 임시) 첫 단계 = collect3(짐 받기 1번 — 튜토 끝 직후 바로 할 수 있음 · 보상 골드로 섬 레벨 3 공사를 바로 시작) → built2 → deliver1. 옛: built2 첫 단계(부품·조립 기다림 5분 뒤 첫 보상) → 튜토 뒤 골드 101 에서 10분 정지 · 15분째 Lv2(md_docs/qa/first15-report.md). 해금 문(econ·turret·raid·shield)도 첫 단계 collect3 로. 옛 저장 = 번호 그대로(앞 3단계 안에서 자리만 바뀜 — 상태 조건이라 끝낸 것은 바로 넘어감). · collect3 floor 250(보상 바닥 — 튜토 끝 골드 95~101 + 200 = 300 공사비에 딱 맞아 5골드 모자라 4분 멈춤 실측 → 여유 45+)",
     "_chain": "(UX3B 12/14) 묶음 = 장르 하나(≤6단계): 기초(Lv1~2) → 순찰 입문(Lv3 — 섬 노선은 치안 30 이상이라 순찰이 먼저: 초록섬 기본 70 × 0.3 = 21) → 노선·터미널(Lv3) → 선원(Lv4) → 방어·침공(Lv5) → 섬 대전·토벌·호위(Lv6) → 강화·새 배(Lv7) → 전술(Lv8) → 꼭대기(Lv9) → 전설(Lv10). 뺀 단계(기능은 그대로): parts3, assemble1, deliver3, brass, replay. 기능 해금 = progression.json gates(그 기능을 가르치는 단계가 지금 목표가 되면 열림 · 레벨은 하한). 옛 저장 위치는 id 로 이전(goals2 migrateChain · CHAIN_V3). k = 조건 종류(ev:카운터 · lv · built · crewN · seatN · crewLv · freighter · routeN · routeMax · renown · patrolN · escortN · armed · enh · newType · morale · cls:<함종> · defN · defMix · turret · turretG · shield), n = 목표 값, mul = 골드(24시간 순수입 × mul, 바닥 minGold × 레벨), crystal = 별조각(lv 단계), how = [어떻게?] 안내 대상(깊은 것 먼저 — 배 만들기 목표는 howPath 단계 경로). 표 md_docs/GOALS2-CHAIN.md(전부 임시).",
     "chain": [
+      {"id": "collect3", "g": "basic", "k": "ev:collect", "n": 1, "mul": 0.15, "floor": 250, "how": ["supplytag", "supplyboard"]},
       {"id": "built2", "g": "basic", "k": "built", "n": 2, "mul": 0.15, "how": ["dock", "craft"]},
       {"id": "deliver1", "g": "basic", "k": "ev:order_deliver", "n": 1, "mul": 0.15, "how": ["deliver", "order"]},
-      {"id": "collect3", "g": "basic", "k": "ev:collect", "n": 1, "mul": 0.15, "how": ["supplytag", "supplyboard"]},
       {"id": "dispatch1", "g": "basic", "k": "ev:mission", "n": 1, "mul": 0.15, "how": ["dispgo", "pickRow_trip_green", "missionTab_cargo", "dispatch", "berth0", "hangar"]},
       {"id": "claim1", "g": "basic", "k": "ev:mission_done", "n": 1, "mul": 0.15, "how": ["hangartag", "hangar"]},
       {"id": "lv3", "g": "basic", "k": "lv", "n": 3, "mul": 0.5, "crystal": 5, "how": ["levelup", "deliver", "order"]},
