@@ -61,8 +61,8 @@
           "yawDegrees": 45,
           "muzzles": [
             {
-              "x": 81,
-              "y": 78,
+              "x": 83,
+              "y": 82,
               "visible": true
             }
           ],
@@ -75,7 +75,7 @@
           "muzzles": [
             {
               "x": 57,
-              "y": 78,
+              "y": 83,
               "visible": true
             }
           ],
@@ -87,8 +87,8 @@
           "yawDegrees": 135,
           "muzzles": [
             {
-              "x": 33,
-              "y": 78,
+              "x": 30,
+              "y": 82,
               "visible": true
             }
           ],
@@ -320,13 +320,13 @@
           "yawDegrees": 45,
           "muzzles": [
             {
-              "x": 79,
-              "y": 67,
+              "x": 85,
+              "y": 69,
               "visible": true
             },
             {
-              "x": 79,
-              "y": 81,
+              "x": 82,
+              "y": 86,
               "visible": true
             }
           ],
@@ -338,13 +338,13 @@
           "yawDegrees": 90,
           "muzzles": [
             {
-              "x": 57,
-              "y": 67,
+              "x": 45,
+              "y": 71,
               "visible": true
             },
             {
-              "x": 57,
-              "y": 81,
+              "x": 68,
+              "y": 71,
               "visible": true
             }
           ],
@@ -356,13 +356,13 @@
           "yawDegrees": 135,
           "muzzles": [
             {
-              "x": 35,
-              "y": 67,
+              "x": 29,
+              "y": 69,
               "visible": true
             },
             {
-              "x": 35,
-              "y": 81,
+              "x": 32,
+              "y": 86,
               "visible": true
             }
           ],
@@ -662,18 +662,18 @@
           "yawDegrees": 45,
           "muzzles": [
             {
-              "x": 72,
-              "y": 54,
-              "visible": true
-            },
-            {
-              "x": 78,
-              "y": 74,
-              "visible": true
-            },
-            {
               "x": 76,
-              "y": 93,
+              "y": 52,
+              "visible": true
+            },
+            {
+              "x": 92,
+              "y": 72,
+              "visible": true
+            },
+            {
+              "x": 68,
+              "y": 74,
               "visible": true
             }
           ],
@@ -685,18 +685,18 @@
           "yawDegrees": 90,
           "muzzles": [
             {
-              "x": 57,
-              "y": 54,
+              "x": 56,
+              "y": 52,
               "visible": true
             },
             {
-              "x": 57,
+              "x": 73,
               "y": 74,
               "visible": true
             },
             {
-              "x": 57,
-              "y": 93,
+              "x": 39,
+              "y": 74,
               "visible": true
             }
           ],
@@ -708,18 +708,18 @@
           "yawDegrees": 135,
           "muzzles": [
             {
-              "x": 42,
-              "y": 54,
+              "x": 37,
+              "y": 51,
               "visible": true
             },
             {
-              "x": 36,
-              "y": 74,
+              "x": 22,
+              "y": 72,
               "visible": true
             },
             {
-              "x": 38,
-              "y": 93,
+              "x": 46,
+              "y": 73,
               "visible": true
             }
           ],
@@ -1081,18 +1081,18 @@
           "yawDegrees": 45,
           "muzzles": [
             {
-              "x": 84,
-              "y": 52,
+              "x": 63,
+              "y": 62,
               "visible": true
             },
             {
-              "x": 84,
-              "y": 65,
+              "x": 82,
+              "y": 60,
               "visible": true
             },
             {
-              "x": 84,
-              "y": 77,
+              "x": 100,
+              "y": 61,
               "visible": true
             }
           ],
@@ -1104,18 +1104,18 @@
           "yawDegrees": 90,
           "muzzles": [
             {
-              "x": 57,
-              "y": 52,
+              "x": 34,
+              "y": 62,
               "visible": true
             },
             {
-              "x": 57,
-              "y": 65,
+              "x": 56,
+              "y": 60,
               "visible": true
             },
             {
-              "x": 57,
-              "y": 77,
+              "x": 78,
+              "y": 61,
               "visible": true
             }
           ],
@@ -1127,18 +1127,18 @@
           "yawDegrees": 135,
           "muzzles": [
             {
-              "x": 29,
-              "y": 52,
+              "x": 14,
+              "y": 60,
               "visible": true
             },
             {
-              "x": 29,
-              "y": 65,
+              "x": 31,
+              "y": 59,
               "visible": true
             },
             {
-              "x": 29,
-              "y": 77,
+              "x": 49,
+              "y": 62,
               "visible": true
             }
           ],
@@ -1500,18 +1500,18 @@
           "yawDegrees": 45,
           "muzzles": [
             {
-              "x": 81,
-              "y": 46,
+              "x": 84,
+              "y": 42,
               "visible": true
             },
             {
-              "x": 85,
-              "y": 66,
+              "x": 99,
+              "y": 68,
               "visible": true
             },
             {
-              "x": 85,
-              "y": 71,
+              "x": 68,
+              "y": 68,
               "visible": true
             }
           ],
@@ -1524,17 +1524,17 @@
           "muzzles": [
             {
               "x": 57,
-              "y": 46,
+              "y": 42,
               "visible": true
             },
             {
-              "x": 57,
-              "y": 66,
+              "x": 76,
+              "y": 68,
               "visible": true
             },
             {
-              "x": 57,
-              "y": 71,
+              "x": 38,
+              "y": 68,
               "visible": true
             }
           ],
@@ -1546,18 +1546,18 @@
           "yawDegrees": 135,
           "muzzles": [
             {
-              "x": 33,
-              "y": 46,
+              "x": 31,
+              "y": 42,
               "visible": true
             },
             {
-              "x": 29,
-              "y": 66,
+              "x": 16,
+              "y": 68,
               "visible": true
             },
             {
-              "x": 29,
-              "y": 71,
+              "x": 47,
+              "y": 68,
               "visible": true
             }
           ],
@@ -1850,5 +1850,6 @@
         }
       ]
     }
-  ]
+  ],
+  "_muzzleFix": "(FIX-RAID-MUZZLE-LOOT 12/31) 대각·정면 칸(1·2·3) 포구 = 그림 포신 끝·구멍 실측(옛: 옆 칸 세로 줄 복사 → 몸체에서 쏨) · 기관총 3~5단계 7번 칸 = 그림이 왼쪽 앞을 봄(표 315°와 다름) → 발사 안 씀(visible false)"
 }
