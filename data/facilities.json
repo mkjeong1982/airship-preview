@@ -866,12 +866,14 @@
       "_lv": "(DEF-LV1-START · 임시) 방어막 = Lv2부터(옛 6) · 1단계 값은 DEF-LADDER에서 정함.",
       "lv": 2,
       "rechargeH": 8,
+      "_scale": "(BAL-SHIELD-SCALE 사용자 12/31 승인 · 임시) cap = 침공(해적이 내 섬) 내구 — 규칙 3: 방어막이 남으면 약탈하러 못 들어감(isleRaid ISLE_RULES 3) · 4단계 1100 → 715(최고 구성 승률 ≤ 98%) · siegeCap = 섬 공방(공격·방어전) 내구 — 공격 함대 화력 맞춤 · 봇 상성 표 서로 다른 승자 Lv7·9·11 = 3 · 6단계 11000 = Lv11 3종 조건(공격 승률 Lv11 .25 → .19 · 평균 .34)",
       "levels": [
         {
           "lv": 1,
           "name": "얇은 막",
           "requiresWorkshop": 2,
           "cap": 60,
+          "siegeCap": 120,
           "power": 20,
           "cost": 750,
           "mats": {
@@ -890,6 +892,7 @@
           "name": "천 방어막",
           "requiresWorkshop": 4,
           "cap": 250,
+          "siegeCap": 500,
           "power": 41,
           "cost": 2250,
           "mats": {
@@ -908,6 +911,7 @@
           "name": "황동 그물막",
           "requiresWorkshop": 6,
           "cap": 600,
+          "siegeCap": 1200,
           "power": 64,
           "cost": 3750,
           "mats": {
@@ -925,7 +929,8 @@
           "lv": 4,
           "name": "강철 결정막",
           "requiresWorkshop": 7,
-          "cap": 1100,
+          "cap": 715,
+          "siegeCap": 2600,
           "power": 86,
           "cost": 5250,
           "mats": {
@@ -947,6 +952,7 @@
           "name": "하늘 결정막",
           "requiresWorkshop": 9,
           "cap": 1800,
+          "siegeCap": 3600,
           "power": 110,
           "cost": 6750,
           "mats": {
@@ -969,6 +975,7 @@
           "name": "나노 방어막",
           "requiresWorkshop": 10,
           "cap": 2800,
+          "siegeCap": 11000,
           "power": 138,
           "cost": 9000,
           "mats": {
