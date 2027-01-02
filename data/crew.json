@@ -409,6 +409,7 @@
     "min": 0.3,
     "max": 1.2,
     "staffFloor": 0.4,
+    "gainFloor": 0.6,
     "fit": {
       "base": 0.73,
       "k": 0.35,
