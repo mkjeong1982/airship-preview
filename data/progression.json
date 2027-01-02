@@ -11,8 +11,9 @@
   "unlock": {
     "materials": { "wood": 1, "metal": 1, "mana": 6 },
     "parts": { "hull_wood": 1, "engine_wood": 1, "lift_wood": 1, "hull_brass": 4, "engine_brass": 4, "lift_brass": 4, "hull_steel": 6, "engine_steel": 6, "lift_steel": 6 },
-    "blueprints": { "scout": 1, "freighter": 5 }
+    "blueprints": { "scout": 1, "freighter": 5, "destroyer": 7 }
   },
+  "_ftueOrder": "(UX-SIMPLE-FTUE 1/2 임시) 레벨마다 새 개념 ≤ 5(src/game/levelConcepts.ts) — 구축함 5→7(가르치는 목표 dest1 = Lv7 · 봇 Lv10 영향 0). 희귀 등급 6→8 은 봇 Lv10 17.0→19.8일로 늦어져 되돌림 → Lv6 새 개념 6(예외 · 임시).",
   "_gates": "(UX3B 12/14 · 전부 임시) 기능 해금 = 그 기능을 가르치는 목표 단계(step)가 지금 목표가 되면 열림(레벨만으로 X) · lv = 하한(그 전엔 절대 안 열림) · old = 옛 해금 레벨(옛 저장은 그 레벨까지 열린 것 그대로). 코드 = src/game/gates.ts.",
   "gates": {
     "econ": {"step": "collect3", "lv": 2, "old": 2},

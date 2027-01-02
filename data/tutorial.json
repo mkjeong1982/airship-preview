@@ -171,6 +171,12 @@
         "face": "smile"
       }
     ],
+    "closeBack": [
+      {
+        "key": "tutCloseBack",
+        "face": "point"
+      }
+    ],
     "crewClaim": [
       {
         "key": "tutCrewClaim",
